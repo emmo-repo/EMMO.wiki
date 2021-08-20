@@ -1,5 +1,5 @@
 The **holistic perspective** deals with the concepts of **whole** and **parts**, considering the whole as an individual that is more (or "bigger") with respect to the simple sum of his individual parts.
-As for all the other perspectives, all [**Holistic**](http://emmo.info/emmo#EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62) individuals are Physical individuals, meaning that they are self-connected 4D entities whose temporal parts are all self-connected (convexity).
+As for all the other perspectives, all **Holistic** individuals are Physical individuals, meaning that they are self-connected 4D entities whose temporal parts are all self-connected (convexity).
 
 With the symbol 𝓗 we identify the most general criterion used to recognize an individual as belonging to the **Whole** class. The sub-classes of **Whole** categorize individuals according to some specializations of 𝓗. 
 Sub-criteria 𝓐 and 𝓑 can be used to define **A** and **B** sub-classes of **Whole**. 
