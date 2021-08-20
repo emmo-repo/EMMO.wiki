@@ -7,4 +7,6 @@ It is unlikely that 𝓗 and its sub-criteria may be fully expressible in FOL or
 
 The **Part** individuals are defined according to a specific EMMO mereological interpretation of holism. Since the whole is more than the sum of the parts, then the requirement for an individual to be an holistic part of a whole to not belong to the same class.
 
-[[/images/part.png|ALT TEXT]]
+This work is licensed under a [Creative Commons Attribution 4.0 International License.](https://creativecommons.org/licenses/by/4.0/)
+
+[[/images/by.png|ALT TEXT]]
