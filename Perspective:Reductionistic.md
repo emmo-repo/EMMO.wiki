@@ -1,0 +1,1 @@
+The **reductionistic perspective** deals with the concepts of **granularity** and **tessellation**, and provides the logical structure that connects an entity to its own fundamental constituents.
