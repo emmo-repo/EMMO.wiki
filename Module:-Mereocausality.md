@@ -4,6 +4,6 @@ The expressivity of OWL2 DL doesn't allow to fully implement the multi-scale cau
 
 ![taxonomy](images/Mereocausality-ClassesTaxonomy.jpg)
 
-![causality](images/Mereocausality - Causality Relations.jpg)
+![causality](images/Mereocausality-CausalityRelations.jpg)
 
-![mereology](images/Mereocausality - Mereology Relations.jpg)
+![mereology](images/Mereocausality-MereologyRelations.jpg)
