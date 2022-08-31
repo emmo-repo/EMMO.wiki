@@ -25,29 +25,29 @@ There are two types of EMMO relations in the mereocausality module: the **mereol
 
 The mereological relations describes the relations occurring between parts and wholes. The most general mereological concept is **overlapping**, expressed by the Object Relation `isOverlapping` (reflexive, symmetric) that applies between two entities intersecting each other. Together with its negation `isNotOverlapping`, they provide a covering for all entities, meaning that every two entities `x` and `y` are either in an overlapping or in a non-overlapping relation.
 
-<img src="image/Mereocausality/image-20220830144833071.png" alt="image-20220830144833071" style="zoom: 25%;" />
+<img src="image/Mereocausality/image-20220830144833071.png" alt="image-20220830144833071" width="40%" />
 
 #### Parthood and Overcrossing
 
 An overlap is a **parthood** when there is a total overlap of one entity on the other, or a **overcrossing** when there is a partial overlap. These two concepts are formalized by the `isOvercrossing`  (irreflexive, symmetric) and `hasPart` (reflexive, antisymmetric, transitive) relations.
 
-<img src="image/Mereocausality/image-20220830145144182.png" alt="image-20220830145144182" width="50%" style="zoom:20%;" />
+<img src="image/Mereocausality/image-20220830145144182.png" alt="image-20220830145144182" width="30%" />
 
 #### Proper Parthood
 
 A part is called **proper part** when there is a part of the whole that is not overlapped by it. If two entities `x` and `y` completely overlaps each other, then they are the same entity `x=y`. Proper parthood is expressed by the `hasProperPart` (irreflexive, asymmetric, transitive) relation.
 
-<img src="image/Mereocausality/image-20220831114717306.png" alt="image-20220831114717306" style="zoom:15%;" />
+<img src="image/Mereocausality/image-20220831114717306.png" alt="image-20220831114717306" width="30%" />
 
 #### Atomism
 
 An atomistic entity in mereology is defined as an entity that possesses no proper parts. In the EMMO it is called a **quantum** and is represented by a filled black dot.
 
-<img src="image/Mereocausality/image-20220831115933781.png" alt="image-20220831115933781" style="zoom:7%;" />
+<img src="image/Mereocausality/image-20220831115933781.png" alt="image-20220831115933781" width="20%" />
 
 Mereological atomism requires that any world entity is in the end made of quantums. A mereological sum of quantums is a macro-entity and is generally represented as a box, whose parts (quantums or other macro-entities) may or may not be depicted depending on the context.
 
-<img src="image/Mereocausality/image-20220831133730297.png" alt="image-20220831133730297" style="zoom:7%;" />
+<img src="image/Mereocausality/image-20220831133730297.png" alt="image-20220831133730297" width="20%" />
 
 A quantum is a special case of macro-entity.
 
@@ -59,11 +59,11 @@ The causal relations describes the causal dependency of an entity with respect t
 
 The `isCauseOf` relation can be used to express <u>causality between quantum entities</u>.
 
-<img src="image/Mereocausality/image-20220831122304485.png" alt="image-20220831122304485" style="zoom:10%;" />
+<img src="image/Mereocausality/image-20220831122304485.png" alt="image-20220831122304485" width="50%" />
 
 This relation can also be applied to <u>macro-entities</u>: for any two macro-entities `x` and `y`, the axiom `x isCauseOf y` requires the existence of at least two quantums `qx` and `qy`, with `x hasPart qx` and `y hasPart qy`, with `qx isCauseOf qy`. 
 
-<img src="image/Mereocausality/image-20220831135209123.png" alt="image-20220831135209123" style="zoom:20%;" />
+<img src="image/Mereocausality/image-20220831135209123.png" alt="image-20220831135209123" width="30%" />
 
 Furthermore, two entities in `isCauseOf` relations are required <u>not to overlap</u>, which is always true for quantums, so that `x isCauseOf y` implies `not(x isOverlapping y)` .
 
