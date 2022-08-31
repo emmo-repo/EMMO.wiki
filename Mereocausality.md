@@ -31,7 +31,7 @@ The mereological relations describes the relations occurring between parts and w
 
 An overlap is a **parthood** when there is a total overlap of one entity on the other, or a **overcrossing** when there is a partial overlap. These two concepts are formalized by the `isOvercrossing`  (irreflexive, symmetric) and `hasPart` (reflexive, antisymmetric, transitive) relations.
 
-<img src="image/Mereocausality/image-20220830145144182.png" alt="image-20220830145144182" style="zoom:20%;" />
+<img src="image/Mereocausality/image-20220830145144182.png" alt="image-20220830145144182" width="50%" style="zoom:20%;" />
 
 #### Proper Parthood
 
