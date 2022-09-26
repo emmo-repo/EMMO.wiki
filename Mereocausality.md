@@ -41,7 +41,7 @@ A part is called **proper part** when there is a part of the whole that is not o
 
 #### Atomism
 
-An atomistic entity in mereology is defined as an entity that possesses no proper parts. In the EMMO it is called a **quantum** and is represented by a filled black dot.
+An atomistic entity in mereology is defined as an entity that possesses no proper parts. In the EMMO it is called a **quantum**, defined in OWL as the **`Quantum`** class, and is represented by a filled black dot.
 
 <img src="image/Mereocausality/image-20220831115933781.png" alt="image-20220831115933781" width="20%" />
 
