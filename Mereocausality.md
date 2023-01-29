@@ -23,25 +23,25 @@ There are two types of EMMO relations in the mereocausality module: the **mereol
 
 #### Overlapping
 
-The mereological relations describes the relations occurring between parts and wholes. The most general mereological concept is **overlapping**, expressed by the Object Relation `isOverlapping` (reflexive, symmetric) that applies between two entities intersecting each other. Together with its negation `isNotOverlapping`, they provide a covering for all entities, meaning that every two entities `x` and `y` are either in an overlapping or in a non-overlapping relation.
+The mereological relations describes the relations occurring between parts and wholes. The most general mereological concept is **overlapping**, expressed by the Object Relation `:isOverlapping` (reflexive, symmetric) that applies between two entities intersecting each other. Together with its negation :`isNotOverlapping`, they provide a covering for all entities, meaning that every two entities `:x` and `:y` are either in an overlapping or in a non-overlapping relation.
 
 <img src="image/Mereocausality/image-20220830144833071.png" alt="image-20220830144833071" width="40%" />
 
 #### Parthood and Overcrossing
 
-An overlap is a **parthood** when there is a total overlap of one entity on the other, or a **overcrossing** when there is a partial overlap. These two concepts are formalized by the `isOvercrossing`  (irreflexive, symmetric) and `hasPart` (reflexive, antisymmetric, transitive) relations.
+An overlap is a **parthood** when there is a total overlap of one entity on the other, or a **overcrossing** when there is a partial overlap. These two concepts are formalized by the `:isOvercrossing`  (irreflexive, symmetric) and `:hasPart` (reflexive, antisymmetric, transitive) relations.
 
 <img src="image/Mereocausality/image-20220830145144182.png" alt="image-20220830145144182" width="30%" />
 
 #### Proper Parthood
 
-A part is called **proper part** when there is a part of the whole that is not overlapped by it. If two entities `x` and `y` completely overlaps each other, then they are the same entity `x=y`. Proper parthood is expressed by the `hasProperPart` (irreflexive, asymmetric, transitive) relation.
+A part is called **proper part** when there is a part of the whole that is not overlapped by it. If two entities `:x` and `:y` completely overlaps each other, then they are the same entity . Proper parthood is expressed by the `:hasProperPart` (irreflexive, asymmetric, transitive) relation.
 
 <img src="image/Mereocausality/image-20220831114717306.png" alt="image-20220831114717306" width="30%" />
 
 #### Atomism
 
-An atomistic entity in mereology is defined as an entity that possesses no proper parts. In the EMMO it is called a **quantum**, defined in OWL as the **`Quantum`** class, and is represented by a filled black dot.
+An atomistic entity in mereology is defined as an entity that possesses no proper parts. In the EMMO it is called a **quantum**, defined in OWL as the `:Quantum` class, and is represented by a filled black dot.
 
 <img src="image/Mereocausality/image-20220831115933781.png" alt="image-20220831115933781" width="20%" />
 
@@ -55,19 +55,19 @@ A quantum is a special case of macro-entity.
 
 #### Cause
 
-The causal relations describes the causal dependency of an entity with respect to the others and is expressed by the Object Relation `isCauseOf` (irreflexive). The negation of `isCauseOf` that is formalized as `isNotCauseOf` so that every two entities are either in causal or in non-causal relation.
+The **cause relation** describes the causal dependency of an entity with respect to the others and is expressed by the ObjectProperty `:isCauseOf` (irreflexive). The negation of `:isCauseOf` that is formalized as `:isNotCauseOf` so that every two entities are either in causal or in non-causal relation.
 
-The `isCauseOf` relation can be used to express <u>causality between quantum entities</u>.
+The `:isCauseOf` relation can be used to express <u>causality between quantum entities</u>.
 
 <img src="image/Mereocausality/image-20220831122304485.png" alt="image-20220831122304485" width="50%" />
 
-This relation can also be applied to <u>macro-entities</u>: for any two macro-entities `x` and `y`, the axiom `x isCauseOf y` requires the existence of at least two quantums `qx` and `qy`, with `x hasPart qx` and `y hasPart qy`, with `qx isCauseOf qy`. 
+This relation can also be applied to <u>macro-entities</u>: for any two macro-entities `x` and `:y`, the axiom `:x :isCauseOf :y` is valid if and only if there exist at least two quantums `:qx` and `:y`, with `:x :hasPart qx` and `:y :hasPart :qy`, for which holds `:qx :isCauseOf :qy`. 
 
 <img src="image/Mereocausality/image-20220831135209123.png" alt="image-20220831135209123" width="30%" />
 
-Furthermore, two entities in `isCauseOf` relations are required <u>not to overlap</u>, which is always true for quantums, so that `x isCauseOf y` implies `not(x isOverlapping y)` .
+Furthermore, two entities in `:isCauseOf` relations are required <u>not to overlap</u> (always true for quantums), so that `:x :isCauseOf :y` implies `:x :isNotOverlapping :y` .
 
-*The EMMO FOL defines a more fundamental causality relation that occurs between quantum entities only, being irreflexive, asymmetric and transitive, and establishing a strict partial order. This more fundamental relation can describe the interactions occurring at elementary particle level, implementing de facto a multi-scale representation of world entities up to elementary particle level. However, the limitations of OWL 2 DL language suggest to limit the EMMO OWL theory to a more general causality relation `isCauseOf` that is tailored to deal mainly with causality between macro-entities.*
+*The EMMO FOL defines a more fundamental causality relation that occurs between quantum entities only, being irreflexive, asymmetric and transitive, and establishing a strict partial order. This more fundamental relation can describe the interactions occurring at elementary particle level, implementing de facto a multi-scale representation of world entities up to elementary particle level. However, the limitations of OWL 2 DL language suggest to limit the EMMO OWL theory to a more general causality relation `:isCauseOf` that is tailored to deal mainly with causality between macro-entities.*
 
 #### Direct Cause
 

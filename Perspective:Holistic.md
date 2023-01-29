@@ -12,19 +12,19 @@ Holistic perspective is based on a set of specialised mereological relations tha
 
 ### Holistic Part
 
-An **holistic part** is a proper part of a different type with respect to the whole. More specifically, `x hasHolisticPart y`  if `x hasProperPart y` and `y` is not of the same type of `x`.
+An **holistic part** is a proper part of a different type with respect to the whole. More specifically, `:x :hasHolisticPart :y`  if `:x :hasProperPart :y` and `:y` is not of the same type of `:x`.
 
-*For example, a molecule entity is an holistic part of a fluid (or a gas) entity since it is part of it and they belong to completely different types. The holism is manifested by the fact that a type (i.e. fluid, gas) can be defined as the mereological sum of entities of another specific type (i.e. molecule) with properties (i.e. viscosity, conductivity) that appear for the sum (i.e. the fluid) but are absent in the holistic parts (i.e. a molecule has no viscosity).*
+*For example, a <u>molecule</u> entity is an holistic part of a <u>fluid</u> (or a gas) entity since it is part of it and they belong to completely different types. The holism is manifested by the fact that a type (i.e. fluid, gas) can be defined as the mereological sum of entities of another specific type (i.e. molecule) with properties (i.e. viscosity, conductivity) that appear for the sum (i.e. the fluid) but are absent in the holistic parts (i.e. a molecule has no viscosity).*
 
-The implementation of holism in OWL 2 DL is limited by the language restrictions. In the EMMO the `hasHolisticPart` relation is treated as the superclass of all holistic part relations that are specialised for specific types by declaring their domain and range.
+The implementation of holism in OWL 2 DL is limited by the language restrictions. In the EMMO the `:hasHolisticPart` relation is treated as the superclass of all holistic part relations that are specialised for specific types by declaring their domain and range.
 
-*For example the `hasParticipant` relation is a sub-relation of `hasHolisticPart` restricting the domain to processes and the range to objects.*
+*For example the `:hasParticipant` relation is a sub-relation of `:hasHolisticPart` restricting the domain to processes and the range to objects.*
 
 ### Redundant Part
 
-A **redundant part** is a proper part of the same type with respect to the whole. More specifically, `x hasRedundantPart y`  if `x hasProperPart y` and `y` is of the same type of `x`.
+A **redundant part** is a proper part of the same type with respect to the whole. More specifically, `:x :hasRedundantPart :y`  if `:x :hasProperPart :y` and `:y` is of the same type of `:x`.
 
-*For example, a fluid entity can be parcelled in volume of fluids that retain the same type of the whole, up to the point in which the volume is so small that they loose the characteristics of the continuum and should be treated as single molecules*
+*For example, a <u>fluid</u> entity can be parcelled in <u>volume of fluids</u> that retain the same type of the whole, up to the point in which the volumes are so small that they loose the characteristics of the continuum and should be treated as single <u>molecules</u>.*
 
 ## Holistic Classes
 
