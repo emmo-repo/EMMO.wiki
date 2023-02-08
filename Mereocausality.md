@@ -1,5 +1,16 @@
 # Mereocausality
 
+## Introduction
+
+The EMMO is designed to represent actual world entities that are physically interactable. To do so, it makes usage of the concepts of:
+
+- **parthood**, to represent how parts and wholes entities are related (substituting set theory), moving from the fundamental entities up to the universe
+- **causality**, to represent how entities are related between each other, interpreting causality between two entities as the existence of a fundamental physical interaction between their parts.
+
+The mereocausal level can be considered the EMMO onto-logical section, since mereocausality relations and classes express the fundamental properties of **bare beings** (**ὄντα**). No temporal or spatial frame is required. Caused and affected entities are the outcomes of this representation that possess some similarities with temporal orderings.
+
+While this approach, despite the fact that may seem a bit abstract, constitutes a really powerful and flexible foundation to embrace all concepts (classes and relations) that will be used on much more specific ontology modules.
+
 ## Foundation Concepts
 
 The EMMO is based on the primitive concepts of atomism and causality: 
@@ -9,11 +20,11 @@ The EMMO is based on the primitive concepts of atomism and causality:
 
 The combination of atomism and *quantum*-based causality defines the EMMO as a strong **reductionistic**-based ontology, enabling a multi-granular and multi-scale representation of world entities.
 
-The name **mereocausality** comes from the combination of **mereology**, the science describing the relations between wholes and parts, and **causality**. that are declared in the [mereocausality module](http://emmo.info/emmo/mereocausality)
+It is important to underline that *quantum*s are neither in space nor time. Spatial and temporal relations between *quantum*s and between *macro-entitie*s emerge according to the underlying causality network that connects them. Due to this approach, the EMMO can be considered a **4D ontology**, since all entities larger than *quantum*s are always extended in time, due to the nature of elementary particle interactions.
 
-It is important to underline that *quantum*s are neither in space nor time. Spatial and temporal relations between *quantum*s and between *macro-entitie*s emerge according to the underlying causality network that connects them. Due to this approach, the EMMO can be considered a **4D ontology**, since all entities larger than *quantum*s are always extended in time.
+The name **mereocausality** comes from the combination of **mereology**, the science describing the relations between wholes and parts, and **causality** that are declared in the [mereocausality module](http://emmo.info/emmo/mereocausality).
 
-*The expressivity of OWL2 DL doesn't allow to fully implement the rigorous mereocausality theory developed in the First Order Logic (FOL) version of the EMMO. Instead, the EMMO OWL2 DL will be based a generic causality relation that holds for both quantum and macro entities and a weaker mereology theory, using primitive concepts to define what in EMMO FOL would instead be rigorously derived from first principles.*
+*The expressivity of OWL 2 DL doesn't allow to fully implement the rigorous mereocausality theory developed in the First Order Logic (FOL) version of the EMMO. Instead, the EMMO OWL 2 DL will be based a generic causality relation that holds for both quantum and macro entities and a weaker mereology theory, using primitive concepts to define what in EMMO FOL would instead be rigorously derived from first principles.*
 
 ## Relations
 
@@ -25,31 +36,37 @@ There are two types of EMMO relations in the mereocausality module: the **mereol
 
 The mereological relations describes the relations occurring between parts and wholes. The most general mereological concept is **overlapping**, expressed by the Object Relation `:isOverlapping` (reflexive, symmetric) that applies between two entities intersecting each other. Together with its negation :`isNotOverlapping`, they provide a covering for all entities, meaning that every two entities `:x` and `:y` are either in an overlapping or in a non-overlapping relation.
 
-<img src="image/Mereocausality/image-20220830144833071.png" alt="image-20220830144833071" width="40%" />
+![image-20220830144833071](image/Mereocausality/overlapping.png)
 
 #### Parthood and Overcrossing
 
-An overlap is a **parthood** when there is a total overlap of one entity on the other, or a **overcrossing** when there is a partial overlap. These two concepts are formalized by the `:isOvercrossing`  (irreflexive, symmetric) and `:hasPart` (reflexive, antisymmetric, transitive) relations.
+An overlap is a **parthood** when there is a total overlap of one entity on the other, or an **overcrossing** when there is a partial overlap. These two concepts are formalised by the `:isOvercrossing`  (irreflexive, symmetric) and `:hasPart` (reflexive, anti-symmetric, transitive) relations.
 
-<img src="image/Mereocausality/image-20220830145144182.png" alt="image-20220830145144182" width="30%" />
+![image-20220830145144182](image/Mereocausality/overcrossing.png)
 
 #### Proper Parthood
 
-A part is called **proper part** when there is a part of the whole that is not overlapped by it. If two entities `:x` and `:y` completely overlaps each other, then they are the same entity . Proper parthood is expressed by the `:hasProperPart` (irreflexive, asymmetric, transitive) relation.
+A part is called **proper part** when there is a part of the whole that is not overlapped by it. If two entities `:x` and `:y` completely overlaps each other, then they are the same entity. Proper parthood is expressed by the `:hasProperPart` (irreflexive, asymmetric, transitive) relation. The relation of parthood for two completely overlapping entities is `:hasIdenticalPart` and relates two entities that are in fact a single one (meaning that the symbol `:x` and `:y`  are simply two names for the same thing, i.e. they refer to the same world entity).
 
-<img src="image/Mereocausality/image-20220831114717306.png" alt="image-20220831114717306" width="30%" />
+![image-20220831114717306](image/Mereocausality/proper-part.png)
 
 #### Atomism
 
 An atomistic entity in mereology is defined as an entity that possesses no proper parts. In the EMMO it is called a **quantum**, defined in OWL as the `:Quantum` class, and is represented by a filled black dot.
 
-<img src="image/Mereocausality/image-20220831115933781.png" alt="image-20220831115933781" width="20%" />
+![image-20220831115859274](image/Mereocausality/quantum-entity.png)
 
 Mereological atomism requires that any world entity is in the end made of quantums. A mereological sum of quantums is a macro-entity and is generally represented as a box, whose parts (quantums or other macro-entities) may or may not be depicted depending on the context.
 
-<img src="image/Mereocausality/image-20220831133730297.png" alt="image-20220831133730297" width="20%" />
+![image-20220831133730297](image/Mereocausality/macro-entity.png)
 
 A quantum is a special case of macro-entity.
+
+#### Mereological Relations Graph
+
+Mereological relations are summarised in the following tree:
+
+![relation-taxonomy](image/Mereocausality/relation-taxonomy.png)
 
 ### Causal Relations
 
@@ -59,11 +76,11 @@ The **cause relation** describes the causal dependency of an entity with respect
 
 The `:isCauseOf` relation can be used to express <u>causality between quantum entities</u>.
 
-<img src="image/Mereocausality/image-20220831122304485.png" alt="image-20220831122304485" width="50%" />
+![image-20220831122304485](image/Mereocausality/causeof.png)
 
 This relation can also be applied to <u>macro-entities</u>: for any two macro-entities `x` and `:y`, the axiom `:x :isCauseOf :y` is valid if and only if there exist at least two quantums `:qx` and `:y`, with `:x :hasPart qx` and `:y :hasPart :qy`, for which holds `:qx :isCauseOf :qy`. 
 
-<img src="image/Mereocausality/image-20220831135209123.png" alt="image-20220831135209123" width="30%" />
+![image-20220831135209123](image/Mereocausality/cause.png)
 
 Furthermore, two entities in `:isCauseOf` relations are required <u>not to overlap</u> (always true for quantums), so that `:x :isCauseOf :y` implies `:x :isNotOverlapping :y` .
 
@@ -73,7 +90,7 @@ Furthermore, two entities in `:isCauseOf` relations are required <u>not to overl
 
 ...
 
-## Representing Physics Entities with Mereocausality
+## Mereocausality by Examples
 
 ...
 
