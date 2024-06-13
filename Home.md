@@ -153,7 +153,7 @@ different perspectives. EMMO also allows to combine different perspectives to ga
 
 The Perspective class collects the different ways to represent the objects that populate the conceptual region between the elementary and universe levels.
 
-![EMMO Perspective Level](emmo_wiki_figure4.png)
+![EMMO Perspective Level](https://github.com/emmo-repo/EMMO/assets/157598750/4291ee28-5c90-49b2-a8e3-c27b2e4e6d05)
 #### Figure 2 - EMMO Perspective Level
 
 The *Reductionistic* perspective class uses the fundamental non-transitive parthood relation, called direct 
@@ -168,7 +168,7 @@ The *Physicalistic* perspective class introduces the concept of real-world objec
 
 The *Semiotics* perspective introduces the concepts of the *semiosis* process that have the *semiotic entities* (*Sign*, *Object*, *Interpretant* and *Interpreter*) as spatial parts. It is inspired by Pierce semiotics and forms the basis in EMMO to represent e.g. models, formal languages, theories, information, and properties.
 
-![EMMO Semiotics](emmo_wiki_figure5.png)
+![EMMO Semiotics](https://github.com/emmo-repo/EMMO/assets/157598750/db6f9d1e-6543-4b82-9e52-8a47ec4b9db0)
 #### Figure 3 - EMMO Semiotics
 
 The *Persistence* perspective consider 4D objects as they extend in time (*process*) or as they persist in time (*object*). It introduces a sometime useful categorization that characterizes persistency through continuant and occurrent concepts, even though this distinction is only cognitively defined.
@@ -230,7 +230,7 @@ establishment in time of persistent interactions between the bonded entities.
 Without entering in the details, a generic entity is represented using a graphical representation like the one in Figure 4, where the evolution in time is expressed by the horizontal extension, while the spatial extension is expressed by the vertical extension, and different entities are represented by polygons that may or may not 
 overlap.
 
-![4D Representation](emmo_wiki_figure6.png)
+![4D Representation](https://github.com/emmo-repo/EMMO/assets/157598750/c887f8bf-f88e-45e7-818c-77b11ec7a1be)
 #### Figure 4 - 4D Representation
 
 ## 2.2 Object and Process
@@ -243,7 +243,7 @@ More specifically, an entity is called a **process** if its defining class (or t
 
 The OWL 2 DL classes **Object** and **Process** are then the fundamental classes used in constructing the initial domain or application ontology, as shown in Figure 5.
 
-![Object/Process Taxonomy](emmo_wiki_figure7.png)
+![Object/Process Taxonomy](https://github.com/emmo-repo/EMMO/assets/157598750/d52d09f8-2b8f-4a8a-a25c-4fde682a6ef6)
 #### Figure 5 - Object/Process Taxonomy
 
 ## 2.3 Mereological Relations
@@ -258,7 +258,7 @@ The relation of **proper overlap** occurs between two entities that share some o
 *isProperOverlapOf* and provides several sub-relations as shown in Figure 6, when the object/process distinction 
 is used to classify the related entities.
 
-![Proper overlap sub-relations diagram](emmo_wiki_figure8.png)
+![Proper overlap sub-relations diagram](https://github.com/emmo-repo/EMMO/assets/157598750/d1d18c4e-8d38-455a-bace-f94cef045e20)
 ##### (continuous line standing for objects, dashed line for processes, and relations going from the grey to the white boxes)
 #### Figure 6 - Proper overlap sub-relations
 
@@ -295,7 +295,7 @@ The *isSubProcessOf* and *isStageOf* relations are used to represent user cases 
 temporal part of another process respectively. For example, they can be used to represent the constituent 
 processes that make a process occur (e.g., heat exchange in a HVOF deposition), or a particular stage of process.
 
-![Spatial and Temporal Parts](emmo_wiki_figure9.png)
+![Spatial and Temporal Parts](https://github.com/emmo-repo/EMMO/assets/157598750/f8402d10-ab79-41dd-8f47-fcecc1f1bca9)
 #### Figure 7 - Spatial and Temporal Parts
 
 ## 2.4 Causation
@@ -308,7 +308,7 @@ between causing entity and effected entity. Direct causation, without intermedia
 *hasNext* or *hasNextStep* relations, while causation with intermediate entities is expressed by *precedes*
 or *hasSubsequentStep* relations.
 
-![Temporal Causality Relations](emmo_wiki_figure10.png)
+![Temporal Causality Relations](https://github.com/emmo-repo/EMMO/assets/157598750/eee1c322-ac01-433d-9983-c573c7eef575)
 #### Figure 8 - Temporal Causality Relations
 
 - **Spatial causation**, which is always **symmetric** and expresses the mutual influence between entities. 
@@ -317,7 +317,7 @@ without intermediaries. The *indirectlyAffects* and *indirectlyCommunicatesWith*
 indirect interaction, with intermediaries. Spatial causation can be used to represent spatial 
 configurations.
 
-![Spatial Causality Relations](emmo_wiki_figure11.png)
+![Spatial Causality Relations](https://github.com/emmo-repo/EMMO/assets/157598750/dacd8eb7-4039-49b9-9332-61fbd79c52d0)
 #### Figure 9 - Spatial Causality Relations
 
 ## 2.5 Semiotic Framework
@@ -332,12 +332,12 @@ The semiotic triangle is shown in Figure 10, where the semiotic process (in the 
 For example, a cold spray process (semiotic object) can be observed (semiosis) by an experimentalist 
 (interpreter) to keep track of the running time (sign). A SEM (interpreter) can scan (semiosis) a coated substrate (semiotic object) and provide an image (sign). A microstructure (semiotic object) can be modelled (semiosis) by a simulation software (interpreter) to provide a prediction for its mechanical properties (sign).
 
-![EMMO Semiotic Triangle](emmo_wiki_figure12.png)
+![EMMO Semiotic Triangle](https://github.com/emmo-repo/EMMO/assets/157598750/99976238-1643-45b1-9566-76df45fa8e81)
 #### Figure 10 - EMMO Semiotic Triangle
 
 More than one sign can be used to refer to the same entity, reflecting the fact that an entity can be the subject of several measurement or modelling investigations, that can also be in contradiction. In fact, things like physical properties, names, attributes, location, time, or any data in general, are signs generated through a **subjective semiotic process**, that holds only for a particular class of interpreters. In the EMMO a sign is always related to the agent beyond the semiotic statement, and the process of generation of the sign is always documented, as shown in Figure 11.
 
-![Multiple Semiosis](emmo_wiki_figure13.png)
+![Multiple Semiosis](https://github.com/emmo-repo/EMMO/assets/157598750/75f82490-1559-4c27-8c19-9c2e4611054c)
 #### Figure 11 - Multiple Semiosis
 
 ## Properties, Quantities and Units
@@ -353,13 +353,13 @@ EMMO includes:
 
 These EMMO modules, based on semiotics, enable the domain and application ontology to represent in a comprehensive way all the methodologies that can be used to generate information about a particular entity. The network of entities and information collected within the project (i.e., the mereocausally represented states of things and the semiotic processes used to observe them) is the **knowledge base**.
 
-![EMMO International System of Quantity](emmo_wiki_figure14.png)
+![EMMO International System of Quantity](https://github.com/emmo-repo/EMMO/assets/157598750/0f5f3d7e-64cd-41db-8efa-872d1cbdad26)
 #### Figure 12 - EMMO International System of Quantity
 
-![EMMO Metrology](emmo_wiki_figure15.png)
+![EMMO Metrology](https://github.com/emmo-repo/EMMO/assets/157598750/839669be-3bef-4d61-89db-95f74ab622d7)
 #### Figure 13 - EMMO Metrology
-
-![EMMO International System of Units](emmo_wiki_figure16.png)
+[
+![EMMO International System of Units](https://github.com/emmo-repo/EMMO/assets/157598750/e91f163a-7420-445c-a3c4-4f0dd01498f3)
 #### Figure 14 - EMMO International System of Units
 
 [1] https://www.iso.org/standard/76921.html
@@ -381,13 +381,13 @@ representations. Moreover, it can go beyond the MODA, and represent meta-modelli
 usage of data-based models, when AI approach is used to create surrogate models starting from experimental 
 data or physics-based modelling data, as shown in Figure 17.
 
-![Knowledge generation examples](emmo_wiki_figure17.png)
+![Knowledge generation examples](https://github.com/emmo-repo/EMMO/assets/157598750/5f5dda14-4e6a-4a06-b143-4f77f13ac671)
 #### Figure 15 - Knowledge generation examples
 
-![Data-based and task-based MODA workflow example](emmo_wiki_figure18.png)
+![Data-based and task-based MODA workflow example](https://github.com/emmo-repo/EMMO/assets/157598750/168195c8-e020-416d-b6b8-d8940512233b)
 #### Figure 16 - Data-based and task-based MODA workflow example
 
-![Meta-modelling workflow example](emmo_wiki_figure19.png)
+![Meta-modelling workflow example](https://github.com/emmo-repo/EMMO/assets/157598750/85e64316-853b-4fe4-b35b-a00e4d172d8d)
 #### Figure 17 - Meta-modelling workflow example
 
 # 3 Conceptualisation Methodology
@@ -411,7 +411,7 @@ The conceptualisation board has been [designed](https://ontotrans.eu/) to be use
 6. express how the properties are obtained by introducing the concept of **knowledge generators**
 7. formalise the **workflows** (e.g. materials process, manufacturing, modelling, characterisation) using the concepts introduced in the previous blocks
    
-![Conceptualisation board](emmo_wiki_figure20.png)
+![Conceptualisation board](https://github.com/emmo-repo/EMMO/assets/157598750/f2ce90a0-9c3f-4fa9-8085-e49c99a0a417)
 #### Figure 18 - Conceptualisation board
 
 Besides that, it provides a place to list the references to domain literature (e.g., standards) and to propose labels and definitions. The board has been populated through a collaborative effort, involving all WP1 partners.
@@ -423,7 +423,7 @@ This deliverable focuses on the points from 1 to 3. T1.4 activities will cover t
 ## 3.2 Object and Process Class Concepts
 As an example, the first block has been populated by classes expressing relevant concepts in the field of thermal spraying technology from the CoBRAIN project, classifying them as object or process. The results are shown in Figure 19. For each class a set of labels, a definition, a comment, and a list of domain literature sources has been provided to better clarify the concept behind the class.
 
-![Mereocausal Representation of User Cases](emmo_wiki_figure21.png)
+![Mereocausal Representation of User Cases](https://github.com/emmo-repo/EMMO/assets/157598750/e4c5597a-7094-420f-9108-72f61683ef7d)
 #### Figure 19 - Describe block, expressing the object/process class concepts
 
 ## 3.3 Mereocausal Representation of User Cases
@@ -435,17 +435,17 @@ describes related devices (e.g., the thermal spraying system) and processes (e.g
 
 It is important to understand **the representation of the user case itself is a form of knowledge without data**, since it documents in a formal way the state of things occurring during a specific run. This arrangement of things can also be analysed using AI tools to find recurring patterns according to a specific KPI (e.g., to find the user case structure that provides samples with highest hardness values).
 
-![Relate block, expressing the mereocausality relations between classes as axioms (Subject/Predicate/Quantifier/Object)](emmo_wiki_figure22.png)
+![Relate block, expressing the mereocausality relations between classes as axioms (Subject/Predicate/Quantifier/Object)](https://github.com/emmo-repo/EMMO/assets/157598750/84835075-8dd5-4a87-a52e-5f0d306de93d)
 #### Figure 20 - Relate block, expressing the mereocausality relations between classes as axioms (Subject/Predicate/Quantifier/Object)
 
-![User Case conceptualisation example](emmo_wiki_figure23.png)
+![User Case conceptualisation example](https://github.com/emmo-repo/EMMO/assets/157598750/1b4651f7-ab25-4538-b1dc-75848a171ddd)
 #### Figure 21 - User Case conceptualisation example
 
 ## 3.4 Properties Association
 The third block has been populated by listing all the properties that are relevant for the thermal spraying 
 process, and then connecting the properties to each respective entity. For each property a reference to the ISQ, to the unit of measurement and to the literature sources has been provided, as documentation.
 
-![Determine block, expressing the properties used to characterise each class entity](emmo_wiki_figure24.png)
+![Determine block, expressing the properties used to characterise each class entity](https://github.com/emmo-repo/EMMO/assets/157598750/f8f11455-2996-46ab-9dfc-a6269075f1ff)
 #### Figure 22 - Determine block, expressing the properties used to characterise each class entity
 
 ## 3.5 Workflows
@@ -454,7 +454,7 @@ including the connection between the material and the model, the simulation inpu
 structures, the individuals (i.e., the ABox) that stands for a specific simulation run, and the actual data 
 serialisation.
 
-![Ontologisation of a simulation workflow](emmo_wiki_figure25.png)
+![Ontologisation of a simulation workflow](https://github.com/emmo-repo/EMMO/assets/157598750/6d0b3653-f9dd-43d3-8d3b-3b07d6cad712)
 #### Figure 23 - Ontologisation of a simulation workflow
 
 #  4 Example OWL 2 DL Ontology
@@ -468,14 +468,14 @@ as shown in Figure 26. It provides also a taxonomy of classes for the representa
 
 The OWL 2 DL serialisation of the CoBRAIN ontology is provided as [Annex I](#6-Annex-I).
 
-![CoBRAIN Ontology in Protégé](emmo_wiki_figure26.png)
+![CoBRAIN Ontology in Protégé](https://github.com/emmo-repo/EMMO/assets/157598750/4db93e36-1c2c-4b2a-8a83-739e0538863a)
 #### Figure 24 - CoBRAIN Ontology in Protégé
 
-![CoBRAIN Ontology Object/Process Taxonomy](emmo_wiki_figures27+28.png)
+![CoBRAIN Ontology Object/Process Taxonomy](https://github.com/emmo-repo/EMMO/assets/157598750/cce6ffa3-9ac4-4200-be50-7417579c52c8)
 #### Left : Figure 25 - CoBRAIN Ontology Object/Process Taxonomy
 #### Right : Figure 26 - CoBRAIN Ontology Object Property Hierarchy
 
-![CoBRAIN Ontology Property and Data Taxonomy](emmo_wiki_figure29.png)
+![CoBRAIN Ontology Property and Data Taxonomy](https://github.com/emmo-repo/EMMO/assets/157598750/66f91947-b8a1-4379-a96c-4bb95646ff09)
 #### Figure 27 - CoBRAIN Ontology Property and Data Taxonomy
 
 [5] https://protege.stanford.edu/
@@ -488,13 +488,13 @@ serialisation and the graph database is shown in Figure 30, where each column ha
 Using this approach, it is possible for the end users to store the data using traditional, easy to use tools (such as Excel spreadsheets), without the need for training in ontology engineering or data management. The 
 spreadsheet will be imported into the knowledge graph thanks to the related mapping. 
 
-![Nanoindentation Dataset](emmo_wiki_figure30.png)
+![Nanoindentation Dataset](https://github.com/emmo-repo/EMMO/assets/157598750/4ac5d3a1-b7fb-4e67-99cc-c9bfab075b69)
 #### Figure 28 - Nanoindentation Dataset
 
-![Nanoindentation Excel Table](emmo_wiki_figure31.png)
+![Nanoindentation Excel Table](https://github.com/emmo-repo/EMMO/assets/157598750/4e157605-b509-4d7e-bb50-f542f9ea1a81)
 #### Figure 29 - Nanoindentation Excel Table
 
-![Nanoindentation Mapping](emmo_wiki_figure32.png)
+![Nanoindentation Mapping](https://github.com/emmo-repo/EMMO/assets/157598750/ed0bc160-ee0b-4ad0-b558-bd94ecff2ef1)
 #### Figure 30 - Nanoindentation Mapping
 
 # 6 Annex I
