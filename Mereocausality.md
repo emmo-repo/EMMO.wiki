@@ -4,13 +4,11 @@
 
 The EMMO represents the world merging two fundamental approaches: **mereology** and **causality**. Mereology is about the relations between a whole and its parts, while causality is about ordering entities according to causal principles. The union of both theories into a single one, for the representation of our physical universe is called **mereocausality**, a discipline that has been defined by the EMMO developers. 
 
-The full theory beyond EMMO mereocausality[^fn1]is quite intricate and rooted on some *quantum field theory* basic concepts.  However, it can be used to define several useful terms and relations that we use every day using our language to express our experience of the world, and that can be used intuitively by any user. 
+The full theory beyond EMMO mereocausality[^1] is quite intricate and rooted on some *quantum field theory* basic concepts.  However, it can be used to define several useful terms and relations that we use every day using our language to express our experience of the world, and that can be used intuitively by any user. 
 
 In this tutorial we will understand how to use them, step by step. But remember, not matter how easy it seems, behind each  term or relation there is a logical path provide by the full EMMO theory that roots them down to the level of elementary particle and forces, that is completely hidden by end users but available by more advanced users that wants to dig into it.
 
-[^fn1]: F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120
-
-
+[^1]: F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120
 
 ## Mereology
 
