@@ -30,7 +30,7 @@ we can state that `:a :overlaps :b` and `:a notOverlaps :c`. It is evident that 
 
 The following figure shows all possible cases expressed by `:a :overlaps :b`
 
-<img src="assets/image-20241206231648157.png" alt="image-20241206231648157" style="zoom:15%;" />
+<img src="assets/image-20241206231648157.png" alt="image-20241206231648157" style="zoom:10%;" />
 
 ### Parthood and Equality
 
@@ -62,9 +62,9 @@ The first case can easily expressed univocally by **proper parthood** as `:a :is
 
 All the aforementioned relations, and their characteristics, are summarised in the following two hierarchies that constitute the upper part of the EMMO relations, one for the direct and one for the inverse relations.
 
-<img src="assets/image-20241207010936158.png" alt="image-20241207010936158" style="zoom: 33%;" />
+<img src="assets/image-20241207010936158.png" alt="image-20241207010936158" style="zoom: 10%;" />
 
-<img src="assets/image-20241207010923925.png" alt="image-20241207010923925" style="zoom: 33%;" />
+<img src="assets/image-20241207010923925.png" alt="image-20241207010923925" style="zoom: 10%;" />
 
 These relations alone already provide a very powerful toolkit for the representation of state of things in the world, and are the mereological backbone of the EMMO.
 
