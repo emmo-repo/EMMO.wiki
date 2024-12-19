@@ -12,9 +12,9 @@ In this tutorial we will understand how to use them, step by step. But remember,
 
 ## Mereology
 
-While a theory about parts may give you the impression of being trivial, after few steps into it we can assure that it is absolutely not the case. Mereology is a quite well developed logical theory[^fn2] that provides some powerful conceptual tools to represent the world. Here we will introduce mereological concepts in a very simple and intuitive way using the EMMO relation hierarchy, showing how you can use them in the EMMO to express relations between entities.
+While a theory about parts may give you the impression of being trivial, after few steps into it we can assure that it is absolutely not the case. Mereology is a quite well developed logical theory <a name="_fn2"></a>[[1]](#fn2) that provides some powerful conceptual tools to represent the world. Here we will introduce mereological concepts in a very simple and intuitive way using the EMMO relation hierarchy, showing how you can use them in the EMMO to express relations between entities.
 
-[^fn2]: https://plato.stanford.edu/entries/mereology/
+<a name="fn2"></a>[[1]](#_fn2) https://plato.stanford.edu/entries/mereology/
 
 ### Overlapping
 
