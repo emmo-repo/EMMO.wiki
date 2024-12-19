@@ -34,7 +34,7 @@ The following figure shows all possible cases expressed by `:a :overlaps :b`
 
 Now, let's start to distinguish between the above overlapping cases introducing the **parthood** relation, expressed by `:hasPart` that describes when an entity is completely contained into another. It is clear that in both cases
 
-<img src="assets/image-20241206233746410.png" alt="image-20241206233746410" width="400" />
+<img src="assets/image-20241206233746410.png" alt="image-20241206233746410" width="200" />
 
 `a` is in relation with `b` with the expression  `:a :hasPart :b` . The parthood relation characteristics are:
 
@@ -50,7 +50,7 @@ The inverse relation of `:hasPart` is `:isPartOf` and shares the same characteri
 
 What about the remaining two overlapping cases? It seems that in both cases `:a` is always covered totally or partially by `:b`, without equality. This concept is capture by overcrossing, expressed by `:isOvercrossedBy`.
 
-<img src="assets/image-20241207004318830.png" alt="image-20241207004318830" width="400" />
+<img src="assets/image-20241207004318830.png" alt="image-20241207004318830" width="300" />
 
 Both cases are described by `:a :isOvercrossedBy :b`. The characteristic of`:isOvercrossedBy`  is to be *irreflexive*, in order to avoid equality.
 
