@@ -8,13 +8,11 @@ The full theory beyond EMMO mereocausality <a name="_fn1"></a>[[1]](#fn1) is qui
 
 In this tutorial we will understand how to use them, step by step. But remember, not matter how easy it seems, behind each  term or relation there is a logical path provide by the full EMMO theory that roots them down to the level of elementary particle and forces, that is completely hidden by end users but available by more advanced users that wants to dig into it.
 
-<a name="fn1"></a>[[1]](#_fn1) F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120</p>
+
 
 ## Mereology
 
 While a theory about parts may give you the impression of being trivial, after few steps into it we can assure that it is absolutely not the case. Mereology is a quite well developed logical theory <a name="_fn2"></a>[[2]](#fn2) that provides some powerful conceptual tools to represent the world. Here we will introduce mereological concepts in a very simple and intuitive way using the EMMO relation hierarchy, showing how you can use them in the EMMO to express relations between entities.
-
-<a name="fn2"></a>[[2]](#_fn2) https://plato.stanford.edu/entries/mereology/
 
 ### Overlapping
 
@@ -110,4 +108,9 @@ What is the interpretation of `:Quantum`? It may be interpreted as an elementary
 ## Causality
 
 The EMMO is not a spacetime-based but a **causality-based ontology**. The motivation is that if you want to develop an ontology for physics you have to seriously take into account relativity and quantum mechanics, and causality is a relation between events that is **invariant for special and general relativity** (we will take care later of quantum mechanics). So, every causal statement expressed by the EMMO is valid for every observer.
+
+## References
+<a name="fn1"></a>[[1]](#_fn1) F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120
+
+<a name="fn2"></a>[[2]](#_fn2) https://plato.stanford.edu/entries/mereology/
 
