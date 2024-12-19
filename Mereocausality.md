@@ -110,7 +110,6 @@ What is the interpretation of `:Quantum`? It may be interpreted as an elementary
 The EMMO is not a spacetime-based but a **causality-based ontology**. The motivation is that if you want to develop an ontology for physics you have to seriously take into account relativity and quantum mechanics, and causality is a relation between events that is **invariant for special and general relativity** (we will take care later of quantum mechanics). So, every causal statement expressed by the EMMO is valid for every observer.
 
 ## References
-<a name="fn1"></a>[[1]](#_fn1) F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120
-
+<a name="fn1"></a>[[1]](#_fn1) F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120<br>
 <a name="fn2"></a>[[2]](#_fn2) https://plato.stanford.edu/entries/mereology/
 
