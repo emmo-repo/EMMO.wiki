@@ -28,7 +28,7 @@ we can state that `:a :overlaps :b` and `:a notOverlaps :c`. It is evident that 
 
 The following figure shows all possible cases expressed by `:a :overlaps :b`
 
-<img src="assets/image-20241206231648157.png" alt="image-20241206231648157"  />
+<img src="assets/image-20241206231648157.png" alt="image-20241206231648157" width="5 cm" />
 
 ### Parthood and Equality
 
