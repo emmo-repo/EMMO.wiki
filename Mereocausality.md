@@ -59,8 +59,9 @@ The first case can easily expressed univocally by **proper parthood** as `:a :is
 All the aforementioned relations, and their characteristics, are summarised in the following two hierarchies that constitute the upper part of the EMMO relations, for the direct
 
 <img src="assets/image-20241207010936158.png" alt="image-20241207010936158" width="800" />
+<br>
 
-and one for the inverse relations
+and for the inverse relations
 
 <img src="assets/image-20241207010923925.png" alt="image-20241207010923925" width="800" />
 
