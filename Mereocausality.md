@@ -34,7 +34,7 @@ The following figure shows all possible cases expressed by `:a :overlaps :b`
 
 Now, let's start to distinguish between the above overlapping cases introducing the **parthood** relation, expressed by `:hasPart` that describes when an entity is completely contained into another. It is clear that in both cases
 
-<img src="assets/image-20241206233746410.png" alt="image-20241206233746410" style="zoom:10%;" />
+<img src="assets/image-20241206233746410.png" alt="image-20241206233746410" width="400" />
 
 `a` is in relation with `b` with the expression  `:a :hasPart :b` . The parthood relation characteristics are:
 
@@ -50,7 +50,7 @@ The inverse relation of `:hasPart` is `:isPartOf` and shares the same characteri
 
 What about the remaining two overlapping cases? It seems that in both cases `:a` is always covered totally or partially by `:b`, without equality. This concept is capture by overcrossing, expressed by `:isOvercrossedBy`.
 
-<img src="assets/image-20241207004318830.png" alt="image-20241207004318830" style="zoom:10%;" />
+<img src="assets/image-20241207004318830.png" alt="image-20241207004318830" width="400" />
 
 Both cases are described by `:a :isOvercrossedBy :b`. The characteristic of`:isOvercrossedBy`  is to be *irreflexive*, in order to avoid equality.
 
@@ -60,9 +60,9 @@ The first case can easily expressed univocally by **proper parthood** as `:a :is
 
 All the aforementioned relations, and their characteristics, are summarised in the following two hierarchies that constitute the upper part of the EMMO relations, one for the direct and one for the inverse relations.
 
-<img src="assets/image-20241207010936158.png" alt="image-20241207010936158" style="zoom: 10%;" />
+<img src="assets/image-20241207010936158.png" alt="image-20241207010936158" width="400" />
 
-<img src="assets/image-20241207010923925.png" alt="image-20241207010923925" style="zoom: 10%;" />
+<img src="assets/image-20241207010923925.png" alt="image-20241207010923925" width="400" />
 
 These relations alone already provide a very powerful toolkit for the representation of state of things in the world, and are the mereological backbone of the EMMO.
 
