@@ -22,7 +22,7 @@ Referring to the figure showing three entities `:a`, `:b` and `:c`
 
 <img src="assets/image-20241206231249107.png" alt="image-20241206231249107" width="200" />
 
-we can state that `:a :overlaps :b` and `:a notOverlaps :c`. It is evident that overlapping and non-overlapping are *symmetric*, since `:b :overlaps :a` and `:c :notOverlaps :a`. But while overlap is *reflexive*, since an entity is always overlapping itself `:a :overlaps :a` , non-overlapping is *irreflexive*, since an entity never overlaps itself.
+we can state that `:a :overlaps :b` and `:a notOverlaps :c`. It is evident that overlapping and non-overlapping are *symmetric*, since `:b :overlaps :a` and `:c :notOverlaps :a`. But while overlap is *reflexive*, since an entity is always overlapping itself `:a :overlaps :a` , non-overlapping is *irreflexive*, since an entity never non-overlaps itself.
 
 The following figure shows all possible cases expressed by `:a :overlaps :b`
 
