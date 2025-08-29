@@ -85,7 +85,7 @@ Developing domain ontologies is not an easy task and requires close collaboratio
 
 *Figure 7. Screenshot of the populated Excel template providing an easy and familiar interface for the domain experts where they can define the concepts to be included in a domain ontology. This example is from the development of the [Domain Ontology for Concrete].*
 
-Using the excel2onto tool together with the above described workflow, has proven to be a pleasant and efficient way to develop domain ontologies. 
+Using the excel2onto tool together with the above-described workflow, has proven to be a pleasant and efficient way to develop domain ontologies. 
 
 
 
