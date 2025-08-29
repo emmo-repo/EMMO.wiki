@@ -60,13 +60,13 @@ EMMO is anchored in a novel [mereocausal theory] providing a consistent and expr
 
 Figure 5 shows different causal relations between object or process entities. Whether these relations are directed or symmetric determines whether the relation has a temporal or spatial nature.
 
-[[/asserts/causal-relations.png|causal-relations]]
+[[/assets/causal-relations.png|causal-relations]]
 
 *Figure 5. Causal relations. Can be temporal (unfold in time, directed) or spatial (unfold in space, symmetric) as well as direct or indirect.*
 
 Finally, Figure 6 shows more high-level relations between some important types of objects and processes. 
 
-[[/asserts/basic-relations.png|basic-relations]]
+[[/assets/basic-relations.png|basic-relations]]
 
 *Figure 6. Basic relationships between core concepts. The dual nature of Dataset/Description and Datum/Property is not necessary, but common when dealing with experimental and modelling datasets that have been determined through a semiotic process. The black arrows represent rdf:type relations.*
 
