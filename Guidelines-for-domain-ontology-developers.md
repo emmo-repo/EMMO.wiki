@@ -7,6 +7,9 @@ Domain ontologies are structured and standardised representations of the knowled
 
 In order not to fall in the common trap illustrated in the comic in Figure 1, i.e. not to  duplicate concepts already defined in other ontologies, it is important that new doamin ontologies not only builds on EMMO, but also on other existing domain ontologies. This is especially true for application-oriented ontologies. Figure 2 shows an example of how some existing domain and application-oriented ontologies imports and reuse each other.
 
+[[/assets/application-oriented-ontologies.png|application-oriented-ontologies]]
+
+
 ![application-oriented-ontologies](/assets/application-oriented-ontologies.png)
 
 *Figure 2. Dependency diagram between domain and application-oriented ontologies.*
