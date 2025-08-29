@@ -1,6 +1,6 @@
 link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
-===
-===
+====
+====
 .link:https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction[EMMO Introduction]
 [%collapsible]
 ====
@@ -24,3 +24,5 @@ link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
 * link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers#collaborative-development-of-domain-ontologies[Collaborative development of domain ontologies]
 ====
 link:https://github.com/emmo-repo/EMMO/wiki/Text-Conventions[Conventions]
+====
+====
