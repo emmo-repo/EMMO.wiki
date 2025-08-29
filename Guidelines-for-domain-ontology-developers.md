@@ -15,11 +15,11 @@ In order not to fall in the common trap illustrated in the comic in Figure 1, i.
 # Development of EMMO-based domain ontologies
 Based on lessons learned from a range of EU projects (OntoTrans, OntoCommons, OpenModel, DOME 4.0, CoBRAIN and MatCHMaker), it is recommended that the development domain ontologies follows a general methodology consisting of the following steps:
 
-1. use case
-2. classes
-3. relations
-4. properties
-5. datatypes
+1. [use case](#use-case)
+2. [classes](#classes)
+3. [relations](#relations)
+4. [properties](#properties)
+5. [datatypes](#datatypes)
 
 Each of these steps are further elaborated on in the following sub-sections.
 
@@ -37,6 +37,13 @@ All objects and processes should have unique IRIs and descriptive labels and elu
 
 ## Relations
 EMMO is anchored in a novel mereocausal theory [5] providing a consistent and expressive language for expressing relations between the objects and processes. Mereocausality is the combination of mereology (theory of whole and parts) and causality (theory of cause and effect). Figure 3 and Figure 4 show a 4D graphical representation of mereological relations between objects and processes. 
+
+
+## Properties
+List all the properties that are used in the use case. A property is atomic, meaning that is not an aggregate of other properties relating to the same object (a collection of properties referring to the same object is called a description). Relate physical entities and processes to their properties/descriptions using the semiotic relation hasProperty/hasDescription. 
+
+##Datatypes
+In use cases where you want to store the actual data in the knowledge base, a datatype should be assigned to the datum/properties. However, since MatCHMaker uses the DCAT vocabulary to refer to data sources in a standardised way, datatypes have not been defined in the MatCHMaker domain ontologies.
 
 
 [1]: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10296887
