@@ -27,7 +27,3 @@
 * link:https://github.com/emmo-repo/EMMO/wiki/guidelines-collaborative-development[Collaborative development of domain ontologies]
 * link:https://github.com/emmo-repo/EMMO/wiki/guidelines-best-practices[Best practices for domain ontology development and maintenance]
 ====
-.link:https://github.com/emmo-repo/EMMO/wiki/Text-Conventions[Conventions]
-[%collapsible]
-====
-====

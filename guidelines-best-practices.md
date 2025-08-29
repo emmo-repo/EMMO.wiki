@@ -218,7 +218,7 @@ This will increase the FAIRness (as reported by e.g. [FOOPS]) of the domain onto
   Ex: `:AlexandreOuzia, emmo:FrancescaBleken, emmo:JesperFriis`
 * `dcterms:issued`: Date of the first release: Ex: `"2025-03-10"^^xsd:date`
 * `dcterms:license`: URL to license description.
-  Ex: <https://creativecommons.org/licenses/by/4.0/legalcode>
+  Ex: `<https://creativecommons.org/licenses/by/4.0/legalcode>`
 * `dcterms:mediator`: The entity that mediates access to the resource.
   If the domain ontology is hosted on https://github.com/emmo-repo/, it is EMMC.
   Ex: `emmo:EMMC_ASBL`
