@@ -233,10 +233,10 @@ The list below includes common annotations used in domain ontologies:
 
 * `skos:prefLabel` [Mandatory]: Preferred label. All classes and properties should have one and only one preferred label.
   They should be valid identifiers<sup>[2](#fn2)</sup> , be unique within the namespace and adhere to the following naming conventions:
-  - **Classes**: should be singular nouns and written with "CamelCase".
-  - **Properties**: should be "lowerCamelCase".
+  - **Classes**: should be singular nouns and written with `CamelCase`.
+  - **Properties**: should be `lowerCamelCase`.
     They often start with "has", like `hasProperty` (with the inverse written as `isPropertyOf`).
-  - **Individuals**: should be written as "lowercase_with_underscores".
+  - **Individuals**: should be written as `lowercase_with_underscores`.
 * `skos:altLabel` [Recommended]: One or more alternative labels. This may include acronyms, abbreviations, spelling variants, and irregular plural/singular forms.
 * `emmo:elucidation` [Mandatory]: Short enlightening explanation aimed to facilitate the user in drawing the connection (interpretation) between an OWL entity and the real-world object(s) for which it stands.
 * `skos:example` [Recommended]: An example of the use of a concept.
@@ -247,6 +247,64 @@ The list below includes common annotations used in domain ontologies:
 * `emmo:illustration` [Optional]: A link to a .png file aimed to facilitate understanding of the concept, or of an annotation.
 
 
+## Versioning
+Use semantic versioning for all version numbers. For details, see https://semver.org/.
+Examples: `0.0.1`, `0.3.14`, `1.10.2-beta`
+
+
+## Continuous testing and continuous deployment (CI/CD)
+It is highly recommended and easy to set up CI/CD for your domain ontology.
+A toolkit is under development that will simplify setting up the CI/CD even further. For now, follow these steps:
+
+1. Create a branch named gh-pages and enable GitHub Pages as described in Section [What to put under version control].
+
+2. Copy the `.github/` directory from e.g. [domain-concrete] into the repository for the domain ontology.
+   This can be achieved by running the commands listed in Figure 13.
+
+   ```bash
+   # Name of domain ontology, replace "blackholes" with name of your ontology
+   name=blackholes
+
+   # Go to root of git repository for the domain ontology
+   cd domain-$name
+
+   # Download and extract .github subdirectory from domain-concrete
+   wget https://github.com/emmo-repo/domain-concrete/archive/refs/heads/master.zip
+   unzip master.zip 'domain-concrete-master/.github/*'
+   mv domain-concrete-master/.github/ .
+   rm -r domain-concrete-master/ master.zip
+
+   # Update workflow files
+   sed -i "s/concrete/$name/" .github/workflows/*.yml
+
+   # Commit to GitHub
+   git add .github
+   git commit -m "added ci/cd"
+   git push origin master
+   ```
+
+   *Figure 13. Commands for setting up CI/CD workflow in a GitHub repository for an EMMO-based domain ontology.*
+
+This will create a .github/` directory and setup a CI/CD system that will:
+
+* For all commits: check that the ontology adhere to EMMO conventions using the emmocheck tool.
+* For commits to master/main: generate turtle files on GitHub Pages (dependencies, squashed ontology and inferred ontology).
+* For new releases: ensure traceability by saving a copy of the generated files for the released version.
+
+Additional CI/CD workflows are planned to be added in the near future, including:
+
+* For all commits: Check dependencies.
+* For all commits: Automatically update to latest version of the CI/CD workflow (should be configurable).
+* For commits to master/main: Generate reference documentation.
+* For commits to master/main: Generate dependency diagram/table.
+* For new releases: Automatically register the new version in ontology registries.
+
+
+## Give feedback and propose improvements to these best practices
+These best practices are not carved in stone.
+If you have any feedback or suggestion for improvement, feel free to create an issue or pull request on https://github.com/emmo-repo/EMMO or contact the EMMO core group by sending an email to emmo@emmc.eu.
+
+
 ---
 
 <a name="fn1">1</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
@@ -255,6 +313,8 @@ The list below includes common annotations used in domain ontologies:
 
 [Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-ci-cd
 [Annotating entities]: #annotating-entities
+[What to put under version control]: #what-to-put-under-version-control
+
 [Figure 2]: https://github.com/emmo-repo/EMMO/wiki/images/application-oriented-ontologies.png
 [CC-BY-4.0]: https://creativecommons.org/licenses/by/4.0/
 [license text]: https://raw.githubusercontent.com/emmo-repo/EMMO/refs/heads/master/LICENSE
