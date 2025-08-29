@@ -14,21 +14,26 @@ In order to work efficiently and avoid misunderstandings, it is extremely import
 
 ## Classes
 
-_**FIXME**: add basic list of classes suggested by Gerhard_
-
-- Object
-- Process
-- Data
-  - Software
-- Role
-  - Agent
-- Material
-- Property
+> [!NOTE]
+> _Add basic list of classes suggested by Gerhard_
+>
+> - Object
+> - Process
+>   - Measurement
+>   - Simulation
+>   - TechnologyProcess
+> - Data
+>   - Dataset
+>   - Datum
+>   - Software
+> - Role
+>   - Agent
+> - Material
+> - Property
 
 List the objects (materials, samples, agents, datasets, software codes, etc…) and processes (measurements, simulations, technological processes, workflows, etc…) you need. If you have several levels of generality, like
 
-Object  Constituent  MicrostructureConstituent  Grain  CementGrain
-              UnhydratedCementGrain
+    Object --> Constituent --> MicrostructureConstituent --> Grain --> CementGrain --> UnhydratedCementGrain
 
 it may be helpful to use a simple graphical tool to visualise how the objects and processes  are related hierarchically (taxonomically).
 All objects and processes should have unique IRIs and descriptive labels and elucidations.
@@ -53,7 +58,8 @@ Figure 5 shows different causal relations between object or process entities. Wh
 
 Finally, Figure 6 shows more high-level relations between some important types of objects and processes.
 
-_**FIXME**: update figure to the classes suggested by Gerhard_
+> [!NOTE]
+> _update figure to the classes suggested by Gerhard_
 
 [[/images/basic-relations.png|basic-relations]]
 
