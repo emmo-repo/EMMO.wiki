@@ -1,4 +1,3 @@
-# Integrated framework of EMMO-based domain ontologies
 Domain ontologies are structured and standardised representations of the knowledge within a given domain and provide a shared understanding of the domain that can be interpreted by both machines and humans [1]. They are a key enabler for interoperability and reuse of data. However, to ensure that the domain ontologies themselves can be reused together with other domain ontologies, they must build on existing standards. For ontologies, this means that they should use an existing top-level ontology and adhere to the conventions and best practices for the selected top-level ontology and its accompanying framework of domain ontologies.
 
 ![How standards proliferate](https://imgs.xkcd.com/comics/standards.png)
@@ -27,6 +26,7 @@ Each of these steps are further elaborated on in the following sub-sections.
 In order to work efficiently and avoid misunderstandings, it is extremely important to start by defining and agreeing on the purpose and what you want to express with the domain ontology. It is very helpful to have one or a few use cases in mind before you start defining the concepts.  The use case, purpose and scope of the ontology can be documented in the ontology itself using `dcterms:abstract` from [Dublin Core]. See Section [Ontology metadata] for additional recommendations for how to document a domain ontology.
 
 ## Classes
+
 _**FIXME**: add basic list of classes suggested by Gerhard_
 
 - Object
@@ -65,6 +65,7 @@ Figure 5 shows different causal relations between object or process entities. Wh
 *Figure 5. Causal relations. Can be temporal (unfold in time, directed) or spatial (unfold in space, symmetric) as well as direct or indirect.*
 
 Finally, Figure 6 shows more high-level relations between some important types of objects and processes.
+
 _**FIXME**: update figure to the classes suggested by Gerhard_
 
 [[/images/basic-relations.png|basic-relations]]
