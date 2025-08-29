@@ -1,4 +1,4 @@
-link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
+.link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
 [%collapsible]
 ====
 * link:https://github.com/emmo-repo/EMMO/wiki#welcome-to-the-emmo-wiki[Welcome]
