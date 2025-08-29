@@ -192,9 +192,62 @@ The namespaces and IRIs of EMMO-based domain ontologies should adhere to the fol
 * All import statements (using `owl:imports`) should refer to the version IRI.
 
 
+## Ontology metadata
+It is recommended to annotate the EMMO domain ontologies with the below list of metadata.
+This will increase the FAIRness (as reported by e.g. [FOOPS]) of the domain ontology and make it easier to find and access.
+
+* `owl:versionIRI`: Version IRI. Ex: `<https://w3id.org/emmo/domain/blackholes/0.5.0>`
+* `dcterms:abstract`: Description of the ontology. The description in the README file can be reused.
+* `dcterms:created`: When the ontology was created. Ex: `"2024-01-07"^^xsd:date`
+* `dcterms:contributor`: People who have contributed to the domain ontology (but are not main authors).
+  Refer to people using the IRIs defined in the contributors.ttl file. Ex: `:SophieSchmid`
+* `dcterms:creator`: Main authors of the domain ontology.
+  Ex: `:AlexandreOuzia, emmo:FrancescaBleken, emmo:JesperFriis`
+* `dcterms:issued`: Date of the first release: Ex: `"2025-03-10"^^xsd:date`
+* `dcterms:license`: URL to license description.
+  Ex: <https://creativecommons.org/licenses/by/4.0/legalcode>
+* `dcterms:mediator`: The entity that mediates access to the resource.
+  If the domain ontology is hosted on https://github.com/emmo-repo/, it is EMMC.
+  Ex: `emmo:EMMC_ASBL`
+* `dcterms:modified`: Date of last release: `"2025-08-23"^^xsd:date`
+* `dcterms:publisher`: The entity responsible for making the ontology available.
+  Typically, the project that created the resource. Ex: `<https://he-matchmaker.eu>`
+* `dcterms:source`: Related resources from which the described ontology is derived.
+  Like standards, books, web sites, etc. Ex: `<https://en.wikipedia.org/wiki/Black_hole>`
+* `dcterms:title`: Title of the domain ontology. Ex: `"Domain Ontology for Concrete (DOC)"@en`
+* `bibo:bibliographicCitation`: Reference to publication describing the domain ontology.
+  If there are no publications (yet), you can refer to the resolvable DOI on Zenodo.
+  Ex: `<https://doi.org/10.5281/zenodo.16932399>`
+* `bibo:doi`: DOI for the domain ontology. Ex: `"10.5281/zenodo.16932399"`
+* `bibo:status`: Status of the domain ontology. Typically "unstable" or "stable". Ex: `"unstable"`
+* `vann:preferredNamespacePrefix`: Preferred namespace prefix for the domain ontology.
+  Ex: `"dobh"`
+* `vann:preferredNamespaceUri`: IRI of the ontology:
+  Ex: `"https://w3id.org/emmo/domain/blackholes"`
+* `owl:versionInfo`: Version info. Ex: "`0.5.0"`
 
 
+## Annotating entities
+All entities (classes, properties and individuals) in the ontology should be annotated.
+The list below includes common annotations used in domain ontologies:
 
+* `skos:prefLabel` [Mandatory]: Preferred label. All classes and properties should have one and only one preferred label.
+  They should be valid identifiers<sub>[2](#fn2)</sup> , be unique within the namespace and adhere to the following naming conventions:
+  - **Classes**: should be singular nouns and written with "CamelCase".
+  - **Properties**: should be "lowerCamelCase".
+    They often start with "has", like `hasProperty` (with the inverse written as `isPropertyOf`).
+  - **Individuals**: should be written as "lowercase_with_underscores".
+* `skos:altLabel` [Recommended]: One or more alternative labels. This may include acronyms, abbreviations, spelling variants, and irregular plural/singular forms.
+* `emmo:elucidation` [Mandatory]: Short enlightening explanation aimed to facilitate the user in drawing the connection (interpretation) between an OWL entity and the real-world object(s) for which it stands.
+* `skos:example` [Recommended]: An example of the use of a concept.
+* `emmo:definition` [Optional]: Precise and univocal description of an ontological entity in the framework of an axiomatic system.
+* `emmo:comment` [Optional]: A text providing additional information about the entity.
+* `emmo:conceptualisation` [Optional]: A comment that helps the reader to understand how the world has been conceptualised by the ontology authors.
+* `emmo:etymology` [Optional]: Explanation of the origin of a word and the historical development of its meaning. It is usually applied to labels, to better understand the connection between a label and the concept it concisely represents.
+* `emmo:illustration` [Optional]: A link to a .png file aimed to facilitate understanding of the concept, or of an annotation.
+
+
+---
 
 <a name="fn1">1</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
 
@@ -208,3 +261,4 @@ The namespaces and IRIs of EMMO-based domain ontologies should adhere to the fol
 [EMMOntoPy]: https://github.com/emmo-repo/EMMOntoPy
 [semantic version number]: https://semver.org/
 [regexxer]: https://regexxer.sourceforge.net/
+[FOOPS]: https://foops.linkeddata.es/FAIR_validator.html
