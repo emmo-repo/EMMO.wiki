@@ -1,3 +1,4 @@
+# Welcome to the EMMO Wiki
 <!-- LOGO -->
 <p align="center">
   <a href="https://github.com/emmo-repo/EMMO">
@@ -12,7 +13,7 @@ EMMO provides a framework for knowledge capture and interoperability in applied 
 EMMO is released under the [Creative Commons Attribution 4.0 International (CC-BY-4.0)] license.
 
 
-## EMMO resources
+# EMMO resources
 
 * [This Wiki] - see sections in the sidebar
 * [EMMO GitHub repository]
