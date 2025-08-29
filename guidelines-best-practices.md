@@ -124,19 +124,88 @@ The general rule is that all source files used to develop the ontology should be
 This includes documentation and figures.
 
 Generated artefacts, like release versions or inferred ontologies should **not** be included.
-GitHub Pages can be used for such files[^1].
+GitHub Pages can be used for such files<sup>[1](#fn1)</sup>.
 It is recommended to create a separate branch called gh-pages for deployment to GitHub Pages (the CI/CD workflows assume this branch name).
 Figure 11 shows how to set up GitHub Pages.
 
+[[/images/gh-pages.png|gh-pages]]
+
+*Figure 11. Screenshot of 'Settings' for how to set up GitHub pages for a domain ontology. Create a branch called `gh-pages`. Under the settings for 'GitHub Pages', select 'Deploy from a branch' as source and then to deploy from the root of the `gh-pages` branch.*
+
+
+## Branching model
+The branching model suggested here is adjusted to ontology development and differs slightly from common models in software development.
+The reason is that the EMMO ontologies rely heavily on w3id redirections and how GitHub URLs are composed.
+
+[[/images/branching-model.png|branching-model]]
+
+*Figure 12. Recommended git branching model for ontologies.*
+
+Figure 12 shows the recommended branching model for ontologies. It involves three types of branches:
+
+- **master**: A long-lived branch that reflects the latest release. Pushes to master, except for when creating a new release, should in general be avoided.
+  Updates that only affect the documentation or README file may be acceptable. Such changes should also be merged into the current relevant release branch(es).
+  All releases should be made from master and tagged with a [semantic version number], without any prefixing "v".
+- **Release branch**: A temporary branch used for preparing the next release.
+  It collects all development and changes towards a release.
+  A release branch should be created from master and named after the version number of the upcoming release. Do not prefix the version number with a "v". At the first push to a release branch, the version number in all files in the repository should be updated to the targeted release (tools like [regexxer] may be handy for this).
+  When it is time to make a release, the release branch should be merged to master and deleted.
+- **Feature branch**: A temporary branch for development of a new feature.
+  Feature branches should start from and be merged back to a release branch.
+
+The benefit with this branching model is that the development version of the ontology in the release branch will be resolvable and testable during development.
+
+Some tools expect that there exists a release.
+Hence, it is a good idea to create an initial 0.0.1 release early on in the development.
+
+In collaborative development, it is good practice to require that all pushes to the master and release branches should be done via reviewed pull requests.
+
+
+## Namespaces and IRIs
+The namespaces and IRIs of EMMO-based domain ontologies should adhere to the following set of rules:
+
+* The IRI of a domain ontology hosted on the emmo-repo organisation on GitHub should be prefixed with https://w3id.org/emmo/domain/ followed by the short name of the domain ontology.
+
+  Example: https://w3id.org/emmo/domain/blackholes
+* The `owl:versionIRI` should equal to the IRI followed by a slash and the version number.
+
+  Example: https://w3id.org/emmo/domain/blackholes/0.9.5
+* Define a namespace prefix for the domain ontology (it is a shorthand for the IRI of the ontology).
+  A prefix is typically 2-5 characters, but there are no formal limits.
+
+  Example: "dobh"
+
+  > [!NOTE]
+  > The prefix can be registered https://prefix.cc/ if it is expected that the domain ontology will be widely used by the community.
+
+* The base IRI should be the ontology IRI followed by hash.
+
+  Example: https://w3id.org/emmo/domain/blackholes#
+* It is up to the domain ontology developer to select a naming scheme for ontological concepts.
+  It is recommended to either use numerical IRIs (like EMMO) or the preferred label (see Section [Annotating entities] for conventions for preferred labels).
+  If numerical IRIs is used, it is recommended to prefix them with the prefix followed by and underscore.
+
+  Examples: "DOBH_1246b120_abbe_4840_b0f8_3e4348b24a17" or "BlackHole"
+
+* The full IRI of an ontological concept is the base IRI followed by the name.
+
+  Example: https://w3id.org/emmo/domain/blackholes#DOBH_1246b120_abbe_4840_b0f8_3e4348b24a17
+* All import statements (using `owl:imports`) should refer to the version IRI.
 
 
 
-[^1]: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
 
+
+
+<a name="fn1"</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
+
+[Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-ci-cd
+[Annotating entities]: #annotating-entities
 [Figure 2]: https://github.com/emmo-repo/EMMO/wiki/images/application-oriented-ontologies.png
 [CC-BY-4.0]: https://creativecommons.org/licenses/by/4.0/
 [license text]: https://raw.githubusercontent.com/emmo-repo/EMMO/refs/heads/master/LICENSE
 [domain-concrete]: https://github.com/emmo-repo/domain-concrete
-[Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-ci-cd
 [Protégé]: https://protege.stanford.edu/
 [EMMOntoPy]: https://github.com/emmo-repo/EMMOntoPy
+[semantic version number]: https://semver.org/
+[regexxer]: https://regexxer.sourceforge.net/
