@@ -232,7 +232,7 @@ All entities (classes, properties and individuals) in the ontology should be ann
 The list below includes common annotations used in domain ontologies:
 
 * `skos:prefLabel` [Mandatory]: Preferred label. All classes and properties should have one and only one preferred label.
-  They should be valid identifiers<sub>[2](#fn2)</sup> , be unique within the namespace and adhere to the following naming conventions:
+  They should be valid identifiers<sup>[2](#fn2)</sup> , be unique within the namespace and adhere to the following naming conventions:
   - **Classes**: should be singular nouns and written with "CamelCase".
   - **Properties**: should be "lowerCamelCase".
     They often start with "has", like `hasProperty` (with the inverse written as `isPropertyOf`).
@@ -250,6 +250,8 @@ The list below includes common annotations used in domain ontologies:
 ---
 
 <a name="fn1">1</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
+
+<a name="fn2">2</a>: A valid identifier should match the regular expression: `[a-zA-Z_][a-zA-Z0-9_]*`
 
 [Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-ci-cd
 [Annotating entities]: #annotating-entities
