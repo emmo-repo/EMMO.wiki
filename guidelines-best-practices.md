@@ -7,6 +7,19 @@ A new solution to dependency management has been developed by MatCHMaker and inc
 
 To serve as an example, these best practices will guide you through the needed steps for creating and maintaining a new hypothetical domain ontology about black holes.
 
+List of best practices:
+* [Creating a GitHub repository](#creating-a-github-repository)
+* [Repository layout](#repository-layout)
+* [What to put under version control](#what-to-put-under-version-control)
+* [Branching model](#branching-model)
+* [Namespaces and IRIs](#namespaces-and-iris)
+* [Ontology metadata](#ontology-metadata)
+* [Annotating entities](#annotating-entities)
+* [Versioning](#versioning)
+* [Continuous testing and continuous deployment (CI/CD)](#continuous-testing-and-continuous-deployment-cicd)
+* [Give feedback and propose improvements to these best practices](#give-feedback-and-propose-improvements-to-these-best-practices)
+
+
 
 ## Creating a GitHub repository
 It is recommended to create a GitHub repository for the domain ontology under the https://github.com/emmo-repo/ GitHub organisation.
@@ -311,7 +324,7 @@ If you have any feedback or suggestion for improvement, feel free to create an i
 
 <a name="fn2">2</a>: A valid identifier should match the regular expression: `[a-zA-Z_][a-zA-Z0-9_]*`
 
-[Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-ci-cd
+[Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-cicd
 [Annotating entities]: #annotating-entities
 [What to put under version control]: #what-to-put-under-version-control
 
