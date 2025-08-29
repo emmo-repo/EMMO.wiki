@@ -175,8 +175,7 @@ The namespaces and IRIs of EMMO-based domain ontologies should adhere to the fol
 
   Example: "dobh"
 
-  > [!NOTE]
-  > The prefix can be registered https://prefix.cc/ if it is expected that the domain ontology will be widely used by the community.
+  **Note**: The prefix can be registered https://prefix.cc/ if it is expected that the domain ontology will be widely used by the community.
 
 * The base IRI should be the ontology IRI followed by hash.
 
@@ -197,7 +196,7 @@ The namespaces and IRIs of EMMO-based domain ontologies should adhere to the fol
 
 
 
-<a name="fn1"</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
+<a name="fn1">1</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
 
 [Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-ci-cd
 [Annotating entities]: #annotating-entities
