@@ -137,7 +137,7 @@ The general rule is that all source files used to develop the ontology should be
 This includes documentation and figures.
 
 Generated artefacts, like release versions or inferred ontologies should **not** be included.
-GitHub Pages can be used for such files<sup>[1](#fn1)</sup>.
+GitHub Pages can be used for such files<a name="_fn1"></a>[[1]](#fn1).
 It is recommended to create a separate branch called gh-pages for deployment to GitHub Pages (the CI/CD workflows assume this branch name).
 Figure 11 shows how to set up GitHub Pages.
 
@@ -245,7 +245,7 @@ All entities (classes, properties and individuals) in the ontology should be ann
 The list below includes common annotations used in domain ontologies:
 
 * `skos:prefLabel` [Mandatory]: Preferred label. All classes and properties should have one and only one preferred label.
-  They should be valid identifiers<sup>[2](#fn2)</sup> , be unique within the namespace and adhere to the following naming conventions:
+  They should be valid identifiers<a name="_fn2"></a>[[2]](#fn2), be unique within the namespace and adhere to the following naming conventions:
   - **Classes**: should be singular nouns and written with `CamelCase`.
   - **Properties**: should be `lowerCamelCase`.
     They often start with "has", like `hasProperty` (with the inverse written as `isPropertyOf`).
@@ -320,9 +320,9 @@ If you have any feedback or suggestion for improvement, feel free to create an i
 
 ---
 
-<a name="fn1">1</a>: Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
+<a name="fn1"></a>[[1]](#_fn1): Deploying to GitHub Pages using a branch, is in principle in contradiction to the statement above that generated artefacts should not be under version control. However, the CI/CD workflow described in Section 2.5.9 will clear the git history for each release.
 
-<a name="fn2">2</a>: A valid identifier should match the regular expression: `[a-zA-Z_][a-zA-Z0-9_]*`
+<a name="fn2"></a>[[2]](#_fn2): A valid identifier should match the regular expression: `[a-zA-Z_][a-zA-Z0-9_]*`
 
 [Continuous testing and continuous deployment (CI/CD)]: #continuous-testing-and-continuous-deployment-cicd
 [Annotating entities]: #annotating-entities
