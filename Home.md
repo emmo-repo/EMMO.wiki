@@ -1,5 +1,3 @@
-# Welcome to the EMMO Wiki
-
 <!-- LOGO -->
 <p align="center">
   <a href="https://github.com/emmo-repo/EMMO">
