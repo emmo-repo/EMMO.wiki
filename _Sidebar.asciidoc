@@ -1,4 +1,4 @@
-.link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
+link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
 .link:https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction[EMMO Introduction]
 [%collapsible]
 ====
@@ -19,7 +19,6 @@
 ====
 * link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers#integrated-framework-of-emmo-based-domain-ontologies[Integrated framework of EMMO-based domain ontologies]
 * link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers#development-of-emmo-based-domain-ontologies[Development of EMMO-based domain ontologies]
-
- link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers#collaborative-development-of-domain-ontologies[Collaborative development of domain ontologies]
+* link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers#collaborative-development-of-domain-ontologies[Collaborative development of domain ontologies]
 ====
-.link:https://github.com/emmo-repo/EMMO/wiki/Text-Conventions[Conventions]
+link:https://github.com/emmo-repo/EMMO/wiki/Text-Conventions[Conventions]
