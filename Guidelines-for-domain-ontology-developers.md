@@ -27,7 +27,7 @@ Each of these steps are further elaborated on in the following sub-sections.
 In order to work efficiently and avoid misunderstandings, it is extremely important to start by defining and agreeing on the purpose and what you want to express with the domain ontology. It is very helpful to have one or a few use cases in mind before you start defining the concepts.  The use case, purpose and scope of the ontology can be documented in the ontology itself using `dcterms:abstract` from [Dublin Core]. See Section [Ontology metadata] for additional recommendations for how to document a domain ontology.
 
 ## Classes
-**FIXME**: add basic list of classes suggested by Gerhard
+_**FIXME**: add basic list of classes suggested by Gerhard_
 
 - Object
 - Process
@@ -65,6 +65,7 @@ Figure 5 shows different causal relations between object or process entities. Wh
 *Figure 5. Causal relations. Can be temporal (unfold in time, directed) or spatial (unfold in space, symmetric) as well as direct or indirect.*
 
 Finally, Figure 6 shows more high-level relations between some important types of objects and processes. 
+_**FIXME**: update figure to the classes suggested by Gerhard_
 
 [[/assets/basic-relations.png|basic-relations]]
 
@@ -73,11 +74,25 @@ Finally, Figure 6 shows more high-level relations between some important types o
 ## Properties
 List all the properties that are used in the use case. A property is atomic, meaning that is not an aggregate of other properties relating to the same object (a collection of properties referring to the same object is called a description). Relate physical entities and processes to their properties/descriptions using the semiotic relation hasProperty/hasDescription. 
 
-##Datatypes
-In use cases where you want to store the actual data in the knowledge base, a datatype should be assigned to the datum/properties. However, since MatCHMaker uses the DCAT vocabulary to refer to data sources in a standardised way, datatypes have not been defined in the MatCHMaker domain ontologies.
+## Datatypes
+In use cases where you want to store the actual data in the knowledge base, a datatype should be assigned to the datum/properties. 
+
+
+# Collaborative development of domain ontologies
+Developing domain ontologies is not an easy task and requires close collaboration between domain experts who know the domain and ontology experts who can formalise and formulate this knowledge into the form of an ontology. To facilitate the collaboration between domain and ontology experts, a tool called [excel2onto] has been developed. This tool allows the domain expert to define the concepts that should be ontologised in a familiar Excel table rather than having to learn specialised tools (like [Protégé]) or formal languages (like OWL2) for working and expressing ontologies. This tool does not replace close interactions between the domain experts and ontologists but allows the domain experts to independently collect and work with the concepts that should be ontologised. When the initial set of concepts has been collected, the [excel2onto] tool can be used to generate an OWL representation of the concepts. The OWL representation will typically require further refinement by the ontologist and probably also additional iterations with the domain expert – an important part of the workflow that excel2onto supports by allowing to update the ontology from an updated Excel sheet. 
+
+[[/assets/excel2onto.png|excel2onto]]
+
+*Figure 7. Screenshot of the populated Excel template providing an easy and familiar interface for the domain experts where they can define the concepts to be included in a domain ontology. This example is from the development of the [Domain Ontology for Concrete].*
+
+Using the excel2onto tool together with the above described workflow, has proven to be a pleasant and efficient way to develop domain ontologies. 
+
 
 
 [1]: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10296887
 [Dublin Core]: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 [Ontology metadata]: xxx
 [mereocausal theory]: https://github.com/emmo-repo/EMMO/wiki/Mereocausality
+[excel2onto]: https://emmo-repo.github.io/EMMOntoPy/stable/tools-instructions/#excel2onto
+[Protégé]: https://protege.stanford.edu/
+[Domain Ontology for Concrete]: https://github.com/emmo-repo/domain-concrete
