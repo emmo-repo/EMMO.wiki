@@ -19,11 +19,11 @@
 * link:https://github.com/emmo-repo/EMMO/wiki/Mereocausality#mereology[Mereology]
 * link:https://github.com/emmo-repo/EMMO/wiki/Mereocausality#causality[Causality]
 ====
-.link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers[Guidelines for Domain Ontology Developers]
+.link:https://github.com/emmo-repo/EMMO/wiki/guidelines[Guidelines for Domain Ontology Developers]
 [%collapsible]
 ====
-* link:https://github.com/emmo-repo/EMMO/wiki/Development-of-EMMO-based-domain-ontologies[Development of EMMO-based domain ontologies]
-* link:https://github.com/emmo-repo/EMMO/wiki/Guidelines-for-domain-ontology-developers#collaborative-development-of-domain-ontologies[Collaborative development of domain ontologies]
+* link:https://github.com/emmo-repo/EMMO/wiki/guidelines-development[Development of EMMO-based domain ontologies]
+* link:https://github.com/emmo-repo/EMMO/wiki/guidelines-collaborative-development[Collaborative development of domain ontologies]
 ====
 link:https://github.com/emmo-repo/EMMO/wiki/Text-Conventions[Conventions]
 ====
