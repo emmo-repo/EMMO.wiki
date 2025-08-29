@@ -1,5 +1,8 @@
 link:https://github.com/emmo-repo/EMMO/wiki/Home[Home]
+[%collapsible]
 ====
+* link:https://github.com/emmo-repo/EMMO/wiki#welcome-to-the-emmo-wiki[Welcome]
+* link:https://github.com/emmo-repo/EMMO/wiki#emmo-resources[EMMO Resources]
 ====
 .link:https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction[EMMO Introduction]
 [%collapsible]
