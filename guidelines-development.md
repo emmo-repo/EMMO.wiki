@@ -15,7 +15,7 @@ In order to work efficiently and avoid misunderstandings, it is extremely import
 ## Classes
 
 > [!NOTE]
-> _Add basic list of classes suggested by Gerhard_
+> _**FIXME**: Add basic list of classes suggested by Gerhard._
 >
 > - Object
 > - Process
@@ -59,7 +59,7 @@ Figure 5 shows different causal relations between object or process entities. Wh
 Finally, Figure 6 shows more high-level relations between some important types of objects and processes.
 
 > [!NOTE]
-> _update figure to the classes suggested by Gerhard_
+> _**FIXME**: Update figure to the classes suggested by Gerhard._
 
 [[/images/basic-relations.png|basic-relations]]
 
