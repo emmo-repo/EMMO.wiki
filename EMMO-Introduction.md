@@ -1,30 +1,30 @@
 # Contents
-1. [The EMMO Ontology](#1-The-EMMO-Ontology) |
-   1.1. [EMMO Top Level](#11-EMMO-Top-Level) |
-   1.2. [EMMO Middle Level](#12-EMMO-Middle-Level) |
-   1.3. [Reference Level](#13-Reference-Level) |
-   1.4. [Domain Ontologies](#14-Domain-Ontologies) |
-2. [EMMO Conceptual Subset for Practical Applications](#2-EMMO-Conceptual-Subset-for-Practical-Applications) |
-   2.1. [4D Approach](#21-4D-Approach) |
-   2.2. [Object and Process](#22-Object-and-Process) |
-   2.3. [Mereological Relations](#23-Mereological-Relations) |
-        - [Proper Overlap](#Proper-Overlap) |
-        - [Spatial and Temporal Parts](#Spatial-and-Temporal-Parts) |
-   2.4. [Causation](#24-Causation) |
-   2.5. [Semiotic Framework](#25-Semiotic-Framework) |
-        - [Semiosis](#Semiosis) |
-        - [Properties, Quantities and Units](#Properties-Quantities-and-Units) |
-   2.6. [Workflows and Knowledge Generation](#26-Workflows-and-Knowledge-Generation) |
-3. [Conceptualisation Methodology](#3-Conceptualisation-Methodology) |
-   3.1. [The EMMO Conceptualisation Board](#31-The-EMMO-Conceptualisation-Board) |
-   3.2. [Object and Process Class Concepts](#32-Object-and-Process-Class-Concepts) |
-   3.3. [Mereocausal Representation of User Cases](#33-Mereocausal-Representation-of-User-Cases) |
-   3.4. [Properties Association](#34-Properties-Association) |
-   3.5. [Workflows](#35-Workflows)|
-4. [Example OWL 2 DL Ontology](#4-Example-OWL-2-DL-Ontology) |
-5. [Data Mapping Example](#5-Data-Mapping-Example) |
-6. [Annex I](#6-Annex-I) |
-   6.1. [Turtle Serialization of the CoBRAIN Ontology](#61-Turtle-Serialization-of-the-CoBRAIN-Ontology) |
+1. [The EMMO Ontology](#1-The-EMMO-Ontology)
+   1. [EMMO Top Level](#11-EMMO-Top-Level)
+   2. [EMMO Middle Level](#12-EMMO-Middle-Level)
+   3. [Reference Level](#13-Reference-Level)
+   4. [Domain Ontologies](#14-Domain-Ontologies)
+2. [EMMO Conceptual Subset for Practical Applications](#2-EMMO-Conceptual-Subset-for-Practical-Applications)
+   1. [4D Approach](#21-4D-Approach)
+   2. [Object and Process](#22-Object-and-Process)
+   3. [Mereological Relations](#23-Mereological-Relations)
+      - [Proper Overlap](#Proper-Overlap)
+      - [Spatial and Temporal Parts](#Spatial-and-Temporal-Parts)
+   4. [Causation](#24-Causation)
+   5. [Semiotic Framework](#25-Semiotic-Framework)
+      - [Semiosis](#Semiosis)
+      - [Properties, Quantities and Units](#Properties-Quantities-and-Units)
+   6. [Workflows and Knowledge Generation](#26-Workflows-and-Knowledge-Generation)
+3. [Conceptualisation Methodology](#3-Conceptualisation-Methodology)
+   1. [The EMMO Conceptualisation Board](#31-The-EMMO-Conceptualisation-Board)
+   2. [Object and Process Class Concepts](#32-Object-and-Process-Class-Concepts)
+   3. [Mereocausal Representation of User Cases](#33-Mereocausal-Representation-of-User-Cases)
+   4. [Properties Association](#34-Properties-Association)
+   5. [Workflows](#35-Workflows)|
+4. [Example OWL 2 DL Ontology](#4-Example-OWL-2-DL-Ontology)
+5. [Data Mapping Example](#5-Data-Mapping-Example)
+6. [Annex I](#6-Annex-I)
+   1. [Turtle Serialization of the CoBRAIN Ontology](#61-Turtle-Serialization-of-the-CoBRAIN-Ontology)
 
 
 # 1 The EMMO Ontology
@@ -105,16 +105,17 @@ ontologies are intended to be used by domain ontologies and imported separately 
 
 #### Table 1 – EMMO Reference Level Modules
 
-| Reference Domain | IRI |
-| -- | -- |
-| Materials | http://emmo.info/emmo/multiperspective/materials |
-| Math | http://emmo.info/emmo/multiperspective/math |
-| Models | http://emmo.info/emmo/multiperspective/models |
-| Properties | http://emmo.info/emmo/multiperspective/properties |
-| Metrology | http://emmo.info/emmo/multiperspective/metrology |
-| Isq | http://emmo.info/emmo/multiperspective/isq |
-| Siunits | http://emmo.info/emmo/domain/siunits |
-| Chemistry | http://emmo.info/emmo/multiperspective/chemistry |
+| Reference Domain | IRI                                               |
+|------------------|---------------------------------------------------|
+| Materials        | http://emmo.info/emmo/multiperspective/materials  |
+| Math             | http://emmo.info/emmo/multiperspective/math       |
+| Models           | http://emmo.info/emmo/multiperspective/models     |
+| Properties       | http://emmo.info/emmo/multiperspective/properties |
+| Metrology        | http://emmo.info/emmo/multiperspective/metrology  |
+| Isq              | http://emmo.info/emmo/multiperspective/isq        |
+| Siunits          | http://emmo.info/emmo/domain/siunits              |
+| Chemistry        | http://emmo.info/emmo/multiperspective/chemistry  |
+|                  |                                                   |
 
 ## 1.4 Domain Ontologies
 Currently there are several domain ontologies in development that use EMMO as the top and middle level
@@ -123,22 +124,22 @@ following table lists the public EMMO-based domain ontologies that we are aware 
 
 #### Table 2 - EMMO Domain Modules
 
-| Reference Domain | IRI |
-| -- | -- |
-| Characterisation Methodology Domain Ontology (CHAMEO) | https://github.com/emmo-repo/domain-characterisation-methodology |
-| Battery Interface Ontology (BattINFO) | https://github.com/BIG-MAP/BattINFO |
-| General Process Ontology (GPO) | https://github.com/General-Process-Ontology/ontology |
-| Ontology for the Battery Value Chain (BVC) | https://github.com/Battery-Value-Chain-Ontology/ontology |
-| Crystallography | https://github.com/emmo-repo/domain-crystallography |
-| CIF ontology | https://github.com/emmo-repo/CIF-ontology |
-| Domain Ontology for Additive Manufacturing (DOAM) | https://github.com/emmo-repo/doam |
-| Mechanical Testing | https://github.com/emmo-repo/domain-mechanical-testing |
-| Microstructure domain ontology | https://github.com/emmo-repo/domain-ontology |
-| Datamodel ontology | https://github.com/emmo-repo/datamodel-ontology |
-| Mappings ontology | https://github.com/emmo-repo/domain-mappings |
-| Open Translation Environment Interface Ontologies (OTEIO) | https://github.com/emmo-repo/oteio |
-| Atomistic and Electronic Modelling | https://github.com/emmo-repo/domain-atomistic |
-| EMMO example domain ontologies | https://github.com/emmo-repo/EMMO/tree/master/domain |
+| Reference Domain                                          | IRI                                                              |
+|-----------------------------------------------------------|------------------------------------------------------------------|
+| Characterisation Methodology Domain Ontology (CHAMEO)     | https://github.com/emmo-repo/domain-characterisation-methodology |
+| Battery Interface Ontology (BattINFO)                     | https://github.com/BIG-MAP/BattINFO                              |
+| General Process Ontology (GPO)                            | https://github.com/General-Process-Ontology/ontology             |
+| Ontology for the Battery Value Chain (BVC)                | https://github.com/Battery-Value-Chain-Ontology/ontology         |
+| Crystallography                                           | https://github.com/emmo-repo/domain-crystallography              |
+| CIF ontology                                              | https://github.com/emmo-repo/CIF-ontology                        |
+| Domain Ontology for Additive Manufacturing (DOAM)         | https://github.com/emmo-repo/doam                                |
+| Mechanical Testing                                        | https://github.com/emmo-repo/domain-mechanical-testing           |
+| Microstructure domain ontology                            | https://github.com/emmo-repo/domain-ontology                     |
+| Datamodel ontology                                        | https://github.com/emmo-repo/datamodel-ontology                  |
+| Mappings ontology                                         | https://github.com/emmo-repo/domain-mappings                     |
+| Open Translation Environment Interface Ontologies (OTEIO) | https://github.com/emmo-repo/oteio                               |
+| Atomistic and Electronic Modelling                        | https://github.com/emmo-repo/domain-atomistic                    |
+| EMMO example domain ontologies                            | https://github.com/emmo-repo/EMMO/tree/master/domain             |
 
 # 2 EMMO Conceptual Subset for Practical Applications
 The complexity of the EMMO ontology is something that cannot be easily handled by a non-expert in formal
