@@ -1,4 +1,5 @@
 # Contents
+
 1. [The EMMO Ontology](#1-The-EMMO-Ontology)
    1. [EMMO Top Level](#11-EMMO-Top-Level)
    2. [EMMO Middle Level](#12-EMMO-Middle-Level)
@@ -20,11 +21,11 @@
    2. [Object and Process Class Concepts](#32-Object-and-Process-Class-Concepts)
    3. [Mereocausal Representation of User Cases](#33-Mereocausal-Representation-of-User-Cases)
    4. [Properties Association](#34-Properties-Association)
-   5. [Workflows](#35-Workflows)|
+   5. [Workflows](#35-Workflows)
 4. [Example OWL 2 DL Ontology](#4-Example-OWL-2-DL-Ontology)
 5. [Data Mapping Example](#5-Data-Mapping-Example)
 6. [Annex I](#6-Annex-I)
-   1. [Turtle Serialization of the CoBRAIN Ontology](#61-Turtle-Serialization-of-the-CoBRAIN-Ontology)
+   1. [Abbreviations](#61-Abbreviations)
 
 
 # 1 The EMMO Ontology
@@ -423,3 +424,23 @@ spreadsheet will be imported into the knowledge graph thanks to the related mapp
 
 ![Nanoindentation Mapping](https://github.com/emmo-repo/EMMO/assets/157598750/ed0bc160-ee0b-4ad0-b558-bd94ecff2ef1)
 #### Figure 30 - Nanoindentation Mapping
+
+
+# 6 Annex
+
+## 6.1 Abbreviations
+
+| Abbreviation | Definition                                      |
+|:------------:|:------------------------------------------------|
+| CHADA        | Characterisation Data                           |
+| DB           | Database                                        |
+| DMP          | Data Management Plan                            |
+| EMCC         | The European Materials Characterisation Council |
+| EMMC         | The European Materials Modelling Council        |
+| EMMO         | Elementary Multiperspective Material Ontology   |
+| ISQ          | International System of Quantities ISO 80000    |
+| KB           | Knowledge Base                                  |
+| KME          | Knowledge Management Environment                |
+| MODA         | Materials Modelling Data                        |
+| OTE          | Open Translation Environment                    |
+| TRL          | Technology Readiness Level                      |
