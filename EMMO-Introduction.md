@@ -24,7 +24,7 @@
    5. [Workflows](#35-Workflows)
 4. [Example OWL 2 DL Ontology](#4-Example-OWL-2-DL-Ontology)
 5. [Data Mapping Example](#5-Data-Mapping-Example)
-6. [Annex I](#6-Annex-I)
+6. [Annex](#6-Annex)
    1. [Abbreviations](#61-Abbreviations)
 
 
