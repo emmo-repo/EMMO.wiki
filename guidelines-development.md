@@ -9,34 +9,53 @@ Based on lessons learned from a range of EU projects (OntoTrans, OntoCommons, Op
 
 Each of these steps are further elaborated on in the following sub-sections.
 
+
 ## Use case
-In order to work efficiently and avoid misunderstandings, it is extremely important to start by defining and agreeing on the purpose and what you want to express with the domain ontology. It is very helpful to have one or a few use cases in mind before you start defining the concepts.  The use case, purpose and scope of the ontology can be documented in the ontology itself using `dcterms:abstract` from [Dublin Core]. See Section [Ontology metadata] for additional recommendations for how to document a domain ontology.
+In order to work efficiently and avoid misunderstandings, it is extremely important to start by defining and agreeing on the purpose and what you want to express with the domain ontology.
+It is very helpful to have one or a few use cases in mind before you start defining the concepts.
+The use case, purpose and scope of the ontology can be documented in the ontology itself using `dcterms:abstract` from [Dublin Core].
+See Section [Ontology metadata] for additional recommendations for how to document a domain ontology.
 
 ## Classes
+Define the classes that is needed for the use case.
 
-> [!NOTE]
-> _**FIXME**: Add basic list of classes suggested by Gerhard._
->
-> - Object
-> - Process
->   - Measurement
->   - Simulation
->   - TechnologyProcess
-> - Data
->   - Dataset
->   - Datum
->   - Software
-> - Role
->   - Agent
-> - Material
-> - Property
+[[/images/base-classes.png|base-classes]]
 
-List the objects (materials, samples, agents, datasets, software codes, etc…) and processes (measurements, simulations, technological processes, workflows, etc…) you need. If you have several levels of generality, like
+Figure 1. Basic types of classes.
+
+A good starting point is to consider the basic set of classes shown in Figure 1.
+These classes are further elaborated on below:
+
+- **Process**: The different types of processes that are needed.
+  Processes always has a temporal evolution.
+  Common types of processes include **Measurement**, **Simulation** and **TechnologicalProcess** (e.g. manufacturing).
+  Each of these may be a workflow consisting of a set of tasks.
+  The input or output of a process is an **Object**.
+- **Object**: Are the complement of *Process*, hence objects maintains their identity through their life.
+  In addition to be the input and output of processes, objects may computer systems, production systems, files on a hard drive, etc.
+  Object individuals are typically also individual of other classes. For instance, objects that are input and output of a process, will typically also be **Data** or **Material**.
+- **Data**: In EMMO data is contrast (variation of properties) that is encoded by an agent and that can be decoded by another agent according to a specific rule.
+- **Material**: An amount of matter substance.
+  A material individual (e.g. nitrogen) can represent any state of matter or phase.
+  It will typically also be an individual of other classes (e.g. Gas), revealing the actual form in which the material is found.
+  Since EMMO is nomenalistic, will objects that have a physical manifistation also be a material.
+- **Property**: A *sign* that stands for an object, obtained through a well-defined procedure (like a characterisation procedure or a modelling workflow).
+  [Quantities] are most likely the most relevant types of properties in physics-based domain ontologies.
+  For more background, please refer to the sections about [semiotics] and [properties] in the introduction.
+
+  A property is atomic in the sense that is aimed to deliver one and only one aspect of the object according to one code, such as the color with one sign (e.g., black) or a quantitative property (e.g., 1.4 kg).
+  If more than one aspect of the object is described, it is a **Description** (which is a collection of properties).
+- **Role**: An entity that contributes to a **Whole** (and is related to it through a parthood relations).
+  See [holism] for more details.
+
+Classes are organised hierarchically, in a so-called *taxonomy* (categorisation according to generality).
+For example:
 
     Object --> Constituent --> MicrostructureConstituent --> Grain --> CementGrain --> UnhydratedCementGrain
 
-it may be helpful to use a simple graphical tool to visualise how the objects and processes  are related hierarchically (taxonomically).
-All objects and processes should have unique IRIs and descriptive labels and elucidations.
+It may be helpful to use a simple graphical tool to visualise how the classes are related taxonomically.
+
+All classes should at minimum have a unique IRI, a descriptive label and a description (elucidation).
 
 
 ## Relations
@@ -58,15 +77,14 @@ Figure 5 shows different causal relations between object or process entities. Wh
 
 Finally, Figure 6 shows more high-level relations between some important types of objects and processes.
 
-> [!NOTE]
-> _**FIXME**: Update figure to the classes suggested by Gerhard._
-
 [[/images/basic-relations.png|basic-relations]]
 
 *Figure 6. Basic relationships between core concepts. The dual nature of Dataset/Description and Datum/Property is not necessary, but common when dealing with experimental and modelling datasets that have been determined through a semiotic process. The black arrows represent rdf:type relations.*
 
+
 ## Properties
 List all the properties that are used in the use case. A property is atomic, meaning that is not an aggregate of other properties relating to the same object (a collection of properties referring to the same object is called a description). Relate physical entities and processes to their properties/descriptions using the semiotic relation hasProperty/hasDescription.
+
 
 ## Datatypes
 In use cases where you want to store the actual data in the knowledge base, a datatype should be assigned to the datum/properties.
@@ -80,3 +98,7 @@ In use cases where you want to store the actual data in the knowledge base, a da
 [excel2onto]: https://emmo-repo.github.io/EMMOntoPy/stable/tools-instructions/#excel2onto
 [Protégé]: https://protege.stanford.edu/
 [Domain Ontology for Concrete]: https://github.com/emmo-repo/domain-concrete
+[holism]: https://w3id.org/emmo#EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62
+<!-- [holism]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#holism -->
+[semiotics]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#25-semiotic-framework
+[properties]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#properties-quantities-and-units
