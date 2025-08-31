@@ -51,7 +51,7 @@ These classes are further elaborated on below:
 Classes are organised hierarchically, in a so-called *taxonomy* (categorisation according to generality).
 For example:
 
-    Object --> Constituent --> MicrostructureConstituent --> Grain --> CementGrain --> UnhydratedCementGrain
+    Object <-- Constituent <-- MicrostructureConstituent <-- Grain <-- CementGrain <-- UnhydratedCementGrain
 
 It may be helpful to use a simple graphical tool to visualise how the classes are related taxonomically.
 
