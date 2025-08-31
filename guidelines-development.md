@@ -93,7 +93,7 @@ In use cases where you want to store the actual data in the knowledge base, a da
 
 [1]: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10296887
 [Dublin Core]: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
-[Ontology metadata]: xxx
+[Ontology metadata]: https://github.com/emmo-repo/EMMO/wiki/guidelines-best-practices#ontology-metadata
 [mereocausal theory]: https://github.com/emmo-repo/EMMO/wiki/Mereocausality
 [excel2onto]: https://emmo-repo.github.io/EMMOntoPy/stable/tools-instructions/#excel2onto
 [Protégé]: https://protege.stanford.edu/
