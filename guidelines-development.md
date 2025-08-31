@@ -46,6 +46,7 @@ These classes are further elaborated on below:
   A property is atomic in the sense that is aimed to deliver one and only one aspect of the object according to one code, such as the color with one sign (e.g., black) or a quantitative property (e.g., 1.4 kg).
   If more than one aspect of the object is described, it is a **Description** (which is a collection of properties).
 - **Role**: An entity that contributes to a **Whole** (and is related to it through a parthood relations).
+  An important type of role is **Agent**, which is a participant to a process that drives the process.
   See [holism] for more details.
 
 Classes are organised hierarchically, in a so-called *taxonomy* (categorisation according to generality).
