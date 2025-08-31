@@ -79,7 +79,7 @@ Finally, Figure 6 shows more high-level relations between some important types o
 
 [[/images/basic-relations.png|basic-relations]]
 
-*Figure 6. Basic relationships between core concepts. The dual nature of Dataset/Description and Datum/Property is not necessary, but common when dealing with experimental and modelling datasets that have been determined through a semiotic process. The black arrows represent rdf:type relations.*
+*Figure 6. Basic relationships between core concepts. The dual nature of Dataset/Description and Datum/Property is not necessary, but common when dealing with experimental and modelling datasets that have been determined through a semiotic process.
 
 
 ## Properties
