@@ -27,7 +27,7 @@ A good starting point is to consider the basic set of EMMO classes shown in Figu
 These classes are further elaborated on below:
 
 - **Process**: The different types of processes that are needed.
-  Processes always has a temporal evolution.
+  Processes always have a temporal evolution.
   Common types of processes include **Measurement**, **Simulation** and **TechnologicalProcess** (e.g. manufacturing).
   Each of these may be a workflow consisting of a set of tasks.
   The input or output of a process is an **Object**.
