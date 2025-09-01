@@ -35,7 +35,13 @@ These classes are further elaborated on below:
   In addition to be the input and output of processes, objects may computer systems, production systems, files on a hard drive, etc.
   Object individuals are typically also individual of other classes. For instance, objects that are input and output of a process, will typically also be **Data** or **Material**.
 - **Data**: In EMMO data is contrast (variation of properties) that is encoded by an agent and that can be decoded by another agent according to a specific rule.
-  Common Data subclasses includes **Datum** (self-consistent encoded data entity), **Dataset** (encoded data made of more than one datum) and **Software**.
+  Common Data subclasses includes **Datum** (self-consistent encoded data entity), **Dataset** (encoded data made of more than one datum) and **Software** (encoded data).
+
+  A software is encoded data residing on a memory storage.
+  During a simulation process, a temporal part of the software individual is loaded into the CPU and executed.
+  Hence, it is only a temporal part of the software that takes part of the simulation (and may be assigned a role in the simulation).
+  This distinction is important, since the same software can be used for different purposes and may therefore have different roles in different simulations.
+
 - **Material**: An amount of matter substance.
   A material individual (e.g. nitrogen) can represent any state of matter or phase.
   It will typically also be an individual of other classes (e.g. Gas), revealing the actual form in which the material is found.
