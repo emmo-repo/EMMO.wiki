@@ -7,7 +7,7 @@ Based on lessons learned from a range of EU projects (OntoTrans, OntoCommons, Op
 * [datatypes](#datatypes)
 
 Each of these steps are further elaborated on in the following sub-sections.
-Note that even through these steps follows a logical order, the development of a domain ontology is in reality an iterative process.
+Note that even through these steps follow a logical order, the development of a domain ontology is in reality an iterative process.
 
 
 ## Use case
