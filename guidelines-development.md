@@ -77,15 +77,25 @@ Figure 5 shows different causal relations between object or process entities. Wh
 
 *Figure 5. Causal relations. Can be temporal (unfold in time, directed) or spatial (unfold in space, symmetric) as well as direct or indirect.*
 
-Finally, Figure 6 shows more high-level relations between some important types of objects and processes.
+Finally, Figure 6 shows a somewhat arbitrary selection of more high-level relations between some important types of objects and processes.
+Here is a brief description of these relations (object properties):
+
+- **hasInput**/**hasOutput**: Relates a process to its input and output.
+- **isAfter**: A causal relation that relates a process step to the previous process step (essentially specifying a *workflow*, where each of the process step are a *task*, i.e. a temporal part of the workflow).
+  *isAfter* only implies that the subject of the relation comes after the object, but says nothing about whether this is a direct or indirect causal relation.
+  This make sense in many workflows that can be further detailed by inserting substeps between the specified process steps.
+- **processedFrom**: A causal relation that relates the output to the input of a process. This relation is inferred by the reasoner.
+- **hasAgent**: Relates a process caused by an agent (a so-called *Agency*) to the agent.
+- **participatesTo**: A general proper overlap relation (see Figure 4) that relates an object to a process.
+  In Figure 6. it is used to relate the software to the a simulation process.
+- **hasProperty**/**hasDescription**: Semiotic relation that relates the object (referent) in a semiotic process to a property/description assigned to the object by an interpreter.
+- **hasPortionPart**: A general parthood relation that relates an [Item] to one of its proper parts.
+  In Figure 6. it is used to relate a description to one of its property parts.
 
 [[/images/basic-relations.png|basic-relations]]
 
-*Figure 6. Basic relationships between core concepts. The dual nature of Dataset/Description and Datum/Property is not necessary, but common when dealing with experimental and modelling datasets that have been determined through a semiotic process.
+*Figure 6. Basic relationships between core concepts. The dual nature of Dataset/Description and Datum/Property is not necessary, but common when dealing with experimental and modelling datasets that have been determined through a semiotic process.*
 
-
-## Properties
-List all the properties that are used in the use case. A property is atomic, meaning that is not an aggregate of other properties relating to the same object (a collection of properties referring to the same object is called a description). Relate physical entities and processes to their properties/descriptions using the semiotic relation hasProperty/hasDescription.
 
 
 ## Datatypes
@@ -104,3 +114,4 @@ In use cases where you want to store the actual data in the knowledge base, a da
 <!-- [holism]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#holism -->
 [semiotics]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#25-semiotic-framework
 [properties]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#properties-quantities-and-units
+[Item]: https://w3id.org/emmo#EMMO_eb3a768e_d53e_4be9_a23b_0714833c36de
