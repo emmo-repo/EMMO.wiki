@@ -30,9 +30,8 @@ These classes are further elaborated on below:
   Processes always have a temporal evolution.
   Common types of processes include **Measurement**, **Simulation** and **TechnologicalProcess** (e.g. manufacturing).
   Each of these may be a workflow consisting of a set of tasks.
-  The input or output of a process is an **Object**.
 - **Object**: Are the complement of *Process*, hence objects maintains their identity through their life.
-  In addition to be the input and output of processes, objects may computer systems, production systems, files on a hard drive, etc.
+  Objects may computer systems, production systems, files on a hard drive, etc.
   Object individuals are typically also individual of other classes. For instance, objects that are input and output of a process, will typically also be **Data** or **Material**.
 - **Data**: In EMMO data is contrast (variation of properties) that is encoded by an agent and that can be decoded by another agent according to a specific rule.
   Common Data subclasses includes **Datum** (self-consistent encoded data entity), **Dataset** (encoded data made of more than one datum) and **Software** (encoded data).
