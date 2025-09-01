@@ -23,7 +23,7 @@ Define the classes that are needed for the use case.
 
 *Figure 1. Basic types of classes.*
 
-A good starting point is to consider the basic set of classes shown in Figure 1.
+A good starting point is to consider the basic set of EMMO classes shown in Figure 1.
 These classes are further elaborated on below:
 
 - **Process**: The different types of processes that are needed.
