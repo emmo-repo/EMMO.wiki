@@ -1,12 +1,13 @@
 # Development of EMMO-based domain ontologies
 Based on lessons learned from a range of EU projects (OntoTrans, OntoCommons, OpenModel, DOME 4.0, CoBRAIN and MatCHMaker), it is recommended that the development domain ontologies follows a general methodology consisting of the following steps:
 
-1. [use case](#use-case)
-2. [classes](#classes)
-3. [relations](#relations)
-4. [datatypes](#datatypes)
+* [use case](#use-case)
+* [classes](#classes)
+* [relations](#relations)
+* [datatypes](#datatypes)
 
 Each of these steps are further elaborated on in the following sub-sections.
+Note that even through these steps follows a logical order, the development of a domain ontology is in reality an iterative process.
 
 
 ## Use case
