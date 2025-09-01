@@ -9,7 +9,6 @@ Using the excel2onto tool together with the above-described workflow, has proven
 
 
 
-[1]: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10296887
 [Dublin Core]: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 [Ontology metadata]: xxx
 [mereocausal theory]: https://github.com/emmo-repo/EMMO/wiki/Mereocausality
