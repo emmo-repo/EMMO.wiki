@@ -39,18 +39,18 @@ These classes are further elaborated on below:
 
   A software is encoded data residing on a memory storage.
   During a simulation process, a temporal part of the software individual is loaded into the CPU and executed.
-  Hence, it is only a temporal part of the software that takes part of the simulation (and may be assigned a role in the simulation).
+  Hence, it is only a temporal part of the software that takes part in the simulation (and may be assigned a role in the simulation).
   This distinction is important, since the same software can be used for different purposes and may therefore have different roles in different simulations.
 
 - **Material**: An amount of matter substance.
   A material individual (e.g. nitrogen) can represent any state of matter or phase.
   It will typically also be an individual of other classes (e.g. Gas), revealing the actual form in which the material is found.
-  Since EMMO is nomenalistic, will objects that have a physical manifistation also be a material.
+  Since EMMO is nominalistic, objects that have a physical manifestation can also be regarded as a material.
 - **Property**: A *sign* that stands for an object, obtained through a well-defined procedure (like a characterisation procedure or a modelling workflow).
   [Quantities] are most likely the most relevant types of properties in physics-based domain ontologies.
   For more background, please refer to the sections about [semiotics] and [properties] in the introduction.
 
-  A property is atomic in the sense that is aimed to deliver one and only one aspect of the object according to one code, such as the color with one sign (e.g., black) or a quantitative property (e.g., 1.4 kg).
+  A property is atomic in the sense that it aims to deliver one and only one aspect of the object according to one code, such as the color with one sign (e.g., black) or a quantitative property (e.g., 1.4 kg).
   If more than one aspect of the object is described, it is a **Description** (which is a collection of properties).
 - **Role**: An entity that contributes to a **Whole** (and is related to it through a parthood relations).
   An important type of role is **Agent**, which is a participant to a process that drives the process.
