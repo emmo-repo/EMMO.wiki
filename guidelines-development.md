@@ -91,6 +91,7 @@ Here is a brief description of these relations (object properties):
 - **hasProperty**/**hasDescription**: Semiotic relation that relates the object (referent) in a semiotic process to a property/description assigned to the object by an interpreter.
 - **hasPortionPart**: A general parthood relation that relates an [Item] to one of its proper parts.
   In Figure 6. it is used to relate a description to one of its property parts.
+  See [mereocausality] for other parthood relations and more details.
 
 [[/images/basic-relations.png|basic-relations]]
 
@@ -114,4 +115,5 @@ In use cases where you want to store the actual data in the knowledge base, a da
 <!-- [holism]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#holism -->
 [semiotics]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#25-semiotic-framework
 [properties]: https://github.com/emmo-repo/EMMO/wiki/EMMO-Introduction#properties-quantities-and-units
+[mereocausality]: https://github.com/emmo-repo/EMMO/wiki/Mereocausality#Mereocausality
 [Item]: https://w3id.org/emmo#EMMO_eb3a768e_d53e_4be9_a23b_0714833c36de
