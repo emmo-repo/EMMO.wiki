@@ -4,8 +4,7 @@ Based on lessons learned from a range of EU projects (OntoTrans, OntoCommons, Op
 1. [use case](#use-case)
 2. [classes](#classes)
 3. [relations](#relations)
-4. [properties](#properties)
-5. [datatypes](#datatypes)
+4. [datatypes](#datatypes)
 
 Each of these steps are further elaborated on in the following sub-sections.
 
