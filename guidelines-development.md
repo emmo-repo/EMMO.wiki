@@ -17,7 +17,7 @@ The use case, purpose and scope of the ontology can be documented in the ontolog
 See Section [Ontology metadata] for additional recommendations for how to document a domain ontology.
 
 ## Classes
-Define the classes that is needed for the use case.
+Define the classes that are needed for the use case.
 
 [[/images/base-classes.png|base-classes]]
 
