@@ -21,7 +21,7 @@ Define the classes that is needed for the use case.
 
 [[/images/base-classes.png|base-classes]]
 
-Figure 1. Basic types of classes.
+*Figure 1. Basic types of classes.*
 
 A good starting point is to consider the basic set of classes shown in Figure 1.
 These classes are further elaborated on below:
