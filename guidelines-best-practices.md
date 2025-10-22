@@ -184,7 +184,7 @@ To backport a fix into an older release, we recommend the following procedure (a
 2. Apply the fix, e.g. by cherry-picking.
 3. Test and ensure that everything works as expected.
 4. When everything works, rename the branch (e.g. to "tmp") and create the release tagged with the targeted version number.
-5. Remove the "tmp" branch.
+5. Remove the renamed branch.
 
 [[/images/branching-model-backporting.png|branching-model-backporting]]
 
