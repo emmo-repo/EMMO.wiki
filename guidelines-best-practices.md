@@ -174,6 +174,24 @@ Hence, it is a good idea to create an initial 0.0.1 release early on in the deve
 In collaborative development, it is good practice to require that all pushes to the master and release branches should be done via reviewed pull requests.
 
 
+### Backport a fix to an older release
+To backport a fix into an older release, we recommend the following procedure (also shown in Figure 13):
+
+1. Create a new backport release branch based on the old release that should be fixed.
+   As for standard release branches, name the branch after the intended release version number.
+   For backport releases, you can start with the version number of the old release and append "-bp1" for the first backport release, "-bp2" for the second backport
+   release and so forth...
+2. Apply the fix, e.g. by cherry-picking.
+3. Test and ensure that everything works as expected.
+4. When everything works, rename the branch (e.g. to "tmp") and create the release tagged with the targeted version number.
+5. Remove the "tmp" branch.
+
+[[/images/branching-model-backporting.png|branching-model-backporting]]
+
+*Figure 13. Recommended git branching strategy for creating backport releases.*
+
+
+
 ## Namespaces and IRIs
 The namespaces and IRIs of EMMO-based domain ontologies should adhere to the following set of rules:
 
@@ -272,7 +290,7 @@ A toolkit is under development that will simplify setting up the CI/CD even furt
 1. Create a branch named gh-pages and enable GitHub Pages as described in Section [What to put under version control].
 
 2. Copy the `.github/` directory from e.g. [domain-concrete] into the repository for the domain ontology.
-   This can be achieved by running the commands listed in Figure 13.
+   This can be achieved by running the commands listed in Figure 14.
 
    ```bash
    # Name of domain ontology, replace "blackholes" with name of your ontology
@@ -296,7 +314,7 @@ A toolkit is under development that will simplify setting up the CI/CD even furt
    git push origin master
    ```
 
-   *Figure 13. Commands for setting up CI/CD workflow in a GitHub repository for an EMMO-based domain ontology.*
+   *Figure 14. Commands for setting up CI/CD workflow in a GitHub repository for an EMMO-based domain ontology.*
 
 This will create a .github/` directory and setup a CI/CD system that will:
 
