@@ -179,8 +179,7 @@ To backport a fix into an older release, we recommend the following procedure (a
 
 1. Create a new backport release branch based on the old release that should be fixed.
    As for standard release branches, name the branch after the intended release version number.
-   For backport releases, you can start with the version number of the old release and append "-bp1" for the first backport release, "-bp2" for the second backport
-   release and so forth...
+   Since it only makes sense to backport major and minor releases, the version number of a backport release will typically be the version of the old release with the patch number increased.
 2. Apply the fix, e.g. by cherry-picking.
 3. Test and ensure that everything works as expected.
 4. When everything works, rename the branch (e.g. to "tmp") and create the release tagged with the targeted version number.
@@ -280,7 +279,12 @@ The list below includes common annotations used in domain ontologies:
 
 ## Versioning
 Use semantic versioning for all version numbers. For details, see https://semver.org/.
-Examples: `0.0.1`, `0.3.14`, `1.10.2-beta`
+
+Short summary:
+* Version numbers are written `MAJOR.MINOR.PATCH`. May contain an optional pre-release version or build metadata. Examples: `0.0.1`, `0.3.14`, `1.10.2-beta`
+* Major version is increased for backward incompatible changes.
+* Minor version is increased for backward compatible changes.
+* Patch version is only increased for backward compatible bug fixes.
 
 
 ## Continuous testing and continuous deployment (CI/CD)
