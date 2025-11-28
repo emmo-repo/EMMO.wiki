@@ -73,10 +73,10 @@ These relations alone already provide a very powerful toolkit for the representa
 
 The most simple examples for mereology applications is about objects and their composition, in a **3D interpretation of entities**.  For example, a car can be decomposed up to its fundamental constituents in a mereological chain of proper part relations.
 
-```RDF turtle
+```turtle
 :car :hasProperPart :wheel, :engine .
 :engine :hasProperPart :piston .
-:piston :hasproperPart :metallic_material .
+:piston :hasProperPart :metallic_material .
 :metallic_material :hasProperPart :grain .
 :grain :hasProperPart :crystal_cell .
 :crystal_cell :hasProperPart :atom .
@@ -88,7 +88,7 @@ In this example we shift towards a **4D interpretation of entities**, that is so
 
 Let's make the example of an athlete and Olympic games. We can state that Tokyo and Rome marathons have been part of their respective Olympic games activities. Abebe Bikila took part in both marathons, meaning that his life overlapped the two events. This can be expressed as:
 
-```
+```turtle
 :TokyoMarathon :isProperPartOf :Olympics1964 .
 :RomeMarathon :isProperPartOf :Olympics1960 .
 :AbebeBikila :properOverlaps :TokyoMarathon, :RomeMarathon .
@@ -96,7 +96,7 @@ Let's make the example of an athlete and Olympic games. We can state that Tokyo 
 
 From the previous statement it is possible to infer the participation of Bikila to both Olympics games:
 
-```
+```turtle
 :AbebeBikila :properOverlaps :Olympics1960, :Olympics1964 .
 ```
 
@@ -104,11 +104,84 @@ From the previous statement it is possible to infer the participation of Bikila 
 
 Finally, an important feature of the EMMO is the commitment to the existence of a fundamental **'a-tomic'** (etymologically: in-divisibile) level for parts. This is expressed by defining the class of the entities that have no proper parts, that in the EMMO is called `:Quantum`, to avoid misunderstandings with the chemical concept of atom, and the assertion that every entity has at least a quantum part.
 
+This concept is elucidated in the following figure. We will call **macro-entity** every entity that is not a-tomic or, in other words, every entity which is not quantum. We will represent macroentities graphically as a white circle, while quantum entities are represented graphically as black filled circles.
+
+<img src="assets/image-20251128090817891.png" alt="image-20241207010936158" width="250" />
+
 What is the interpretation of `:Quantum`? It may be interpreted as an elementary particle between two fundamental forces interactions, but we need to wait the definition of causality to fully understand it.
 
 ## Causality
 
 The EMMO is not a spacetime-based but a **causality-based ontology**. The motivation is that if you want to develop an ontology for physics you have to seriously take into account relativity and quantum mechanics, and causality is a relation between events that is **invariant for special and general relativity** (we will take care later of quantum mechanics). So, every causal statement expressed by the EMMO is valid for every observer.
+
+### Causal Reductionism
+
+The first and foremost assumption of the EMMO is that **causality occurs at quantum parts level**. We can call this approach **causal reductionism**, since it is rooted on the fact that all physical phenomena may be explained as fundamental forces interactions between elementary particles, which is one of the major results of modern physics, and is formalised in the [Standard Model of Particle Physics](https://en.wikipedia.org/wiki/Standard_Model). 
+
+<img src="assets/image-20251128134410314.png" alt="image-20251128134410314" width="250" />
+
+A causal relation between two quantums can be formalised using EMMO concepts as:
+
+```turtle
+:q1 a :Quantum .
+:q2 a :Quantum .
+:q1 :isCauseOf :q2 .
+```
+
+In the EMMO the quantum parts play the role of elementary particles states, while causal relations are an expression of such interactions.
+
+### Causality of Fundamental Interactions
+
+But how causality can be used to represent fundamental particle interactions? The idea is to use already well assessed and universally adopted representational schema provided by **Feynman diagrams**, a quite simple and powerful way to represent graphically fundamental interactions with a one-to-one correspondence with the mathematical quantum field theory.
+
+For example, a simple electron-electron scattering phenomena can be represented as follows:
+
+<img src="assets/image-20251128133630656.png" alt="image-20251128133630656" width="550" />
+
+The interaction is represented causally by **connecting all particle before with all particles after the interactions with a causal relation**. This implies that all fundamental interactions are causally equivalent to a [complete bipartite graph](https://en.wikipedia.org/wiki/Complete_bipartite_graph). In turtle, a scattering interaction is represented as:  
+
+```turtle
+:q1 a :Quantum .
+:q2 a :Quantum .
+:q3 a :Quantum .
+:q4 a :Quantum .
+:q1 :isCauseOf :q3 , :q4 .
+:q2 :isCauseOf :q3 , :q4 .
+```
+
+More generally, any interaction between fundamental particles may be represented graphically as N particles in a specific state entering and some other M particles exiting the interaction bubble.   
+
+<img src="assets/image-20251128134019610.png" alt="image-20251128134019610" width="500" />
+
+It is interesting to notice that a complete bipartite graph can always be [embedded](https://en.wikipedia.org/wiki/Dimension_(graph_theory)) in a four-dimensional euclidean space, regardless of N and M. This means that the EMMO causal representation of fundamental interaction give raise to a **directed acyclic graph of dimension four**, just like the dimension of spacetime.
+
+A more compact and simplified representation of the complete bipartite graph interaction is also used, as follows:
+
+<img src="assets/image-20251128225910127.png" alt="image-20251128225910127" width="350" />
+
+### Macro-causality
+
+Causal reductionism is a very radical position. It implies that **any true ontological statement about the world must be done at elementary particle level**, or in EMMO jargon, at quantum level. However, it is true that in our everyday life we deal not with elementary particles but with macroentities, made of a multitude of quanta. Also it of course impossible, both epistemologically and practically, to always represent things by declaring all their countless quantum parts.
+
+So, while **atomism** and **causal reductionism** are the fundamental stances of the EMMO conceptualisation, they are intended to stay behind the scene. People should be able to declare, represent and work directly with macro-entities, benefitting from the consequences of these two stances without the need to declare explicitly everything that exists!
+
+#### Elementary Particles
+
+The first example of macro-entities are **elementary particles**. 
+
+A scattering event between two electrons can be represented as detailed causal graph between quanta (electrons before and after interaction). However, it is also possible to identify the electron elementary particle as **two quanta in causal relation**. Or it is possible to coalesce the bi-directional causality relations into a single symmetric one, called contacts, that represents the virtual particle exchange, i.e., the force carriers, shown in the Feynman diagram. Finally, we can get rid of the quantum level, and the quantum level causality, and focus directly on macro-entities relations.   
+
+<img src="assets/image-20251128233616402.png" alt="image-20251128233616402" style="zoom:80%;" /> Of course, the rightmost case doesn't imply that quantum level does not exist. Only that it has been chosen not to represent that level of detail. The contacts relation per se, **implies the existence of an underlying quantum level** that we choose here not to represent for simplicity, but whose existence and structure is implied by the theory 
+
+
+
+
+
+### Causal Relations Hierarchy
+
+![image-20251128233827112](assets/image-20251128233827112.png)
+
+![image-20251128233841239](assets/image-20251128233841239.png)
 
 ## References
 <a name="fn1"></a>[[1]](#_fn1) F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120<br>
