@@ -94,6 +94,14 @@ Let's make the example of an athlete and Olympic games. We can state that Tokyo 
 :AbebeBikila :properOverlaps :TokyoMarathon, :RomeMarathon .
 ```
 
+In a typical 4D graphical representation, where entities are expressed with both their spatial and temporal extensions, these facts as visualised as
+
+<img src="assets/image-20251201173505425.png" alt="image-20251201173505425" width="450" />
+
+and
+
+<img src="assets/image-20251201173531298.png" alt="image-20251201173531298"  width="500" />
+
 From the previous statement it is possible to infer the participation of Bikila to both Olympics games:
 
 ```turtle
