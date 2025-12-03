@@ -126,7 +126,7 @@ The EMMO is not a spacetime-based but a **causality-based ontology**. The motiva
 
 The first and foremost assumption of the EMMO is that **causality occurs at quantum parts level**. We can call this approach **causal reductionism**, since it is rooted on the fact that all physical phenomena may be explained as fundamental forces interactions between elementary particles, which is one of the major results of modern physics, and is formalised in the [Standard Model of Particle Physics](https://en.wikipedia.org/wiki/Standard_Model). 
 
-<img src="assets/image-20251128134410314.png" alt="image-20251128134410314" width="250" />
+<img src="assets/image-20251203135427052.png" alt="image-20251203135427052" width="30%" />
 
 A causal relation between two quantums can be formalised using EMMO concepts as:
 
@@ -136,7 +136,25 @@ A causal relation between two quantums can be formalised using EMMO concepts as:
 :q1 :isCauseOf :q2 .
 ```
 
+The relation `:isCauseOf` is the EMMO fundamental causal relation, the root of all more specialised causal relations of the entire framework. Since causal loops are not allowed by all standard physics models, the `:isCauseOf` relation is declared **irreflexive**, thus avoiding logical paradoxes and time arrow violations.  It follows that an entity cannot be the cause of itself.
+
+For completeness, also the complement relation `:isNotCauseOf` is included in the relation hierarchy, together with the `:causal` relation that groups all relations between entities that are based on causal criteria. 
+
+<img src="assets/image-20251203140032572.png" alt="image-20251203140032572" width="40%" />
+
 In the EMMO the quantum parts play the role of elementary particles states, while causal relations are an expression of such interactions.
+
+### Direct and Indirect Causality
+
+The first important characterisation of causality relation is about the existence or not-existence of intermediate entities between the causing and the affected entities. 
+
+We call **direct causality** a causality relation without intermediaries, while **indirect causality** is a causality relation with intermediaries. These relations are expressed in OWL as `:directlyCauses` and `:indirectlyCauses`, sub relations of the more general `:isCauseOf`.
+
+<img src="assets/image-20251203141117149.png" alt="image-20251203141117149" width="40%;" />
+
+`:indirectlyCauses` is **transitive**, while `:directlyCauses` is obviously not.
+
+<img src="assets/image-20251203140622915.png" alt="image-20251203140622915" width="50%" />
 
 ### Causality of Fundamental Interactions
 
@@ -161,17 +179,23 @@ More generally, any interaction between fundamental particles may be represented
 
 <img src="assets/image-20251128134019610.png" alt="image-20251128134019610" width="500" />
 
-It is interesting to notice that a complete bipartite graph can always be [embedded](https://en.wikipedia.org/wiki/Dimension_(graph_theory)) in a four-dimensional euclidean space, regardless of N and M. This means that the EMMO causal representation of fundamental interaction give raise to a **directed acyclic graph of dimension four**, just like the dimension of spacetime.
+It is interesting to notice that a complete bipartite graph can always be [embedded](https://en.wikipedia.org/wiki/Dimension_(graph_theory)) in a **four-dimensional euclidean space**, regardless of N and M. This means that the EMMO causal representation of fundamental interaction give raise to a **directed acyclic graph of dimension four**, just like the dimension of spacetime in relativity theory!
 
 A more compact and simplified representation of the complete bipartite graph interaction is also used, as follows:
 
 <img src="assets/image-20251128225910127.png" alt="image-20251128225910127" width="350" />
 
+
+
 ### Macro-causality
 
 Causal reductionism is a very radical position. It implies that **any true ontological statement about the world must be done at elementary particle level**, or in EMMO jargon, at quantum level. However, it is true that in our everyday life we deal not with elementary particles but with macroentities, made of a multitude of quanta. Also it of course impossible, both epistemologically and practically, to always represent things by declaring all their countless quantum parts.
 
-So, while **atomism** and **causal reductionism** are the fundamental stances of the EMMO conceptualisation, they are intended to stay behind the scene. People should be able to declare, represent and work directly with macro-entities, benefitting from the consequences of these two stances without the need to declare explicitly everything that exists!
+So, while **atomism** and **causal reductionism** are the fundamental stances of the EMMO conceptualisation, they are intended to stay behind the scene. People should be able to declare, represent and work directly with **macro-entities**, benefiting from the consequences of these two stances without the need to declare explicitly everything that exists!
+
+Extending causality to macro-entities requires the introduction of **macro-causality** relations, i.e., causality relations between two macro-entities that subsume some more fundamental quantum-level causal relations between their quantum constituents.
+
+They are better understood if we try to **rebuild from bottom (quantum) to top the physical entities that are the subject of physical sciences**: elementary particles, physical interactions, decays, quantum fields, classical fields, bound states (e.g., atoms, molecules).
 
 #### Elementary Particles
 
@@ -179,9 +203,13 @@ The first example of macro-entities are **elementary particles**.
 
 A scattering event between two electrons can be represented as detailed causal graph between quanta (electrons before and after interaction). However, it is also possible to identify the electron elementary particle as **two quanta in causal relation**. Or it is possible to coalesce the bi-directional causality relations into a single symmetric one, called contacts, that represents the virtual particle exchange, i.e., the force carriers, shown in the Feynman diagram. Finally, we can get rid of the quantum level, and the quantum level causality, and focus directly on macro-entities relations.   
 
-<img src="assets/image-20251128233616402.png" alt="image-20251128233616402" style="zoom:80%;" /> Of course, the rightmost case doesn't imply that quantum level does not exist. Only that it has been chosen not to represent that level of detail. The contacts relation per se, **implies the existence of an underlying quantum level** that we choose here not to represent for simplicity, but whose existence and structure is implied by the theory 
+<img src="assets/image-20251128233616402.png" alt="image-20251128233616402" style="zoom:80%;" /> Of course, choosing to represent electron particles interactions as in the rightmost case doesn't imply that quantum level is not present. Only that it has been chosen not to represent that level of detail. The contacts relation per se, **implies the existence of an underlying quantum level** that we choose here not to represent for simplicity, but whose existence and structure is implied by the theory.
 
 
+
+### Emergence of Spatial-Like Relations
+
+### Emergence of Temporal-Like Relations
 
 
 
