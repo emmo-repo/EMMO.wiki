@@ -11,7 +11,7 @@ The EMMO provides **framework for knowledge capture and interoperability** that 
 
 This Wiki provides an introduction to the **conceptualisation** beyond the EMMO, enabling a reader with some experience in applied sciences to understand the view of the world that has been formalised in the OWL ontology. 
 
-The Wiki is not intended to provide a detailed description of the EMMO conceptualisation and its First Order Logic (FOL) formalisation, because it would require readers with competencies spanning several scientific and philosophical fields. Instead, the Wiki will focus on the **EMMO OWL formalisation** (a subset of the FOL formalisation) and reduce the conceptualisation complexity to the minimum.  
+The Wiki focuses  on the **EMMO OWL** formalisation and reduce the conceptualisation complexity to the minimum. The EMMO OWL is only a subset of the more comprehensive and expressive **EMMO First Order Logic** formalisation (**EMMO FOL**), a more challenging journey through several scientific and philosophical fields that goes well beyond the scope of actual semantic applications, and is addressed in scientific journal publications. 
 
 See the sidebar to the right for specific sections.
 
