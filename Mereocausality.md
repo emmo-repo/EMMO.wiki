@@ -20,19 +20,19 @@ The basic relation that we introduce is **overlapping**, and represent the conce
 
 Referring to the figure showing three entities `:a`, `:b` and `:c`
 
-<img src="assets/image-20241206231249107.png" alt="image-20241206231249107" width="200" />
+<img src="images/Mereocausality/image-20241206231249107.png" alt="image-20241206231249107" width="200" />
 
 we can state that `:a :overlaps :b` and `:a notOverlaps :c`. It is evident that overlapping and non-overlapping are *symmetric*, since `:b :overlaps :a` and `:c :notOverlaps :a`. But while overlap is *reflexive*, since an entity is always overlapping itself `:a :overlaps :a` , non-overlapping is *irreflexive*, since an entity never non-overlaps itself.
 
 The following figure shows all possible cases expressed by `:a :overlaps :b`
 
-<img src="assets/image-20241206231648157.png" alt="image-20241206231648157" width="500" />
+<img src="images/Mereocausality/image-20241206231648157.png" alt="image-20241206231648157" width="500" />
 
 ### Parthood and Equality
 
 Now, let's start to distinguish between the above overlapping cases introducing the **parthood** relation, expressed by `:hasPart` that describes when an entity is completely contained into another. It is clear that in both cases
 
-<img src="assets/image-20241206233746410.png" alt="image-20241206233746410" width="200" />
+<img src="images/Mereocausality/image-20241206233746410.png" alt="image-20241206233746410" width="200" />
 
 `a` is in relation with `b` with the expression  `:a :hasPart :b` . The parthood relation characteristics are:
 
@@ -48,7 +48,7 @@ The inverse relation of `:hasPart` is `:isPartOf` and shares the same characteri
 
 What about the remaining two overlapping cases? It seems that in both cases `:a` is always covered totally or partially by `:b`, without equality. This concept is capture by overcrossing, expressed by `:isOvercrossedBy`.
 
-<img src="assets/image-20241207004318830.png" alt="image-20241207004318830" width="300" />
+<img src="images/Mereocausality/image-20241207004318830.png" alt="image-20241207004318830" width="300" />
 
 Both cases are described by `:a :isOvercrossedBy :b`. The characteristic of`:isOvercrossedBy`  is to be *irreflexive*, in order to avoid equality.
 
@@ -58,12 +58,12 @@ The first case can easily expressed univocally by **proper parthood** as `:a :is
 
 All the aforementioned relations, and their characteristics, are summarised in the following two hierarchies that constitute the upper part of the EMMO relations, for the direct
 
-<img src="assets/image-20241207010936158.png" alt="image-20241207010936158" width="800" />
+<img src="images/Mereocausality/image-20241207010936158.png" alt="image-20241207010936158" width="800" />
 <br><br>
 
 and for the inverse relations
 
-<img src="assets/image-20241207010923925.png" alt="image-20241207010923925" width="800" />
+<img src="images/Mereocausality/image-20241207010923925.png" alt="image-20241207010923925" width="800" />
 
 These relations alone already provide a very powerful toolkit for the representation of state of things in the world, and are the mereological backbone of the EMMO.
 
@@ -96,11 +96,11 @@ Let's make the example of an athlete and Olympic games. We can state that Tokyo 
 
 In a typical 4D graphical representation, where entities are expressed with both their spatial and temporal extensions, these facts as visualised as
 
-<img src="assets/image-20251201173505425.png" alt="image-20251201173505425" width="450" />
+<img src="images/Mereocausality/image-20251201173505425.png" alt="image-20251201173505425" width="450" />
 
 and
 
-<img src="assets/image-20251201173531298.png" alt="image-20251201173531298"  width="500" />
+<img src="images/Mereocausality/image-20251201173531298.png" alt="image-20251201173531298"  width="500" />
 
 From the previous statement it is possible to infer the participation of Bikila to both Olympics games:
 
@@ -114,7 +114,7 @@ Finally, an important feature of the EMMO is the commitment to the existence of 
 
 This concept is elucidated in the following figure. We will call **macro-entity** every entity that is not a-tomic or, in other words, every entity which is not quantum. We will represent macroentities graphically as a white circle, while quantum entities are represented graphically as black filled circles.
 
-<img src="assets/image-20251128090817891.png" alt="image-20241207010936158" width="250" />
+<img src="images/Mereocausality/image-20251128090817891.png" alt="image-20241207010936158" width="250" />
 
 What is the interpretation of `:Quantum`? It may be interpreted as an elementary particle between two fundamental forces interactions, but we need to wait the definition of causality to fully understand it.
 
@@ -126,7 +126,7 @@ The EMMO is not a spacetime-based but a **causality-based ontology**. The motiva
 
 The first and foremost assumption of the EMMO is that **causality occurs at quantum parts level**. We can call this approach **causal reductionism**, since it is rooted on the fact that all physical phenomena may be explained as fundamental forces interactions between elementary particles, which is one of the major results of modern physics, and is formalised in the [Standard Model of Particle Physics](https://en.wikipedia.org/wiki/Standard_Model). 
 
-<img src="assets/image-20251203135427052.png" alt="image-20251203135427052" width="30%" />
+<img src="images/Mereocausality/image-20251203135427052.png" alt="image-20251203135427052" width="30%" />
 
 A causal relation between two quantums can be formalised using EMMO concepts as:
 
@@ -140,7 +140,7 @@ The relation `:isCauseOf` is the EMMO fundamental causal relation, the root of a
 
 For completeness, also the complement relation `:isNotCauseOf` is included in the relation hierarchy, together with the `:causal` relation that groups all relations between entities that are based on causal criteria. 
 
-<img src="assets/image-20251203140032572.png" alt="image-20251203140032572" width="40%" />
+<img src="images/Mereocausality/image-20251203140032572.png" alt="image-20251203140032572" width="40%" />
 
 In the EMMO the quantum parts play the role of elementary particles states, while causal relations are an expression of such interactions.
 
@@ -150,11 +150,11 @@ The first important characterisation of causality relation is about the existenc
 
 We call **direct causality** a causality relation without intermediaries, while **indirect causality** is a causality relation with intermediaries. These relations are expressed in OWL as `:directlyCauses` and `:indirectlyCauses`, sub relations of the more general `:isCauseOf`.
 
-<img src="assets/image-20251203141117149.png" alt="image-20251203141117149" width="40%;" />
+<img src="images/Mereocausality/image-20251203141117149.png" alt="image-20251203141117149" width="40%;" />
 
 `:indirectlyCauses` is **transitive**, while `:directlyCauses` is obviously not.
 
-<img src="assets/image-20251203140622915.png" alt="image-20251203140622915" width="50%" />
+<img src="images/Mereocausality/image-20251203140622915.png" alt="image-20251203140622915" width="50%" />
 
 ### Causality of Fundamental Interactions
 
@@ -162,7 +162,7 @@ But how causality can be used to represent fundamental particle interactions? Th
 
 For example, a simple electron-electron scattering phenomena can be represented as follows:
 
-<img src="assets/image-20251128133630656.png" alt="image-20251128133630656" width="550" />
+<img src="images/Mereocausality/image-20251128133630656.png" alt="image-20251128133630656" width="550" />
 
 The interaction is represented causally by **connecting all particle before with all particles after the interactions with a causal relation**. This implies that all fundamental interactions are causally equivalent to a [complete bipartite graph](https://en.wikipedia.org/wiki/Complete_bipartite_graph). In turtle, a scattering interaction is represented as:  
 
@@ -177,13 +177,13 @@ The interaction is represented causally by **connecting all particle before with
 
 More generally, any interaction between fundamental particles may be represented graphically as N particles in a specific state entering and some other M particles exiting the interaction bubble.   
 
-<img src="assets/image-20251128134019610.png" alt="image-20251128134019610" width="500" />
+<img src="images/Mereocausality/image-20251128134019610.png" alt="image-20251128134019610" width="500" />
 
 It is interesting to notice that a complete bipartite graph can always be [embedded](https://en.wikipedia.org/wiki/Dimension_(graph_theory)) in a **four-dimensional euclidean space**, regardless of N and M. This means that the EMMO causal representation of fundamental interaction give raise to a **directed acyclic graph of dimension four**, just like the dimension of spacetime in relativity theory!
 
 A more compact and simplified representation of the complete bipartite graph interaction is also used, as follows:
 
-<img src="assets/image-20251128225910127.png" alt="image-20251128225910127" width="350" />
+<img src="images/Mereocausality/image-20251128225910127.png" alt="image-20251128225910127" width="350" />
 
 
 
@@ -203,7 +203,7 @@ The first example of macro-entities are **elementary particles**.
 
 A scattering event between two electrons can be represented as detailed causal graph between quanta (electrons before and after interaction). However, it is also possible to identify the electron elementary particle as **two quanta in causal relation**. Or it is possible to coalesce the bi-directional causality relations into a single symmetric one, called contacts, that represents the virtual particle exchange, i.e., the force carriers, shown in the Feynman diagram. Finally, we can get rid of the quantum level, and the quantum level causality, and focus directly on macro-entities relations.   
 
-<img src="assets/image-20251128233616402.png" alt="image-20251128233616402" style="zoom:80%;" /> Of course, choosing to represent electron particles interactions as in the rightmost case doesn't imply that quantum level is not present. Only that it has been chosen not to represent that level of detail. The contacts relation per se, **implies the existence of an underlying quantum level** that we choose here not to represent for simplicity, but whose existence and structure is implied by the theory.
+<img src="images/Mereocausality/image-20251128233616402.png" alt="image-20251128233616402" style="zoom:80%;" /> Of course, choosing to represent electron particles interactions as in the rightmost case doesn't imply that quantum level is not present. Only that it has been chosen not to represent that level of detail. The contacts relation per se, **implies the existence of an underlying quantum level** that we choose here not to represent for simplicity, but whose existence and structure is implied by the theory.
 
 
 
@@ -215,9 +215,9 @@ A scattering event between two electrons can be represented as detailed causal g
 
 ### Causal Relations Hierarchy
 
-![image-20251128233827112](assets/image-20251128233827112.png)
+![image-20251128233827112](images/Mereocausality/image-20251128233827112.png)
 
-![image-20251128233841239](assets/image-20251128233841239.png)
+![image-20251128233841239](images/Mereocausality/image-20251128233841239.png)
 
 ## References
 <a name="fn1"></a>[[1]](#_fn1) F.A. Zaccarini, C. Masolo, E. Ghedini, S. Borgo, From Causation (and Parthood) to Time: The Case of EMMO, *Frontiers in Artificial Intelligence and Applications* **377** (2023), p. 92-106, https://doi.org/10.3233/FAIA231120<br>
