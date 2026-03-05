@@ -66,7 +66,7 @@ The [mereocausality](https://w3id.org/emmo/foundation) module introduces the fun
 
 The *CausalObject* is the class of all the individuals that stand for world objects that are a self-connected composition of more than one quantum object and whose temporal parts are always self-connected. It also defines the *Elementary* class, that restricts mereological atomism in space as causal chains of quantum objects and *CausalSystem*, that are non-elementary causal objects.
 
-![EMMO Top Level](https://github.com/emmo-repo/EMMO/assets/157598750/da12763f-ec83-42ee-8f7c-d07787cc680b)
+![EMMO Top Level](https://github.com/emmo-repo/EMMO/blob/master/doc/Mereocausality%201.0.0%20-%20Mereocausality%20Taxonomy.svg)
 #### Figure 1 - EMMO Top Level
 
 In EMMO, the only univocally defined real world object is the *CausalSystem* individual called **Universe** that stands for the universe. Every other real-world object is a composition of elementaries up to the most
