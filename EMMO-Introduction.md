@@ -33,7 +33,7 @@
 There has been considerable improvement in the fields of ontologies, terminology, classification, and data
 documentation in the last couple of decades.
 
-EMMO is a multidisciplinary effort to develop a standard representational framework (the ontology) for applied sciences. It is based on physics, analytical philosophy and information and communication technologies. It has been instigated by materials science to provide a framework for knowledge capture that is consistent with scientific principles and methodologies. It is released under a Creative Commons [CC BY 4.0](https://github.com/emmo-repo/EMMO/blob/1.0.0-beta5/LICENSE.md) license.
+EMMO is a multidisciplinary effort to develop a standard representational framework (the ontology) for applied sciences. It is based on physics, analytical philosophy and information and communication technologies. It has been instigated by materials science to provide a framework for knowledge capture that is consistent with scientific principles and methodologies. It is released under a Creative Commons [CC BY 4.0](https://github.com/emmo-repo/EMMO/blob/master/LICENSE) license.
 
 The name *Elementary Multiperspective Material Ontology* should be understood as follows:
 
@@ -56,13 +56,13 @@ fundamental concepts to the application domains, following the dependency flow.
 
 
 ## 1.1 EMMO Top Level
-The [EMMO top level](http://emmo.info/emmo/1.0.0-beta5/emmo-tlo) is the group of fundamental axioms that constitute the philosophical foundation of the EMMO. It starts from causality and mereology, from which it derives space and time. Adopting a physicalistic/nominalistic perspective, the EMMO defines real world objects as 4D objects that are always extended in space and time (i.e. real-world objects cannot be spaceless nor timeless). For this reason, abstract objects, i.e. objects that do not extend in space and time, are forbidden in the EMMO.
+The [EMMO top level](https://w3id.org/emmo/tlo) is the group of fundamental axioms that constitute the philosophical foundation of the EMMO. It starts from causality and mereology, from which it derives space and time. Adopting a physicalistic/nominalistic perspective, the EMMO defines real world objects as 4D objects that are always extended in space and time (i.e. real-world objects cannot be spaceless nor timeless). For this reason, abstract objects, i.e. objects that do not extend in space and time, are forbidden in the EMMO.
 
 EMMO is strongly based on the analytical philosophy discipline semiotics. The role of abstract objects is in EMMO fulfilled by semiotic objects, i.e. real-world objects (e.g. symbol or sign) that stand for other real-world objects that are to be interpreted by an agent. These symbols appear in actions (semiotic processes) meant to communicate meaning by establishing relationships between symbols (signs).
 
 Another important building block of from analytical philosophy is atomistic mereology applied to 4D objects. The EMMO calls it 'quantum mereology', since there is an epistemological limit to how fine we can resolve space and time due to the uncertainty principles.
 
-The [mereocausality](http://emmo.info/emmo/1.0.0-beta5/mereocausality) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. The concept of causal connection is used to define the first distinction between ontology entities namely the *Item* and *Collection* classes. Items are causally self-connected objects, while collections are causally disconnected. Quantum mereology is represented by the *Quantum* class. This module introduces also the fundamental mereocausality relations used to distinguish between space and time dimensions.
+The [mereocausality](https://w3id.org/emmo/foundation) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. The concept of causal connection is used to define the first distinction between ontology entities namely the *Item* and *Collection* classes. Items are causally self-connected objects, while collections are causally disconnected. Quantum mereology is represented by the *Quantum* class. This module introduces also the fundamental mereocausality relations used to distinguish between space and time dimensions.
 
 The *CausalObject* is the class of all the individuals that stand for world objects that are a self-connected composition of more than one quantum object and whose temporal parts are always self-connected. It also defines the *Elementary* class, that restricts mereological atomism in space as causal chains of quantum objects and *CausalSystem*, that are non-elementary causal objects.
 
