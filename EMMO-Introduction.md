@@ -62,11 +62,15 @@ EMMO is strongly based on the analytical philosophy discipline semiotics. The ro
 
 Another important building block of from analytical philosophy is atomistic mereology applied to 4D objects. The EMMO calls it 'quantum mereology', since there is an epistemological limit to how fine we can resolve space and time due to the uncertainty principles.
 
-The [mereocausality](https://w3id.org/emmo/foundation) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. The concept of causal connection is used to define the distinction between ontology entities namely the *Item* and *Collection* classes. Items are causally self-connected objects, while collections are causally disconnected. Quantum mereology is represented by the *Quantum* class. This module introduces also the fundamental mereocausality relations used to distinguish between space and time dimensions.
+The [mereocausality](https://w3id.org/emmo/foundation) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. 
+Core concepts are the *Quantum* class and Causality or causal connection. The Quantum is the most fundamental item of the EMMO (both mereologically and causally). Causal connection describes how entities affect each other, and conceptually precedes time and space relations. In the EMMO causality is the foundation for space and time relations.
+By combining Quantum and causal connections, we arrive at the four disjoint classes shown in the bottom level of Figure 1: the *Quantum* itself, the causal connection of Quantum entities without any spatial extension (*CausalPath*), the *CausalSystem*, which has a temporal as well as spatial structure, representing interacting entities, and the *Collection*, which is not causally self-connected. 
+These can be grouped into covering classes of *CausalParticle* (entities without spatial structure), *CausalStructure* (entities with temporal structure) and *CausalCluster* (at least two non causally connected Quantums) as shown in Figure 1. These are subclasses of two highest level EMMO concepts, *Item* and *Fusion*. 
 
 The *Item* is the class of all the individuals that stand for world objects that are a self-connected composition of more than one quantum object and whose temporal parts are always self-connected. In contrast, the *Fusion* class stands for any entity that is made up of more than one quantum object regardless of whether they are self-connected or not. It captures the concept of a set, but exluding singletons. 
 
-It also defines the *Elementary* class, that restricts mereological atomism in space as causal chains of quantum objects and *CausalSystem*, that are non-elementary causal objects.
+This module also introduces the fundamental mereocausality relations used to distinguish between space and time dimensions.
+
 
 ![EMMO Top Level](https://github.com/emmo-repo/EMMO/blob/master/doc/Mereocausality%201.0.0%20-%20Mereocausality%20Taxonomy.svg)
 #### Figure 1 - EMMO Top Level
