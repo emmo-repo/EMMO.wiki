@@ -71,7 +71,7 @@ The *Item* is the class of all the individuals that stand for world objects that
 
 This module also introduces the fundamental mereocausality relations used to distinguish between space and time dimensions.
 
-<img src="images/Introduction/mereocausality-taxonomy.png" alt="mereocausality-taxonomy" width="500" />
+<img src="images/Introduction/mereocausality-taxonomy.png" alt="mereocausality-taxonomy" width="700" />
 
 #### Figure 1 - EMMO Top Level
 
@@ -80,7 +80,8 @@ comprehensive object, the **Universe**. Intermediate objects are not univocally 
 
 Complementing the mereocausality foundations at the Top Level is the [perspectives](https://w3id.org/emmo/perspectives) module. EMMO embraces pluralism by providing different ways to describe the world according to different perspectives. The Perspective class collects the different ways to represent the objects that populate the conceptual region between the elementary and universe levels. EMMO also allows to combine different perspectives to gain additional expressivity.
 
-![EMMO Perspective Level](https://github.com/emmo-repo/EMMO/assets/157598750/4291ee28-5c90-49b2-a8e3-c27b2e4e6d05)
+<img src="images/Introduction/emmo-perspectives.png" alt="emmo-perspectives" width="600" />
+
 #### Figure 2 - EMMO Perspective Level
 
 The *Persistence* perspective consider 4D objects as they extend in time (*process*) or as they persist in time (*object*). It introduces a sometime useful categorization that characterizes persistency through continuant and occurrent concepts, even though this distinction is only cognitively defined.
