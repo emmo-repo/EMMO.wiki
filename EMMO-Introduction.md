@@ -78,32 +78,31 @@ This module also introduces the fundamental mereocausality relations used to dis
 In EMMO, the only univocally defined real world object is the *CausalSystem* individual called **Universe** that stands for the universe. Every other real-world object is a composition of elementaries up to the most
 comprehensive object, the **Universe**. Intermediate objects are not univocally defined, but their definition is provided according to some specific philosophical perspectives. This is an expression of reductionism (i.e. objects are made of sub-objects) and epistemological pluralism (i.e. objects are always defined according to the perspective of an interpreter, or a class of interpreters).
 
-## 1.2 EMMO Middle Level
-
-The middle level of EMMO embraces pluralism by providing different ways to describe the world according to
-different perspectives. EMMO also allows to combine different perspectives to gain additional expressivity.
-
-The Perspective class collects the different ways to represent the objects that populate the conceptual region between the elementary and universe levels.
+Complementing the mereocausality foundations at the Top Level is the [perspectives](https://w3id.org/emmo/perspectives) module. EMMO embraces pluralism by providing different ways to describe the world according to different perspectives. The Perspective class collects the different ways to represent the objects that populate the conceptual region between the elementary and universe levels. EMMO also allows to combine different perspectives to gain additional expressivity.
 
 ![EMMO Perspective Level](https://github.com/emmo-repo/EMMO/assets/157598750/4291ee28-5c90-49b2-a8e3-c27b2e4e6d05)
 #### Figure 2 - EMMO Perspective Level
+
+The *Persistence* perspective consider 4D objects as they extend in time (*process*) or as they persist in time (*object*). It introduces a sometime useful categorization that characterizes persistency through continuant and occurrent concepts, even though this distinction is only cognitively defined.
+
+The *Holistic* perspective class considers the importance and role of the whole and introduces the concept of real-world objects that unfold in time in a way that has a meaning for the EMMO user, through the definition of the classes *Process* and *Participant*.
 
 The *Reductionistic* perspective class uses the fundamental non-transitive parthood relation, called direct
 parthood, to provide a powerful granularity description of multiscale real-world objects. The EMMO can in
 principle represents the **Universe** with direct parthood relations as a direct rooted tree up to its elementary constituents.
 
-The *Holistic* perspective class considers the importance and role of the whole and introduces the concept of real-world objects that unfold in time in a way that has a meaning for the EMMO user, through the definition of the classes *Process* and *Participant*.
+The *Contrast* perspective class introduces the concept of real-world objects that display some variation in their properties. It includes data and information as well as any recognisable patterns in space or time, e.g images. Under this class the EMMO categorises e.g. formal languages, pictures, geometry, mathematics, and sounds. Phenomenic objects can be used in a semiotic process as signs.
 
-The *Perceptual* perspective class introduces the concept of real-world objects that can be perceived by the user as a recognisable pattern in space or time. Under this class the EMMO categorises e.g. formal languages, pictures, geometry, mathematics, and sounds. Phenomenic objects can be used in a semiotic process as signs.
-
-The *Physicalistic* perspective class introduces the concept of real-world objects that have a meaning for the ontologist under an applied physics perspective.
+The *Structural* perspective class categorises causal structures according to the mereological relations between the whole and the parts, taking into account their types.
 
 The *Semiotics* perspective introduces the concepts of the *semiosis* process that have the *semiotic entities* (*Sign*, *Object*, *Interpretant* and *Interpreter*) as spatial parts. It is inspired by Pierce semiotics and forms the basis in EMMO to represent e.g. models, formal languages, theories, information, and properties.
 
 ![EMMO Semiotics](https://github.com/emmo-repo/EMMO/assets/157598750/db6f9d1e-6543-4b82-9e52-8a47ec4b9db0)
 #### Figure 3 - EMMO Semiotics
 
-The *Persistence* perspective consider 4D objects as they extend in time (*process*) or as they persist in time (*object*). It introduces a sometime useful categorization that characterizes persistency through continuant and occurrent concepts, even though this distinction is only cognitively defined.
+
+
+## 1.2 EMMO Middle Level
 
 ## 1.3 Reference Level
 EMMO comes with a set of generic reference ontologies that combine perspectives with ontologisation of
