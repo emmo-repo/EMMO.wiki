@@ -71,8 +71,8 @@ The *Item* is the class of all the individuals that stand for world objects that
 
 This module also introduces the fundamental mereocausality relations used to distinguish between space and time dimensions.
 
+<img src="images/Introduction/mereocausality-taxonomy.png" alt="mereocausality-taxonomy" width="500" />
 
-![EMMO Top Level](https://github.com/emmo-repo/EMMO/blob/master/doc/Mereocausality%201.0.0%20-%20Mereocausality%20Taxonomy.svg)
 #### Figure 1 - EMMO Top Level
 
 In EMMO, the only univocally defined real world object is the *CausalSystem* individual called **Universe** that stands for the universe. Every other real-world object is a composition of elementaries up to the most
