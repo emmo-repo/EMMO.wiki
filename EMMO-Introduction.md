@@ -56,7 +56,7 @@ fundamental concepts to the application domains, following the dependency flow. 
 
 The EMMO middle-level ontology consists of the Reference level, which includes the full standard model of physics and the representation of data and information, and the Discipline level, providing a common foundation for different disciplines including metrology, materials and manufacturing. Each level is implemented in a set of interdependent modules.
 
-![EMMO Structure](https://github.com/emmo-repo/EMMO/doc/figs/EMMO-structure-description.png)
+![EMMO Structure](https://github.com/emmo-repo/EMMO/master/doc/figs/EMMO-structure-description.png)
 
 #### Figure 1 - EMMO Levels
 
