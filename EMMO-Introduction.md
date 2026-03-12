@@ -117,13 +117,19 @@ The *Semiotics* perspective introduces the concepts of the *semiosis* process th
 
 
 ## 1.2 EMMO Middle Level
+The EMMO Middle Level (MLO) provides the source classes for domain and application ontologies. 
 
-## 1.3 Reference Level
-EMMO comes with a set of generic reference ontologies that combine perspectives with ontologisation of
-common concepts like materials, math, units, etc. intended to be shared by domain ontologies. The reference
+### 1.2.1 Reference Level
+For the representation of the materials world, classes based on the Standard Model are introduced which are directly based on the EMMO mereocausal foundation. This underscores the fundamental role that physics, chemistry and materials science plays in the EMMO. 
+
+Complementing the physicalistic representation are modules based on the Perspectives. In this way, high level concepts of wide importance are defined, including PhysicalObject, Substance, Elementary Particle, Information, Dataset, IntentionalProcess, Procedure and Workflow.
+
+### 1.2.2 Discipline Level
+EMMO comes with a set of generic discipline ontologies that combine perspectives with ontologisation of
+common concepts like materials, math, units, etc. intended to be shared by domain ontologies. The Discipline Level
 ontologies are intended to be used by domain ontologies and imported separately using the IRIs listed in the table below with the current set of reference ontologies.
 
-#### Table 1 – EMMO Reference Level Modules
+#### Table 1 – EMMO Discpline Level Modules
 
 | Reference Domain | IRI                                               |
 |------------------|---------------------------------------------------|
@@ -137,7 +143,7 @@ ontologies are intended to be used by domain ontologies and imported separately 
 | Chemistry        | http://emmo.info/emmo/multiperspective/chemistry  |
 |                  |                                                   |
 
-## 1.4 Domain Ontologies
+## 1.3 Domain Ontologies
 Currently there are several domain ontologies in development that use EMMO as the top and middle level
 ontology. Typically, they import one of the versions of EMMO listed on https://emmo-repo.github.io/. The
 following table lists the public EMMO-based domain ontologies that we are aware of. Please create an issue if you have a public domain ontology that you think should be listed here.
