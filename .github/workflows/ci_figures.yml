@@ -1,0 +1,21 @@
+name: Create svg figures from pdf
+on: [push]
+
+jobs:
+
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Install pdf2svg
+      run: |
+        apt install -y pdf2svg
+
+    - name:
+      run: |
+        for f in images/*.pdf; do
+            new="${f%.pdf}.svg"
+            [ ! -f "$new" ] && pdf2svg "$f" "$new"
+        done
