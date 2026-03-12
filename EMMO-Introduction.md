@@ -72,7 +72,7 @@ EMMO is strongly based on the analytical philosophy discipline semiotics. The ro
 
 Another important building block of from analytical philosophy is atomistic mereology applied to 4D objects. The EMMO calls it 'quantum mereology', since there is an epistemological limit to how fine we can resolve space and time due to the uncertainty principles.
 
-### 1.1.2 Foundation Level
+### 1.1.1 Foundation Level
 
 The [foundation](https://w3id.org/emmo/foundation) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. 
 Core concepts are the *Quantum* class and Causality or causal connection. The Quantum is the most fundamental item of the EMMO (both mereologically and causally). Causal connection describes how entities affect each other, and conceptually precedes time and space relations. In the EMMO causality is the foundation for space and time relations.
