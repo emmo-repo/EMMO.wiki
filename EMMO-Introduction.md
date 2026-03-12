@@ -72,7 +72,9 @@ EMMO is strongly based on the analytical philosophy discipline semiotics. The ro
 
 Another important building block of from analytical philosophy is atomistic mereology applied to 4D objects. The EMMO calls it 'quantum mereology', since there is an epistemological limit to how fine we can resolve space and time due to the uncertainty principles.
 
-The [mereocausality](https://w3id.org/emmo/foundation) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. 
+### 1.1.2 Foundation Level
+
+The [foundation](https://w3id.org/emmo/foundation) module introduces the fundamental mereocausality concepts and their relations with the real-world objects that they represent. The EMMO uses mereocausality as the ground for all the subsequent ontology modules. 
 Core concepts are the *Quantum* class and Causality or causal connection. The Quantum is the most fundamental item of the EMMO (both mereologically and causally). Causal connection describes how entities affect each other, and conceptually precedes time and space relations. In the EMMO causality is the foundation for space and time relations.
 By combining Quantum and causal connections, we arrive at the four disjoint classes shown in the bottom level of Figure 1: the *Quantum* itself, the causal connection of Quantum entities without any spatial extension (*CausalPath*), the *CausalSystem*, which has a temporal as well as spatial structure, representing interacting entities, and the *Collection*, which is not causally self-connected. 
 These can be grouped into covering classes of *CausalParticle* (entities without spatial structure), *CausalStructure* (entities with temporal structure) and *CausalCluster* (at least two non causally connected Quantums) as shown in Figure 1. These are subclasses of two highest level EMMO concepts, *Item* and *Fusion*. 
@@ -88,6 +90,7 @@ This module also introduces the fundamental mereocausality relations used to dis
 In EMMO, the only univocally defined real world object is the *CausalSystem* individual called **Universe** that stands for the universe. Every other real-world object is a composition of elementaries up to the most
 comprehensive object, the **Universe**. Intermediate objects are not univocally defined, but their definition is provided according to some specific philosophical perspectives. This is an expression of reductionism (i.e. objects are made of sub-objects) and epistemological pluralism (i.e. objects are always defined according to the perspective of an interpreter, or a class of interpreters).
 
+### 1.1.2 Perspective Level
 Complementing the mereocausality foundations at the Top Level is the [perspectives](https://w3id.org/emmo/perspectives) module. EMMO embraces pluralism by providing different ways to describe the world according to different perspectives. The Perspective class collects the different ways to represent the objects that populate the conceptual region between the elementary and universe levels. EMMO also allows to combine different perspectives to gain additional expressivity.
 
 <img src="images/Introduction/emmo-perspectives.png" alt="emmo-perspectives" width="600" />
