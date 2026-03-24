@@ -3,8 +3,7 @@
 1. [The EMMO Ontology](#1-The-EMMO-Ontology)
    1. [EMMO Top Level](#11-EMMO-Top-Level)
    2. [EMMO Middle Level](#12-EMMO-Middle-Level)
-   3. [Reference Level](#13-Reference-Level)
-   4. [Domain Ontologies](#14-Domain-Ontologies)
+   3. [Domain Ontologies](#13-Domain-Ontologies)
 2. [EMMO Conceptual Subset for Practical Applications](#2-EMMO-Conceptual-Subset-for-Practical-Applications)
    1. [4D Approach](#21-4D-Approach)
    2. [Object and Process](#22-Object-and-Process)
@@ -147,8 +146,8 @@ ontologies are intended to be used by domain ontologies and imported separately 
 A physics, chemistry and materials science based representation of the world is a key remit of EMMO. Hence, in order to support well-founded domain ontology developments for all natural science domains, the EMMO Middle Level provides foundational physics, chemistry, matter and materials entities as roots (such as Elementary Particle, Molecular Entity, Matter). Key concepts from the Standard Model of physics provide the connection between the mereocausality foundation of EMMO and the more applied concepts of physics and chemistry, which in turn provide the root for materials classes, as shown in Figure 5.  
 
 <img src="images/Introduction/physicalistic.svg" alt="EMMO Physicalistic" width="800" />
-#### Figure 5 - EMMO Physicalistic backbone
 
+#### Figure 5 - EMMO Physicalistic backbone
 
 
 ## 1.3 Domain Ontologies
