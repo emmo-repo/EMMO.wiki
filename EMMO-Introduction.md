@@ -122,7 +122,7 @@ The EMMO Middle Level (MLO) provides the source classes for domain and applicati
 ### 1.2.1 Reference Level
 For the representation of the materials world, classes based on the Standard Model are introduced which are directly based on the EMMO mereocausal foundation. This underscores the fundamental role that physics, chemistry and materials science plays in the EMMO. 
 
-Complementing the physicalistic representation are modules based on the Perspectives. In this way, high level concepts of wide importance are defined, including PhysicalObject, Substance, Elementary Particle, Information, Dataset, IntentionalProcess, Procedure and Workflow.
+Complementing the Physicalistic representation (see Section 1.2.3) are modules based on the Perspectives. In this way, high level concepts of wide importance are defined, including PhysicalObject, Substance, Elementary Particle, Information, Dataset, IntentionalProcess, Procedure and Workflow.
 
 ### 1.2.2 Discipline Level
 EMMO comes with a set of generic discipline ontologies that combine perspectives with ontologisation of
@@ -145,6 +145,10 @@ ontologies are intended to be used by domain ontologies and imported separately 
 
 ### 1.2.3 Physicalistic Middle Level
 A physics, chemistry and materials science based representation of the world is a key remit of EMMO. Hence, in order to support well-founded domain ontology developments for all natural science domains, the EMMO Middle Level provides foundational physics, chemistry, matter and materials entities as roots (such as Elementary Particle, Molecular Entity, Matter). Key concepts from the Standard Model of physics provide the connection between the mereocausality foundation of EMMO and the more applied concepts of physics and chemistry, which in turn provide the root for materials classes, as shown in Figure 5.  
+
+<img src="images/Introduction/physicalistic.svg" alt="EMMO Physicalistic" width="800" />
+#### Figure 5 - EMMO Physicalistic backbone
+
 
 
 ## 1.3 Domain Ontologies
