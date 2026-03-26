@@ -137,22 +137,22 @@
   font-weight: 700;
   src: local(''), url("https://mirostatic.com/app/static/fa5a3d9073cdd58f.woff2") format('woff2'), url("https://mirostatic.com/app/static/7ded243557c83342.woff") format('woff');
 }
-]]></style><path id="LineHeadArrow1" d="M-16,-4 L0,0 L-16,4 Z"></path></defs><rect id="svg-board-background-color" width="100%" height="100%" fill="#f2f2f2"></rect><image href="data:image/svg+xml;utf8,%3Csvg%0A%09width%3D%221211.5420240673343%22%0A%09height%3D%221094.149505318249%22%0A%09shape-border-width%3D%22shape-background%22%0A%09style%3D%22width%3A1211.5420240673343px%3B%20height%3A%201094.149505318249px%3B%22%0A%09class%3D%22shape-background%22%0A%09preserveAspectRatio%3D%22none%22%0A%09version%3D%221.1%22%0A%09xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%3E%0A%09%3CclipPath%20id%3D%221272213510316%22%3E%0A%09%09%3Crect%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%221211.5420240673343%22%0A%09%09%09height%3D%221094.149505318249%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2FclipPath%3E%0A%09%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%0A%09%09%3Crect%0A%09%09%09class%3D%22shape-element%20shape-element-rect%22%0A%09%09%09stroke%3D%22%23000000%22%0A%09%09%09stroke-width%3D%220%22%0A%09%09%09stroke-dasharray%3D%22%22%0A%09%09%09stroke-opacity%3D%22%22%0A%09%09%09fill%3D%22%23ffffff%22%0A%09%09%09fill-opacity%3D%22%22%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%221211.5420240673343%22%0A%09%09%09height%3D%221094.149505318249%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%09clip-path%3D%22url(%231272213510316)%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" width="1211.54px" height="1094.15px" data-frame="true" preserveAspectRatio="none" data-frame-id="3458764664860561396" transform="translate(-0.03, -0.35) scale(1) rotate(0, 605.77, 547.075)" /><g width="168px" height="24px"  transform="translate(26.76, 141) scale(1) rotate(0, 84, 12)"><svg
-	width="168"
-	height="24.000000000000153"
+]]></style><path id="LineHeadArrow1" d="M-16,-4 L0,0 L-16,4 Z"></path></defs><rect id="svg-board-background-color" width="100%" height="100%" fill="#f2f2f2"></rect><image href="data:image/svg+xml;utf8,%3Csvg%0A%09width%3D%221211.5420240673343%22%0A%09height%3D%221094.149505318249%22%0A%09shape-border-width%3D%22shape-background%22%0A%09style%3D%22width%3A1211.5420240673343px%3B%20height%3A%201094.149505318249px%3B%22%0A%09class%3D%22shape-background%22%0A%09preserveAspectRatio%3D%22none%22%0A%09version%3D%221.1%22%0A%09xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%3E%0A%09%3CclipPath%20id%3D%22273066693377%22%3E%0A%09%09%3Crect%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%221211.5420240673343%22%0A%09%09%09height%3D%221094.149505318249%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2FclipPath%3E%0A%09%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%0A%09%09%3Crect%0A%09%09%09class%3D%22shape-element%20shape-element-rect%22%0A%09%09%09stroke%3D%22%23000000%22%0A%09%09%09stroke-width%3D%220%22%0A%09%09%09stroke-dasharray%3D%22%22%0A%09%09%09stroke-opacity%3D%22%22%0A%09%09%09fill%3D%22%23ffffff%22%0A%09%09%09fill-opacity%3D%22%22%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%221211.5420240673343%22%0A%09%09%09height%3D%221094.149505318249%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%09clip-path%3D%22url(%23273066693377)%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" width="1211.54px" height="1094.15px" data-frame="true" preserveAspectRatio="none" data-frame-id="3458764664860561396" transform="translate(-0.07, -0.55) scale(1) rotate(0, 605.77, 547.075)" /><g width="152.47px" height="25.97px"  transform="translate(34.49, 125.67) scale(1) rotate(0, 76.235, 12.985)"><svg
+	width="152.47291294308093"
+	height="25.97092716826522"
 	shape-border-width="shape-background"
-	style="width:168px; height: 24.000000000000153px;"
+	style="width:152.47291294308093px; height: 25.97092716826522px;"
 	class="shape-background"
 	preserveAspectRatio="none"
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1042870814642">
+	<clipPath id="619326757575">
 		<rect
 			x="0"
 			y="0"
-			width="168"
-			height="24.000000000000153"
+			width="152.47291294308093"
+			height="25.97092716826522"
 			rx="0"
 			ry="0"
 		></rect>
@@ -168,16 +168,16 @@
 			fill-opacity="1"
 			x="0"
 			y="0"
-			width="168"
-			height="24.000000000000153"
+			width="152.47291294308093"
+			height="25.97092716826522"
 			rx="0"
 			ry="0"
-			clip-path="url(#1042870814642)"
+			clip-path="url(#619326757575)"
 		></rect>
 	</g>
 </svg>
-</g><g width="168px" height="24px"  transform="translate(26.76, 141) rotate(0, 84, 12)"><g transform="translate(1.2000000000000077, 1.2000000000000077)"><text xml:space="preserve" x="12.147656249999997" y="14.300000000000068" width="141.3046875" textLength="141.3046875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >StandardModelOfParticle</text></g></g><g width="120px" height="24px"  transform="translate(74.76, 297.22) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="152.47px" height="25.97px"  transform="translate(34.49, 125.67) rotate(0, 76.235, 12.985)"><g transform="translate(1.298546358413261, 1.298546358413261)"><text xml:space="preserve" x="4.285566363127202" y="15.186917225719348" width="141.3046875" textLength="141.3046875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >StandardModelOfParticle</text></g></g><g width="120px" height="24px"  transform="translate(89.1, 179.62) scale(1) rotate(0, 60, 12)"><svg
 	width="120.00000000000013"
 	height="23.99999999999991"
 	shape-border-width="shape-background"
@@ -187,7 +187,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1744570365">
+	<clipPath id="1653233441667">
 		<rect
 			x="0"
 			y="0"
@@ -212,12 +212,12 @@
 			height="23.99999999999991"
 			rx="0"
 			ry="0"
-			clip-path="url(#1744570365)"
+			clip-path="url(#1653233441667)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(74.76, 297.22) rotate(0, 60, 12)"><g transform="translate(1.1999999999999955, 1.1999999999999955)"><text xml:space="preserve" x="6.247265625000068" y="14.29999999999996" width="105.10546875" textLength="105.10546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >ElementaryParticle</text></g></g><g width="120.71px" height="24px"  transform="translate(275.93, 593) scale(1) rotate(0, 60.355, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(89.1, 179.62) rotate(0, 60, 12)"><g transform="translate(1.1999999999999955, 1.1999999999999955)"><text xml:space="preserve" x="6.247265625000068" y="14.29999999999996" width="105.10546875" textLength="105.10546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >ElementaryParticle</text></g></g><g width="120.71px" height="24px"  transform="translate(275.9, 592.8) scale(1) rotate(0, 60.355, 12)"><svg
 	width="120.71368936911942"
 	height="24.0000000000001"
 	shape-border-width="shape-background"
@@ -227,7 +227,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="553112168391">
+	<clipPath id="471904470190">
 		<rect
 			x="0"
 			y="0"
@@ -252,12 +252,12 @@
 			height="24.0000000000001"
 			rx="0"
 			ry="0"
-			clip-path="url(#553112168391)"
+			clip-path="url(#471904470190)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120.71px" height="24px"  transform="translate(275.93, 593) rotate(0, 60.355, 12)"><g transform="translate(1.200000000000005, 1.200000000000005)"><text xml:space="preserve" x="16.468368122059708" y="14.300000000000045" width="85.376953125" textLength="85.376953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >BondedParticle</text></g></g><g width="120px" height="24px"  transform="translate(204.78, 686.32) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="120.71px" height="24px"  transform="translate(275.9, 592.8) rotate(0, 60.355, 12)"><g transform="translate(1.200000000000005, 1.200000000000005)"><text xml:space="preserve" x="16.468368122059708" y="14.300000000000045" width="85.376953125" textLength="85.376953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >BondedParticle</text></g></g><g width="120px" height="24px"  transform="translate(204.75, 686.12) scale(1) rotate(0, 60, 12)"><svg
 	width="120"
 	height="23.999999999999993"
 	shape-border-width="shape-background"
@@ -267,7 +267,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1416971970575">
+	<clipPath id="1494646191378">
 		<rect
 			x="0"
 			y="0"
@@ -292,12 +292,12 @@
 			height="23.999999999999993"
 			rx="0"
 			ry="0"
-			clip-path="url(#1416971970575)"
+			clip-path="url(#1494646191378)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(204.78, 686.32) rotate(0, 60, 12)"><g transform="translate(1.1999999999999997, 1.1999999999999997)"><text xml:space="preserve" x="10.964062499999997" y="14.299999999999997" width="95.671875" textLength="95.671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >CompositeBoson</text></g></g><g width="120px" height="24px"  transform="translate(64.95, 686.32) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(204.75, 686.12) rotate(0, 60, 12)"><g transform="translate(1.1999999999999997, 1.1999999999999997)"><text xml:space="preserve" x="10.964062499999997" y="14.299999999999997" width="95.671875" textLength="95.671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >CompositeBoson</text></g></g><g width="120px" height="24px"  transform="translate(64.92, 686.12) scale(1) rotate(0, 60, 12)"><svg
 	width="120"
 	height="23.999999999999996"
 	shape-border-width="shape-background"
@@ -307,7 +307,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="918541451041">
+	<clipPath id="521987970110">
 		<rect
 			x="0"
 			y="0"
@@ -332,12 +332,12 @@
 			height="23.999999999999996"
 			rx="0"
 			ry="0"
-			clip-path="url(#918541451041)"
+			clip-path="url(#521987970110)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(64.95, 686.32) rotate(0, 60, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="5.327343749999997" y="14.299999999999999" width="106.9453125" textLength="106.9453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >CompositeFermion</text></g></g><g width="72px" height="24px"  transform="translate(433.47, 871) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(64.92, 686.12) rotate(0, 60, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="5.327343749999997" y="14.299999999999999" width="106.9453125" textLength="106.9453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >CompositeFermion</text></g></g><g width="72px" height="24px"  transform="translate(433.43, 870.8) scale(1) rotate(0, 36, 12)"><svg
 	width="71.99999999999997"
 	height="23.999999999999993"
 	shape-border-width="shape-background"
@@ -347,7 +347,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1042061391054">
+	<clipPath id="1391894899329">
 		<rect
 			x="0"
 			y="0"
@@ -372,12 +372,12 @@
 			height="23.999999999999993"
 			rx="0"
 			ry="0"
-			clip-path="url(#1042061391054)"
+			clip-path="url(#1391894899329)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(433.47, 871) rotate(0, 36, 12)"><g transform="translate(1.1999999999999997, 1.1999999999999997)"><text xml:space="preserve" x="19.679882812499983" y="14.299999999999997" width="30.240234375" textLength="30.240234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Atom</text></g></g><g width="72px" height="24px"  transform="translate(533.6, 871) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(433.43, 870.8) rotate(0, 36, 12)"><g transform="translate(1.1999999999999997, 1.1999999999999997)"><text xml:space="preserve" x="19.679882812499983" y="14.299999999999997" width="30.240234375" textLength="30.240234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Atom</text></g></g><g width="72px" height="24px"  transform="translate(533.56, 870.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72"
 	height="23.999999999999996"
 	shape-border-width="shape-background"
@@ -387,7 +387,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1146313058362">
+	<clipPath id="1586919029665">
 		<rect
 			x="0"
 			y="0"
@@ -412,12 +412,12 @@
 			height="23.999999999999996"
 			rx="0"
 			ry="0"
-			clip-path="url(#1146313058362)"
+			clip-path="url(#1586919029665)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(533.6, 871) rotate(0, 36, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="9.452343749999997" y="14.299999999999999" width="50.6953125" textLength="50.6953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Molecule</text></g></g><g width="96px" height="24px"  transform="translate(480.15, 806.56) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(533.56, 870.8) rotate(0, 36, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="9.452343749999997" y="14.299999999999999" width="50.6953125" textLength="50.6953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Molecule</text></g></g><g width="96px" height="24px"  transform="translate(480.12, 806.35) scale(1) rotate(0, 48, 12)"><svg
 	width="95.99999999999997"
 	height="24.00000000000004"
 	shape-border-width="shape-background"
@@ -427,7 +427,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="771971763343">
+	<clipPath id="53882090001">
 		<rect
 			x="0"
 			y="0"
@@ -452,18 +452,18 @@
 			height="24.00000000000004"
 			rx="0"
 			ry="0"
-			clip-path="url(#771971763343)"
+			clip-path="url(#53882090001)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(480.15, 806.56) rotate(0, 48, 12)"><g transform="translate(1.200000000000002, 1.200000000000002)"><text xml:space="preserve" x="3.235546874999983" y="14.300000000000018" width="87.12890625" textLength="87.12890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >MolecularEntity</text></g></g><g width="15.41px" height="40.44px"  transform="translate(496.74, 830.56) scale(1) rotate(0, 7.705, 20.22)"><path stroke-linecap="butt" 
+</g><g width="96px" height="24px"  transform="translate(480.12, 806.35) rotate(0, 48, 12)"><g transform="translate(1.200000000000002, 1.200000000000002)"><text xml:space="preserve" x="3.235546874999983" y="14.300000000000018" width="87.12890625" textLength="87.12890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >MolecularEntity</text></g></g><g width="15.41px" height="40.44px"  transform="translate(496.71, 830.35) scale(1) rotate(0, 7.705, 20.22)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 40.44315855939749 C 0 27.78365742884216 15.411013604751133 25.45950113055551 15.411013604751133 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(15.411013604751133, 0)  rotate(-90) "  /> </g><g width="25.44px" height="40.44px"  transform="translate(544.15, 830.56) scale(1) rotate(0, 12.72, 20.22)"><path stroke-linecap="butt" 
+			 transform="translate(15.411013604751133, 0)  rotate(-90) "  /> </g><g width="25.44px" height="40.44px"  transform="translate(544.12, 830.35) scale(1) rotate(0, 12.72, 20.22)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 25.442821989059667 40.44315855939749 C 25.442821989059667 25.41528362828649 0 27.827874931111182 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(389.93, 806.56) scale(1) rotate(0, 36, 12)"><svg
+			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(389.9, 806.35) scale(1) rotate(0, 36, 12)"><svg
 	width="72.00000000000004"
 	height="23.999999999999986"
 	shape-border-width="shape-background"
@@ -473,7 +473,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="594736182857">
+	<clipPath id="1135796781595">
 		<rect
 			x="0"
 			y="0"
@@ -498,12 +498,12 @@
 			height="23.999999999999986"
 			rx="0"
 			ry="0"
-			clip-path="url(#594736182857)"
+			clip-path="url(#1135796781595)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(389.93, 806.56) rotate(0, 36, 12)"><g transform="translate(1.1999999999999993, 1.1999999999999993)"><text xml:space="preserve" x="12.308789062500026" y="14.299999999999994" width="44.982421875" textLength="44.982421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Nucleus</text></g></g><g width="96px" height="24px"  transform="translate(275.93, 806.56) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(389.9, 806.35) rotate(0, 36, 12)"><g transform="translate(1.1999999999999993, 1.1999999999999993)"><text xml:space="preserve" x="12.308789062500026" y="14.299999999999994" width="44.982421875" textLength="44.982421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Nucleus</text></g></g><g width="96px" height="24px"  transform="translate(275.9, 806.35) scale(1) rotate(0, 48, 12)"><svg
 	width="95.99999999999999"
 	height="24.000000000000007"
 	shape-border-width="shape-background"
@@ -513,7 +513,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1491876054921">
+	<clipPath id="736326008700">
 		<rect
 			x="0"
 			y="0"
@@ -538,12 +538,12 @@
 			height="24.000000000000007"
 			rx="0"
 			ry="0"
-			clip-path="url(#1491876054921)"
+			clip-path="url(#736326008700)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(275.93, 806.56) rotate(0, 48, 12)"><g transform="translate(1.2000000000000004, 1.2000000000000004)"><text xml:space="preserve" x="25.60371093749999" y="14.300000000000002" width="42.392578125" textLength="42.392578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Hadron</text></g></g><g width="96px" height="24px"  transform="translate(216.78, 742.56) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="96px" height="24px"  transform="translate(275.9, 806.35) rotate(0, 48, 12)"><g transform="translate(1.2000000000000004, 1.2000000000000004)"><text xml:space="preserve" x="25.60371093749999" y="14.300000000000002" width="42.392578125" textLength="42.392578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Hadron</text></g></g><g width="96px" height="24px"  transform="translate(216.75, 742.35) scale(1) rotate(0, 48, 12)"><svg
 	width="95.99999999999994"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -553,7 +553,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="252325265065">
+	<clipPath id="1419170979684">
 		<rect
 			x="0"
 			y="0"
@@ -578,15 +578,15 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#252325265065)"
+			clip-path="url(#1419170979684)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(216.78, 742.56) rotate(0, 48, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="27.84785156249997" y="14.300000000000013" width="37.904296875" textLength="37.904296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Meson</text></g></g><g width="0px" height="32.24px"  transform="translate(264.78, 710.32) scale(1) rotate(0, 0, 16.12)"><path stroke-linecap="butt" 
+</g><g width="96px" height="24px"  transform="translate(216.75, 742.35) rotate(0, 48, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="27.84785156249997" y="14.300000000000013" width="37.904296875" textLength="37.904296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Meson</text></g></g><g width="0px" height="32.24px"  transform="translate(264.75, 710.12) scale(1) rotate(0, 0, 16.12)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 32.23598227100592 C 0 24.461589362603718 0 20.574392908402388 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(275.93, 871) scale(1) rotate(0, 48, 12)"><svg
+			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(275.9, 870.8) scale(1) rotate(0, 48, 12)"><svg
 	width="96.00000000000003"
 	height="24.000000000000036"
 	shape-border-width="shape-background"
@@ -596,7 +596,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="722397309551">
+	<clipPath id="131821533781">
 		<rect
 			x="0"
 			y="0"
@@ -621,58 +621,18 @@
 			height="24.000000000000036"
 			rx="0"
 			ry="0"
-			clip-path="url(#722397309551)"
+			clip-path="url(#131821533781)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(275.93, 871) rotate(0, 48, 12)"><g transform="translate(1.200000000000002, 1.200000000000002)"><text xml:space="preserve" x="26.79609375000001" y="14.300000000000015" width="40.0078125" textLength="40.0078125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Baryon</text></g></g><g width="0px" height="40.44px"  transform="translate(323.93, 830.56) scale(1) rotate(0, 0, 20.22)"><path stroke-linecap="butt" 
+</g><g width="96px" height="24px"  transform="translate(275.9, 870.8) rotate(0, 48, 12)"><g transform="translate(1.200000000000002, 1.200000000000002)"><text xml:space="preserve" x="26.79609375000001" y="14.300000000000015" width="40.0078125" textLength="40.0078125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Baryon</text></g></g><g width="0px" height="40.44px"  transform="translate(323.9, 830.35) scale(1) rotate(0, 0, 20.22)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 40.44315855939749 C 0 29.385895135638748 0 23.857263423758923 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="59.15px" height="40px"  transform="translate(264.78, 766.56) scale(1) rotate(0, 29.575, 20)"><path stroke-linecap="butt" 
+			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="59.15px" height="40px"  transform="translate(264.75, 766.35) scale(1) rotate(0, 29.575, 20)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 59.14971230542142 40 C 59.14971230542142 13.958407219790388 0 38.841592780209794 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="120px" height="24px"  transform="translate(74.76, 402.92) scale(1) rotate(0, 60, 12)"><svg
-	width="119.99999999999999"
-	height="24.00000000000006"
-	shape-border-width="shape-background"
-	style="width:119.99999999999999px; height: 24.00000000000006px;"
-	class="shape-background"
-	preserveAspectRatio="none"
-	version="1.1"
-	xmlns="http://www.w3.org/2000/svg"
->
-	<clipPath id="940237250728">
-		<rect
-			x="0"
-			y="0"
-			width="119.99999999999999"
-			height="24.00000000000006"
-			rx="0"
-			ry="0"
-		></rect>
-	</clipPath>
-	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
-		<rect
-			class="shape-element shape-element-rect"
-			stroke="#1a1a1a"
-			stroke-width="4"
-			stroke-dasharray=""
-			stroke-opacity="1"
-			fill="#fef445"
-			fill-opacity="1"
-			x="0"
-			y="0"
-			width="119.99999999999999"
-			height="24.00000000000006"
-			rx="0"
-			ry="0"
-			clip-path="url(#940237250728)"
-		></rect>
-	</g>
-</svg>
-</g><g width="120px" height="24px"  transform="translate(74.76, 402.92) rotate(0, 60, 12)"><g transform="translate(1.200000000000003, 1.200000000000003)"><text xml:space="preserve" x="15.61640624999999" y="14.300000000000027" width="86.3671875" textLength="86.3671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >PhysicalParticle</text></g></g><g width="144px" height="24px"  transform="translate(350.76, 703) scale(1) rotate(0, 72, 12)"><svg
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="144px" height="24px"  transform="translate(350.73, 702.8) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="23.999999999999993"
 	shape-border-width="shape-background"
@@ -682,7 +642,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1380827218524">
+	<clipPath id="1103136993442">
 		<rect
 			x="0"
 			y="0"
@@ -707,21 +667,21 @@
 			height="23.999999999999993"
 			rx="0"
 			ry="0"
-			clip-path="url(#1380827218524)"
+			clip-path="url(#1103136993442)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(350.76, 703) rotate(0, 72, 12)"><g transform="translate(1.1999999999999997, 1.1999999999999997)"><text xml:space="preserve" x="22.082226562499997" y="14.299999999999997" width="97.435546875" textLength="97.435546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >ParticulateMatter</text></g></g><g width="42.79px" height="79.56px"  transform="translate(449.69, 727) scale(1) rotate(0, 21.395, 39.78)"><path stroke-linecap="butt" 
+</g><g width="144px" height="24px"  transform="translate(350.73, 702.8) rotate(0, 72, 12)"><g transform="translate(1.1999999999999997, 1.1999999999999997)"><text xml:space="preserve" x="22.082226562499997" y="14.299999999999997" width="97.435546875" textLength="97.435546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >ParticulateMatter</text></g></g><g width="42.79px" height="79.56px"  transform="translate(449.65, 726.8) scale(1) rotate(0, 21.395, 39.78)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 42.78983979212899 79.55684144060251 C 42.78983979212899 47.839473911598816 0 44.51736752900388 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="3.17px" height="79.56px"  transform="translate(422.76, 727) scale(1) rotate(0, 1.585, 39.78)"><path stroke-linecap="butt" 
+			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="3.17px" height="79.56px"  transform="translate(422.73, 726.8) scale(1) rotate(0, 1.585, 39.78)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 3.17177872231332 79.55684144060251 C 3.17177872231332 52.82398208171162 0 39.53285935889107 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="36.86px" height="79.56px"  transform="translate(354.88, 727) scale(1) rotate(0, 18.43, 39.78)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="36.86px" height="79.56px"  transform="translate(354.84, 726.8) scale(1) rotate(0, 18.43, 39.78)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 79.55684144060251 C 0 49.053901589397356 36.86064965736841 43.30293985120534 36.86064965736841 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(36.86064965737023, 0)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(998.4, 799) scale(1) rotate(0, 48, 12)"><svg
+			 transform="translate(36.86064965737023, 0)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(998.37, 798.8) scale(1) rotate(0, 48, 12)"><svg
 	width="96.00000000000006"
 	height="24"
 	shape-border-width="shape-background"
@@ -731,7 +691,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="184426660875">
+	<clipPath id="1061299062815">
 		<rect
 			x="0"
 			y="0"
@@ -756,12 +716,12 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#184426660875)"
+			clip-path="url(#1061299062815)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(998.4, 799) rotate(0, 48, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="23.740429687500026" y="14.3" width="46.119140625" textLength="46.119140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Material</text></g></g><g width="72px" height="24px"  transform="translate(336.21, 935) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="96px" height="24px"  transform="translate(998.37, 798.8) rotate(0, 48, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="23.740429687500026" y="14.3" width="46.119140625" textLength="46.119140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Material</text></g></g><g width="72px" height="24px"  transform="translate(336.17, 934.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72.00000000000006"
 	height="24"
 	shape-border-width="shape-background"
@@ -771,7 +731,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="909207413486">
+	<clipPath id="48029869559">
 		<rect
 			x="0"
 			y="0"
@@ -796,15 +756,15 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#909207413486)"
+			clip-path="url(#48029869559)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(336.21, 935) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="11.547070312500026" y="14.3" width="46.505859375" textLength="46.505859375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Nucleon</text></g></g><g width="35px" height="40px"  transform="translate(337.21, 895) scale(1) rotate(0, 17.5, 20)"><path stroke-linecap="butt" 
+</g><g width="72px" height="24px"  transform="translate(336.17, 934.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="11.547070312500026" y="14.3" width="46.505859375" textLength="46.505859375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Nucleon</text></g></g><g width="35px" height="40px"  transform="translate(337.17, 894.8) scale(1) rotate(0, 17.5, 20)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 35.00130122040355 40 C 35.00130122040355 22.268982715607308 0 30.531017284392874 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(287.93, 1015) scale(1) rotate(0, 36, 12)"><svg
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(287.9, 1014.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72.00000000000001"
 	height="24"
 	shape-border-width="shape-background"
@@ -814,7 +774,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="318565012212">
+	<clipPath id="1149807249387">
 		<rect
 			x="0"
 			y="0"
@@ -839,15 +799,15 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#318565012212)"
+			clip-path="url(#1149807249387)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(287.93, 1015) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="11.353710937500004" y="14.3" width="46.892578125" textLength="46.892578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Neutron</text></g></g><g width="34.13px" height="56px"  transform="translate(323.93, 959) scale(1) rotate(0, 17.065, 28)"><path stroke-linecap="butt" 
+</g><g width="72px" height="24px"  transform="translate(287.9, 1014.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="11.353710937500004" y="14.3" width="46.892578125" textLength="46.892578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Neutron</text></g></g><g width="34.13px" height="56px"  transform="translate(323.9, 958.8) scale(1) rotate(0, 17.065, 28)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 56 C 0 33.977052686687784 34.13317744190863 34.8229473133124 34.13317744190863 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(34.13317744190863, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(389.93, 1015) scale(1) rotate(0, 36, 12)"><svg
+			 transform="translate(34.13317744190863, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(389.9, 1014.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72"
 	height="24.000000000000004"
 	shape-border-width="shape-background"
@@ -857,7 +817,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1426008273969">
+	<clipPath id="1252912501929">
 		<rect
 			x="0"
 			y="0"
@@ -882,15 +842,15 @@
 			height="24.000000000000004"
 			rx="0"
 			ry="0"
-			clip-path="url(#1426008273969)"
+			clip-path="url(#1252912501929)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(389.93, 1015) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="15.689648437499997" y="14.3" width="38.220703125" textLength="38.220703125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Proton</text></g></g><g width="38.38px" height="56px"  transform="translate(387.55, 959) scale(1) rotate(0, 19.19, 28)"><path stroke-linecap="butt" 
+</g><g width="72px" height="24px"  transform="translate(389.9, 1014.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="15.689648437499997" y="14.3" width="38.220703125" textLength="38.220703125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Proton</text></g></g><g width="38.38px" height="56px"  transform="translate(387.52, 958.8) scale(1) rotate(0, 19.19, 28)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 38.38075656614819 56 C 38.38075656614819 32.88525154940271 0 35.91474845059747 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(252.64, 935) scale(1) rotate(0, 36, 12)"><svg
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(252.6, 934.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72.00000000000001"
 	height="23.999999999999996"
 	shape-border-width="shape-background"
@@ -900,7 +860,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="805529295811">
+	<clipPath id="352060445310">
 		<rect
 			x="0"
 			y="0"
@@ -925,17 +885,17 @@
 			height="23.999999999999996"
 			rx="0"
 			ry="0"
-			clip-path="url(#805529295811)"
+			clip-path="url(#352060445310)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(252.64, 935) rotate(0, 36, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="10.550976562500004" y="14.299999999999999" width="48.498046875" textLength="48.498046875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Hyperon</text></g></g><g width="35.3px" height="40px"  transform="translate(288.64, 895) scale(1) rotate(0, 17.65, 20)"><path stroke-linecap="butt" 
+</g><g width="72px" height="24px"  transform="translate(252.6, 934.8) rotate(0, 36, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="10.550976562500004" y="14.299999999999999" width="48.498046875" textLength="48.498046875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Hyperon</text></g></g><g width="35.3px" height="40px"  transform="translate(288.6, 894.8) scale(1) rotate(0, 17.65, 20)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 40 C 0 22.175470117411805 35.296907224224924 30.624529882588376 35.296907224224924 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(35.296907224224924, 0)  rotate(-90) "  /> </g><g width="1167.44px" height="1.76px"  transform="translate(24.21, 113.78) scale(1) rotate(0, 583.72, 0.88)"><path stroke-linecap="butt" 
+			 transform="translate(35.296907224224924, 0)  rotate(-90) "  /> </g><g width="1167.44px" height="1.76px"  transform="translate(24.17, 111.58) scale(1) rotate(0, 583.72, 0.88)"><path stroke-linecap="butt" 
 			stroke="#067429" stroke-width="8" fill="transparent"
-			d="M 0 0 L 1167.4363584671755 1.7642194105892486" /></g><g width="120px" height="24px"  transform="translate(495.47, 279) scale(1) rotate(0, 60, 12)"><svg
+			d="M 0 0 L 1167.4363584671755 1.7642194105892486" /></g><g width="120px" height="24px"  transform="translate(523.43, 278.8) scale(1) rotate(0, 60, 12)"><svg
 	width="120.00000000000006"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -945,7 +905,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1336694849903">
+	<clipPath id="680860520612">
 		<rect
 			x="0"
 			y="0"
@@ -970,12 +930,12 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#1336694849903)"
+			clip-path="url(#680860520612)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(495.47, 279) rotate(0, 60, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="8.467968750000026" y="14.300000000000013" width="100.6640625" textLength="100.6640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >InteractingSystem</text></g></g><g width="120px" height="24px"  transform="translate(659.43, 279) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(523.43, 278.8) rotate(0, 60, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="8.467968750000026" y="14.300000000000013" width="100.6640625" textLength="100.6640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >InteractingSystem</text></g></g><g width="120px" height="24px"  transform="translate(687.39, 278.8) scale(1) rotate(0, 60, 12)"><svg
 	width="120"
 	height="23.999999999999854"
 	shape-border-width="shape-background"
@@ -985,7 +945,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="270638702696">
+	<clipPath id="938932274079">
 		<rect
 			x="0"
 			y="0"
@@ -1010,12 +970,12 @@
 			height="23.999999999999854"
 			rx="0"
 			ry="0"
-			clip-path="url(#270638702696)"
+			clip-path="url(#938932274079)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(659.43, 279) rotate(0, 60, 12)"><g transform="translate(1.1999999999999929, 1.1999999999999929)"><text xml:space="preserve" x="14.919140625000004" y="14.299999999999935" width="87.76171875" textLength="87.76171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >ParticlesSystem</text></g></g><g width="72px" height="24px"  transform="translate(782.76, 559) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(687.39, 278.8) rotate(0, 60, 12)"><g transform="translate(1.1999999999999929, 1.1999999999999929)"><text xml:space="preserve" x="14.919140625000004" y="14.299999999999935" width="87.76171875" textLength="87.76171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >ParticlesSystem</text></g></g><g width="72px" height="24px"  transform="translate(782.73, 558.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72.00000000000001"
 	height="23.99999999999997"
 	shape-border-width="shape-background"
@@ -1025,7 +985,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1649381036570">
+	<clipPath id="1314774778079">
 		<rect
 			x="0"
 			y="0"
@@ -1050,12 +1010,12 @@
 			height="23.99999999999997"
 			rx="0"
 			ry="0"
-			clip-path="url(#1649381036570)"
+			clip-path="url(#1314774778079)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(782.76, 559) rotate(0, 36, 12)"><g transform="translate(1.1999999999999986, 1.1999999999999986)"><text xml:space="preserve" x="15.994335937500011" y="14.299999999999986" width="37.611328125" textLength="37.611328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Matter</text></g></g><g width="96px" height="24px"  transform="translate(950.76, 559) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(782.73, 558.8) rotate(0, 36, 12)"><g transform="translate(1.1999999999999986, 1.1999999999999986)"><text xml:space="preserve" x="15.994335937500011" y="14.299999999999986" width="37.611328125" textLength="37.611328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Matter</text></g></g><g width="96px" height="24px"  transform="translate(950.73, 558.8) scale(1) rotate(0, 48, 12)"><svg
 	width="95.99999999999989"
 	height="23.999999999999996"
 	shape-border-width="shape-background"
@@ -1065,7 +1025,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="136760020622">
+	<clipPath id="468293167155">
 		<rect
 			x="0"
 			y="0"
@@ -1090,12 +1050,12 @@
 			height="23.999999999999996"
 			rx="0"
 			ry="0"
-			clip-path="url(#136760020622)"
+			clip-path="url(#468293167155)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(950.76, 559) rotate(0, 48, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="3.1857421874999403" y="14.299999999999999" width="87.228515625" textLength="87.228515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >OrdinaryMatter</text></g></g><g width="96px" height="24px"  transform="translate(950.76, 511) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="96px" height="24px"  transform="translate(950.73, 558.8) rotate(0, 48, 12)"><g transform="translate(1.2, 1.2)"><text xml:space="preserve" x="3.1857421874999403" y="14.299999999999999" width="87.228515625" textLength="87.228515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >OrdinaryMatter</text></g></g><g width="96px" height="24px"  transform="translate(950.73, 510.8) scale(1) rotate(0, 48, 12)"><svg
 	width="95.99999999999983"
 	height="24.00000000000005"
 	shape-border-width="shape-background"
@@ -1105,7 +1065,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1388410974398">
+	<clipPath id="1200537770375">
 		<rect
 			x="0"
 			y="0"
@@ -1130,12 +1090,12 @@
 			height="24.00000000000005"
 			rx="0"
 			ry="0"
-			clip-path="url(#1388410974398)"
+			clip-path="url(#1200537770375)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(950.76, 511) rotate(0, 48, 12)"><g transform="translate(1.2000000000000026, 1.2000000000000026)"><text xml:space="preserve" x="16.879101562499912" y="14.300000000000022" width="59.841796875" textLength="59.841796875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >AntiMatter</text></g></g><g width="96px" height="24px"  transform="translate(950.76, 607) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="96px" height="24px"  transform="translate(950.73, 510.8) rotate(0, 48, 12)"><g transform="translate(1.2000000000000026, 1.2000000000000026)"><text xml:space="preserve" x="16.879101562499912" y="14.300000000000022" width="59.841796875" textLength="59.841796875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >AntiMatter</text></g></g><g width="96px" height="24px"  transform="translate(950.73, 606.8) scale(1) rotate(0, 48, 12)"><svg
 	width="95.9999999999999"
 	height="24.00000000000006"
 	shape-border-width="shape-background"
@@ -1145,7 +1105,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="536469866823">
+	<clipPath id="78501585132">
 		<rect
 			x="0"
 			y="0"
@@ -1170,15 +1130,15 @@
 			height="24.00000000000006"
 			rx="0"
 			ry="0"
-			clip-path="url(#536469866823)"
+			clip-path="url(#78501585132)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(950.76, 607) rotate(0, 48, 12)"><g transform="translate(1.200000000000003, 1.200000000000003)"><text xml:space="preserve" x="9.223828124999947" y="14.300000000000027" width="75.15234375" textLength="75.15234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >HybridMatter</text></g></g><g width="61.56px" height="86px"  transform="translate(361.2, 617) scale(1) rotate(0, 30.78, 43)"><path stroke-linecap="butt" 
+</g><g width="96px" height="24px"  transform="translate(950.73, 606.8) rotate(0, 48, 12)"><g transform="translate(1.200000000000003, 1.200000000000003)"><text xml:space="preserve" x="9.223828124999947" y="14.300000000000027" width="75.15234375" textLength="75.15234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >HybridMatter</text></g></g><g width="61.56px" height="86px"  transform="translate(361.17, 616.8) scale(1) rotate(0, 30.78, 43)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 61.558433612357476 86 C 61.558433612357476 47.742596535975736 0 51.057403464024446 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="168px" height="24px"  transform="translate(251.95, 163.82) scale(1) rotate(0, 84, 12)"><svg
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="168px" height="24px"  transform="translate(294.97, 161.62) scale(1) rotate(0, 84, 12)"><svg
 	width="168"
 	height="23.999999999999865"
 	shape-border-width="shape-background"
@@ -1188,7 +1148,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="632671915618">
+	<clipPath id="425735925150">
 		<rect
 			x="0"
 			y="0"
@@ -1213,12 +1173,12 @@
 			height="23.999999999999865"
 			rx="0"
 			ry="0"
-			clip-path="url(#632671915618)"
+			clip-path="url(#425735925150)"
 		></rect>
 	</g>
 </svg>
-</g><g width="168px" height="24px"  transform="translate(251.95, 163.82) rotate(0, 84, 12)"><g transform="translate(1.1999999999999933, 1.1999999999999933)"><text xml:space="preserve" x="3.0685546875000114" y="14.299999999999939" width="159.462890625" textLength="159.462890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >FundamentalPhysicalSystem</text></g></g><g width="168px" height="24px"  transform="translate(554.56, 502.97) scale(1) rotate(0, 84, 12)"><svg
+</g><g width="168px" height="24px"  transform="translate(294.97, 161.62) rotate(0, 84, 12)"><g transform="translate(1.1999999999999933, 1.1999999999999933)"><text xml:space="preserve" x="3.0685546875000114" y="14.299999999999939" width="159.462890625" textLength="159.462890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >FundamentalPhysicalSystem</text></g></g><g width="168px" height="24px"  transform="translate(554.53, 502.77) scale(1) rotate(0, 84, 12)"><svg
 	width="168"
 	height="24"
 	shape-border-width="shape-background"
@@ -1228,7 +1188,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="773997181358">
+	<clipPath id="465032352407">
 		<rect
 			x="0"
 			y="0"
@@ -1253,12 +1213,12 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#773997181358)"
+			clip-path="url(#465032352407)"
 		></rect>
 	</g>
 </svg>
-</g><g width="168px" height="24px"  transform="translate(554.56, 502.97) rotate(0, 84, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="12.027539062499997" y="14.3" width="141.544921875" textLength="141.544921875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >CompositePhysicalObject</text></g></g><g width="96px" height="24px"  transform="translate(723.68, 643.03) scale(1) rotate(0, 48, 12)"><svg
+</g><g width="168px" height="24px"  transform="translate(554.53, 502.77) rotate(0, 84, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="12.027539062499997" y="14.3" width="141.544921875" textLength="141.544921875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >CompositePhysicalObject</text></g></g><g width="96px" height="24px"  transform="translate(723.65, 642.83) scale(1) rotate(0, 48, 12)"><svg
 	width="95.99999999999997"
 	height="24.000000000000064"
 	shape-border-width="shape-background"
@@ -1268,7 +1228,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="104870972254">
+	<clipPath id="1621338225395">
 		<rect
 			x="0"
 			y="0"
@@ -1293,15 +1253,15 @@
 			height="24.000000000000064"
 			rx="0"
 			ry="0"
-			clip-path="url(#104870972254)"
+			clip-path="url(#1621338225395)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(723.68, 643.03) rotate(0, 48, 12)"><g transform="translate(1.2000000000000033, 1.2000000000000033)"><text xml:space="preserve" x="17.924999999999983" y="14.30000000000003" width="57.75" textLength="57.75" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Substance</text></g></g><g width="133.12px" height="116.06px"  transform="translate(638.56, 526.97) scale(1) rotate(0, 66.56, 58.03)"><path stroke-linecap="butt" 
+</g><g width="96px" height="24px"  transform="translate(723.65, 642.83) rotate(0, 48, 12)"><g transform="translate(1.2000000000000033, 1.2000000000000033)"><text xml:space="preserve" x="17.924999999999983" y="14.30000000000003" width="57.75" textLength="57.75" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Substance</text></g></g><g width="133.12px" height="116.06px"  transform="translate(638.53, 526.77) scale(1) rotate(0, 66.56, 58.03)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 133.12383569556187 116.05831425765655 C 133.12383569556187 48.66782817110925 0 80.19048608654748 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="120px" height="24px"  transform="translate(583.11, 736.15) scale(1) rotate(0, 60, 12)"><svg
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="120px" height="24px"  transform="translate(583.08, 735.94) scale(1) rotate(0, 60, 12)"><svg
 	width="119.99999999999997"
 	height="24.000000000000007"
 	shape-border-width="shape-background"
@@ -1311,7 +1271,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1008663686724">
+	<clipPath id="366575890653">
 		<rect
 			x="0"
 			y="0"
@@ -1336,15 +1296,15 @@
 			height="24.000000000000007"
 			rx="0"
 			ry="0"
-			clip-path="url(#1008663686724)"
+			clip-path="url(#366575890653)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(583.11, 736.15) rotate(0, 60, 12)"><g transform="translate(1.2000000000000004, 1.2000000000000004)"><text xml:space="preserve" x="2.722851562499983" y="14.300000000000002" width="112.154296875" textLength="112.154296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Chemical Substance</text></g></g><g width="96.35px" height="69.12px"  transform="translate(643.11, 667.03) scale(1) rotate(0, 48.175, 34.56)"><path stroke-linecap="butt" 
+</g><g width="120px" height="24px"  transform="translate(583.08, 735.94) rotate(0, 60, 12)"><g transform="translate(1.2000000000000004, 1.2000000000000004)"><text xml:space="preserve" x="2.722851562499983" y="14.300000000000002" width="112.154296875" textLength="112.154296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Chemical Substance</text></g></g><g width="96.35px" height="69.12px"  transform="translate(643.08, 666.83) scale(1) rotate(0, 48.175, 34.56)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 69.11687849021973 C 0 24.4754007005954 96.35244582976338 57.44147778962497 96.35244582976338 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(96.35244582976338, 4.547473508864641e-13)  rotate(-90) "  /> </g><g width="201px" height="20px"  transform="translate(677.48, 360.29) scale(2.5714285714285716) rotate(0, 100.5, 10)"><svg
+			 transform="translate(96.35244582976338, 4.547473508864641e-13)  rotate(-90) "  /> </g><g width="201px" height="20px"  transform="translate(677.45, 360.08) scale(2.5714285714285716) rotate(0, 100.5, 10)"><svg
 	width="201"
 	height="20"
 	shape-border-width="shape-background"
@@ -1354,7 +1314,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="464572055536">
+	<clipPath id="254784047732">
 		<rect
 			x="0"
 			y="0"
@@ -1379,12 +1339,12 @@
 			height="20"
 			rx="0"
 			ry="0"
-			clip-path="url(#464572055536)"
+			clip-path="url(#254784047732)"
 		></rect>
 	</g>
 </svg>
-</g><g width="516.8571428571429px" height="51.42857142857143px"  transform="translate(677.48, 360.29) rotate(0, 258.42857142857144, 25.714285714285715)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="36" width="514.01953125" textLength="514.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="36" 
-				fill="#414bb2" direction="ltr" font-weight="bold">physics/chemistry/materials</text></g></g><g width="112px" height="20px"  transform="translate(878.76, 115.54) scale(2.5714285714285716) rotate(0, 56, 10)"><svg
+</g><g width="516.8571428571429px" height="51.42857142857143px"  transform="translate(677.45, 360.08) rotate(0, 258.42857142857144, 25.714285714285715)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="36" width="514.01953125" textLength="514.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="36" 
+				fill="#414bb2" direction="ltr" font-weight="bold">physics/chemistry/materials</text></g></g><g width="112px" height="20px"  transform="translate(878.73, 115.34) scale(2.5714285714285716) rotate(0, 56, 10)"><svg
 	width="112"
 	height="20"
 	shape-border-width="shape-background"
@@ -1394,7 +1354,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1558970608174">
+	<clipPath id="1647010079591">
 		<rect
 			x="0"
 			y="0"
@@ -1419,12 +1379,12 @@
 			height="20"
 			rx="0"
 			ry="0"
-			clip-path="url(#1558970608174)"
+			clip-path="url(#1647010079591)"
 		></rect>
 	</g>
 </svg>
-</g><g width="288px" height="51.42857142857143px"  transform="translate(878.76, 115.54) rotate(0, 144, 25.714285714285715)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="36" width="284.607421875" textLength="284.607421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="36" 
-				fill="#067429" direction="ltr" font-weight="bold">standard model</text></g></g><g width="120px" height="24px"  transform="translate(275.95, 307.82) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="288px" height="51.42857142857143px"  transform="translate(878.73, 115.34) rotate(0, 144, 25.714285714285715)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="36" width="284.607421875" textLength="284.607421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="36" 
+				fill="#067429" direction="ltr" font-weight="bold">standard model</text></g></g><g width="120px" height="24px"  transform="translate(318.97, 295.62) scale(1) rotate(0, 60, 12)"><svg
 	width="120.00000000000001"
 	height="24.000000000000004"
 	shape-border-width="shape-background"
@@ -1434,7 +1394,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1233984708327">
+	<clipPath id="624193164337">
 		<rect
 			x="0"
 			y="0"
@@ -1459,12 +1419,12 @@
 			height="24.000000000000004"
 			rx="0"
 			ry="0"
-			clip-path="url(#1233984708327)"
+			clip-path="url(#624193164337)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(275.95, 307.82) rotate(0, 60, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="28.375195312500004" y="14.3" width="60.849609375" textLength="60.849609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Interaction</text></g></g><g width="72px" height="24px"  transform="translate(229.16, 259.82) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(318.97, 295.62) rotate(0, 60, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="28.375195312500004" y="14.3" width="60.849609375" textLength="60.849609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Interaction</text></g></g><g width="72px" height="24px"  transform="translate(288.73, 257.62) scale(1) rotate(0, 36, 12)"><svg
 	width="71.99999999999999"
 	height="23.99999999999984"
 	shape-border-width="shape-background"
@@ -1474,7 +1434,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="910924395097">
+	<clipPath id="968772333026">
 		<rect
 			x="0"
 			y="0"
@@ -1499,12 +1459,12 @@
 			height="23.99999999999984"
 			rx="0"
 			ry="0"
-			clip-path="url(#910924395097)"
+			clip-path="url(#968772333026)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(229.16, 259.82) rotate(0, 36, 12)"><g transform="translate(1.199999999999992, 1.199999999999992)"><text xml:space="preserve" x="17.842968750000004" y="14.299999999999928" width="33.9140625" textLength="33.9140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Decay</text></g></g><g width="120px" height="24px"  transform="translate(406.76, 39) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(288.73, 257.62) rotate(0, 36, 12)"><g transform="translate(1.199999999999992, 1.199999999999992)"><text xml:space="preserve" x="17.842968750000004" y="14.299999999999928" width="33.9140625" textLength="33.9140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Decay</text></g></g><g width="120px" height="24px"  transform="translate(454.73, 36.8) scale(1) rotate(0, 60, 12)"><svg
 	width="120.00000000000007"
 	height="24.00000000000002"
 	shape-border-width="shape-background"
@@ -1514,7 +1474,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="958616661146">
+	<clipPath id="265208794731">
 		<rect
 			x="0"
 			y="0"
@@ -1539,12 +1499,12 @@
 			height="24.00000000000002"
 			rx="0"
 			ry="0"
-			clip-path="url(#958616661146)"
+			clip-path="url(#265208794731)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(406.76, 39) rotate(0, 60, 12)"><g transform="translate(1.200000000000001, 1.200000000000001)"><text xml:space="preserve" x="20.034375000000033" y="14.30000000000001" width="77.53125" textLength="77.53125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >CausalSystem</text></g></g><g width="120px" height="24px"  transform="translate(50.76, 39) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(454.73, 36.8) rotate(0, 60, 12)"><g transform="translate(1.200000000000001, 1.200000000000001)"><text xml:space="preserve" x="20.034375000000033" y="14.30000000000001" width="77.53125" textLength="77.53125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >CausalSystem</text></g></g><g width="120px" height="24px"  transform="translate(50.73, 36.8) scale(1) rotate(0, 60, 12)"><svg
 	width="119.99999999999991"
 	height="24.000000000000014"
 	shape-border-width="shape-background"
@@ -1554,7 +1514,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="660808388787">
+	<clipPath id="1733000953602">
 		<rect
 			x="0"
 			y="0"
@@ -1579,12 +1539,12 @@
 			height="24.000000000000014"
 			rx="0"
 			ry="0"
-			clip-path="url(#660808388787)"
+			clip-path="url(#1733000953602)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(50.76, 39) rotate(0, 60, 12)"><g transform="translate(1.2000000000000008, 1.2000000000000008)"><text xml:space="preserve" x="32.043164062499955" y="14.300000000000006" width="53.513671875" textLength="53.513671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Quantum</text></g></g><g width="120px" height="24px"  transform="translate(228.76, 39) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="120px" height="24px"  transform="translate(50.73, 36.8) rotate(0, 60, 12)"><g transform="translate(1.2000000000000008, 1.2000000000000008)"><text xml:space="preserve" x="32.043164062499955" y="14.300000000000006" width="53.513671875" textLength="53.513671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Quantum</text></g></g><g width="120px" height="24px"  transform="translate(264.73, 36.8) scale(1) rotate(0, 60, 12)"><svg
 	width="119.99999999999991"
 	height="23.99999999999985"
 	shape-border-width="shape-background"
@@ -1594,7 +1554,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="238955850804">
+	<clipPath id="1111945165919">
 		<rect
 			x="0"
 			y="0"
@@ -1619,22 +1579,22 @@
 			height="23.99999999999985"
 			rx="0"
 			ry="0"
-			clip-path="url(#238955850804)"
+			clip-path="url(#1111945165919)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(228.76, 39) rotate(0, 60, 12)"><g transform="translate(1.1999999999999926, 1.1999999999999926)"><text xml:space="preserve" x="27.52851562499996" y="14.299999999999933" width="62.54296875" textLength="62.54296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >CausalPath</text></g></g><g width="154px" height="234.22px"  transform="translate(134.76, 63) scale(1) rotate(0, 77, 117.11)"><path stroke-linecap="butt" 
+</g><g width="120px" height="24px"  transform="translate(264.73, 36.8) rotate(0, 60, 12)"><g transform="translate(1.1999999999999926, 1.1999999999999926)"><text xml:space="preserve" x="27.52851562499996" y="14.299999999999933" width="62.54296875" textLength="62.54296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >CausalPath</text></g></g><g width="115.63px" height="130.82px"  transform="translate(209.1, 60.8) scale(1) rotate(0, 57.815, 65.41)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 234.22202911031218 C 0 126.33785790780212 154 120.68417120251024 154 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(154, 0)  rotate(-90) "  /> </g><g width="0px" height="78px"  transform="translate(110.76, 63) scale(1) rotate(0, 0, 39)"><path stroke-linecap="butt" 
+			d="M 0 130.8208591695966 C 66.08859839678735 130.8208591695966 115.62534124790545 78.88859839678798 115.62534124790545 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(115.62534124790545, 0)  rotate(-90) "  /> </g><g width="0px" height="64.88px"  transform="translate(110.73, 60.8) scale(1) rotate(0, 0, 32.44)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 1.8189894035458565e-12 65.19999999999982 C 1.8189894035458565e-12 44.23999999999978 1.8189894035458565e-12 33.76000000000022 1.8189894035458565e-12 12.800000000000182" clip-path="url(#LineHeadMaskqxD4la)"/> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 78)  rotate(90) "  />  <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> <clipPath id="LineHeadMaskqxD4la">
-				<path d="M -1 -1 M -1 26.30446144857146 L 36.42857142857324 26.30446144857146 L 36.42857142857324 45.4473185914286 L -1 45.4473185914286 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
-			</clipPath><g width="85" height="20" transform="translate(-36.428571428569605, 28.30446144857146) scale(0.8571428571428571) rotate(0)"><text xml:space="preserve" x="0.44403839111328125" y="14" width="84.11192321777344" textLength="84.11192321777344" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
-				fill="#000000" direction="ltr" >EquivalentTo</text></g></g><g width="72px" height="24px"  transform="translate(358.2, 259.82) scale(1) rotate(0, 36, 12)"><svg
+			d="M 1.8189894035458565e-12 52.076595011207246 C 1.8189894035458565e-12 36.36595700672433 1.8189894035458565e-12 28.5106380044831 1.8189894035458565e-12 12.800000000000182" clip-path="url(#LineHeadMaskh2vDOz)"/> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(1.8189894035458565e-12, 64.87659501120743)  rotate(90) "  />  <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> <clipPath id="LineHeadMaskh2vDOz">
+				<path d="M -1 -1 M -1 20.274735204333112 L 36.42857142857324 20.274735204333112 L 36.42857142857324 39.41759234719025 L -1 39.41759234719025 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
+			</clipPath><g width="85" height="20" transform="translate(-36.428571428569605, 22.274735204333112) scale(0.8571428571428571) rotate(0)"><text xml:space="preserve" x="0.44403839111328125" y="14" width="84.11192321777344" textLength="84.11192321777344" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#000000" direction="ltr" >EquivalentTo</text></g></g><g width="72px" height="24px"  transform="translate(391.43, 257.62) scale(1) rotate(0, 36, 12)"><svg
 	width="72.00000000000011"
 	height="23.99999999999984"
 	shape-border-width="shape-background"
@@ -1644,7 +1604,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="228615590402">
+	<clipPath id="257687531741">
 		<rect
 			x="0"
 			y="0"
@@ -1669,12 +1629,12 @@
 			height="23.99999999999984"
 			rx="0"
 			ry="0"
-			clip-path="url(#228615590402)"
+			clip-path="url(#257687531741)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(358.2, 259.82) rotate(0, 36, 12)"><g transform="translate(1.199999999999992, 1.199999999999992)"><text xml:space="preserve" x="11.113476562500068" y="14.299999999999928" width="47.373046875" textLength="47.373046875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Collapse</text></g></g><g width="144px" height="24px"  transform="translate(492.1, 399) scale(1) rotate(0, 72, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(391.43, 257.62) rotate(0, 36, 12)"><g transform="translate(1.199999999999992, 1.199999999999992)"><text xml:space="preserve" x="11.113476562500068" y="14.299999999999928" width="47.373046875" textLength="47.373046875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Collapse</text></g></g><g width="144px" height="24px"  transform="translate(492.06, 398.8) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="23.999999999999815"
 	shape-border-width="shape-background"
@@ -1684,7 +1644,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="227327587636">
+	<clipPath id="533552874789">
 		<rect
 			x="0"
 			y="0"
@@ -1709,12 +1669,12 @@
 			height="23.999999999999815"
 			rx="0"
 			ry="0"
-			clip-path="url(#227327587636)"
+			clip-path="url(#533552874789)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(492.1, 399) rotate(0, 72, 12)"><g transform="translate(1.1999999999999909, 1.1999999999999909)"><text xml:space="preserve" x="30.18281250000001" y="14.299999999999917" width="81.234375" textLength="81.234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >PhysicalObject</text></g></g><g width="144px" height="24px"  transform="translate(290.76, 407.32) scale(1) rotate(0, 72, 12)"><svg
+</g><g width="144px" height="24px"  transform="translate(492.06, 398.8) rotate(0, 72, 12)"><g transform="translate(1.1999999999999909, 1.1999999999999909)"><text xml:space="preserve" x="30.18281250000001" y="14.299999999999917" width="81.234375" textLength="81.234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >PhysicalObject</text></g></g><g width="144px" height="24px"  transform="translate(290.73, 407.12) scale(1) rotate(0, 72, 12)"><svg
 	width="143.99999999999997"
 	height="23.99999999999998"
 	shape-border-width="shape-background"
@@ -1724,7 +1684,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="690583201876">
+	<clipPath id="1666393150030">
 		<rect
 			x="0"
 			y="0"
@@ -1749,12 +1709,12 @@
 			height="23.99999999999998"
 			rx="0"
 			ry="0"
-			clip-path="url(#690583201876)"
+			clip-path="url(#1666393150030)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(290.76, 407.32) rotate(0, 72, 12)"><g transform="translate(1.199999999999999, 1.199999999999999)"><text xml:space="preserve" x="10.486523437499983" y="14.29999999999999" width="120.626953125" textLength="120.626953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >PhysicalPhenomenon</text></g></g><g width="120px" height="24px"  transform="translate(406.76, 63) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="144px" height="24px"  transform="translate(290.73, 407.12) rotate(0, 72, 12)"><g transform="translate(1.199999999999999, 1.199999999999999)"><text xml:space="preserve" x="10.486523437499983" y="14.29999999999999" width="120.626953125" textLength="120.626953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >PhysicalPhenomenon</text></g></g><g width="120px" height="24px"  transform="translate(454.73, 60.8) scale(1) rotate(0, 60, 12)"><svg
 	width="119.99999999999999"
 	height="23.999999999999964"
 	shape-border-width="shape-background"
@@ -1764,7 +1724,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1642519707297">
+	<clipPath id="1100838632169">
 		<rect
 			x="0"
 			y="0"
@@ -1789,61 +1749,15 @@
 			height="23.999999999999964"
 			rx="0"
 			ry="0"
-			clip-path="url(#1642519707297)"
+			clip-path="url(#1100838632169)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(406.76, 63) rotate(0, 60, 12)"><g transform="translate(1.1999999999999982, 1.1999999999999982)"><text xml:space="preserve" x="36.633984375" y="14.299999999999985" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="111.8px" height="76.82px"  transform="translate(335.95, 87) scale(1) rotate(0, 55.9, 38.41)"><path stroke-linecap="butt" 
+</g><g width="120px" height="24px"  transform="translate(454.73, 60.8) rotate(0, 60, 12)"><g transform="translate(1.1999999999999982, 1.1999999999999982)"><text xml:space="preserve" x="36.633984375" y="14.299999999999985" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="116.75px" height="76.82px"  transform="translate(378.97, 84.8) scale(1) rotate(0, 58.375, 38.41)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 76.82085916959659 C 0 25.287269439392276 111.8012635514151 64.3335897302045 111.8012635514151 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(111.80126355141692, 0)  rotate(-90) "  /> </g><g width="120px" height="24px"  transform="translate(74.76, 426.92) scale(1) rotate(0, 60, 12)"><svg
-	width="120.00000000000003"
-	height="24.00000000000003"
-	shape-border-width="shape-background"
-	style="width:120.00000000000003px; height: 24.00000000000003px;"
-	class="shape-background"
-	preserveAspectRatio="none"
-	version="1.1"
-	xmlns="http://www.w3.org/2000/svg"
->
-	<clipPath id="1230609490648">
-		<rect
-			x="0"
-			y="0"
-			width="120.00000000000003"
-			height="24.00000000000003"
-			rx="0"
-			ry="0"
-		></rect>
-	</clipPath>
-	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
-		<rect
-			class="shape-element shape-element-rect"
-			stroke="#ffffff"
-			stroke-width="4"
-			stroke-dasharray=""
-			stroke-opacity="1"
-			fill="#1a1a1a"
-			fill-opacity="1"
-			x="0"
-			y="0"
-			width="120.00000000000003"
-			height="24.00000000000003"
-			rx="0"
-			ry="0"
-			clip-path="url(#1230609490648)"
-		></rect>
-	</g>
-</svg>
-</g><g width="120px" height="24px"  transform="translate(74.76, 426.92) rotate(0, 60, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="36.63398437500001" y="14.300000000000013" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="0px" height="81.69px"  transform="translate(134.76, 321.22) scale(1) rotate(0, 0, 40.845)"><path stroke-linecap="butt" 
-			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 1.8189894035458565e-12 81.69474120285076 C 1.8189894035458565e-12 54.13684472171053 1.8189894035458565e-12 40.357896481140415 1.8189894035458565e-12 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="201.53px" height="142.08px"  transform="translate(134.76, 450.92) scale(1) rotate(0, 100.765, 71.04)"><path stroke-linecap="butt" 
-			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 201.52862340687352 142.08322968683706 C 201.52862340687352 72.59770297530258 86.12009049124026 98.92577477878922 38.76200948062433 81.39122419307887 C 9.208269222886884 70.44881389081047 0 44.31443964986511 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 4.547473508864641e-13)  rotate(-90) "  /> </g><g width="64.94px" height="24.21px"  transform="translate(269.85, 636.72) scale(1) rotate(0, 32.47, 12.105)"><svg
+			d="M 0 76.82085916959659 C 0 23.561401269194903 116.74712497623113 66.05945790040187 116.74712497623113 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(116.74712497623113, 0)  rotate(-90) "  /> </g><g width="64.94px" height="24.21px"  transform="translate(269.81, 636.51) scale(1) rotate(0, 32.47, 12.105)"><svg
 	width="64.93908901720665"
 	height="24.208297959232027"
 	shape-border-width="shape-background"
@@ -1853,7 +1767,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1055213465360">
+	<clipPath id="1058440969969">
 		<rect
 			x="0"
 			y="0"
@@ -1878,12 +1792,12 @@
 			height="24.208297959232027"
 			rx="0"
 			ry="0"
-			clip-path="url(#1055213465360)"
+			clip-path="url(#1058440969969)"
 		></rect>
 	</g>
 </svg>
-</g><g width="64.94px" height="24.21px"  transform="translate(269.85, 636.72) rotate(0, 32.47, 12.105)"><g transform="translate(1.2104148979616014, 1.2104148979616014)"><text xml:space="preserve" x="12.787449923141725" y="13.893734081654411" width="36.943359375" textLength="36.943359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="10" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="48px" height="24px"  transform="translate(854.76, 559) scale(1) rotate(0, 24, 12)"><svg
+</g><g width="64.94px" height="24.21px"  transform="translate(269.81, 636.51) rotate(0, 32.47, 12.105)"><g transform="translate(1.2104148979616014, 1.2104148979616014)"><text xml:space="preserve" x="12.787449923141725" y="13.893734081654411" width="36.943359375" textLength="36.943359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="10" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="48px" height="24px"  transform="translate(854.73, 558.8) scale(1) rotate(0, 24, 12)"><svg
 	width="47.99999999999994"
 	height="24.000000000000135"
 	shape-border-width="shape-background"
@@ -1893,7 +1807,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1639225035651">
+	<clipPath id="1535803667499">
 		<rect
 			x="0"
 			y="0"
@@ -1918,23 +1832,23 @@
 			height="24.000000000000135"
 			rx="0"
 			ry="0"
-			clip-path="url(#1639225035651)"
+			clip-path="url(#1535803667499)"
 		></rect>
 	</g>
 </svg>
-</g><g width="48px" height="24px"  transform="translate(854.76, 559) rotate(0, 24, 12)"><g transform="translate(1.2000000000000068, 1.2000000000000068)"><text xml:space="preserve" x="4.328320312499965" y="13.800000000000061" width="36.943359375" textLength="36.943359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="10" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="72px" height="36.71px"  transform="translate(878.76, 522.29) scale(1) rotate(0, 36, 18.355)"><path stroke-linecap="butt" 
+</g><g width="48px" height="24px"  transform="translate(854.73, 558.8) rotate(0, 24, 12)"><g transform="translate(1.2000000000000068, 1.2000000000000068)"><text xml:space="preserve" x="4.328320312499965" y="13.800000000000061" width="36.943359375" textLength="36.943359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="10" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="72px" height="36.71px"  transform="translate(878.73, 522.09) scale(1) rotate(0, 36, 18.355)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 72 0.7075989653772012 C 41.7418044159931 0.7075989653772012 0 -6.3505966186294245 0 23.90759896537702" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 36.70759896537675)  rotate(90) "  /> </g><g width="72px" height="36.71px"  transform="translate(878.76, 583) scale(1) rotate(0, 36, 18.355)"><path stroke-linecap="butt" 
+			 transform="translate(0, 36.70759896537675)  rotate(90) "  /> </g><g width="72px" height="36.71px"  transform="translate(878.73, 582.8) scale(1) rotate(0, 36, 18.355)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 72 36 C 41.7418044159931 36 0 43.058195584006626 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="48px" height="0px"  transform="translate(902.76, 571) scale(1) rotate(0, 24, 0)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="48px" height="0px"  transform="translate(902.73, 570.8) scale(1) rotate(0, 24, 0)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 48 0 C 33.92000000000007 0 26.8799999999992 0 12.799999999999272 0" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(180) "  /> </g><g width="1167.58px" height="3.52px"  transform="translate(26.76, 362.07) scale(1) rotate(0, 583.79, 1.76)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(180) "  /> </g><g width="1162.61px" height="4.08px"  transform="translate(30.27, 356) scale(1) rotate(0, 581.305, 2.04)"><path stroke-linecap="butt" 
 			stroke="#414bb2" stroke-width="8" fill="transparent"
-			d="M 0 0 L 1167.5786853975533 3.5153397359899827" /></g><g width="120px" height="24px"  transform="translate(386.76, 504.85) scale(1) rotate(0, 60, 12)"><svg
+			d="M 0 0 L 1162.6137566350408 4.0823350005307475" /></g><g width="120px" height="24px"  transform="translate(386.73, 504.64) scale(1) rotate(0, 60, 12)"><svg
 	width="120"
 	height="24.000000000000043"
 	shape-border-width="shape-background"
@@ -1944,7 +1858,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1296203494780">
+	<clipPath id="1343068359969">
 		<rect
 			x="0"
 			y="0"
@@ -1969,15 +1883,15 @@
 			height="24.000000000000043"
 			rx="0"
 			ry="0"
-			clip-path="url(#1296203494780)"
+			clip-path="url(#1343068359969)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(386.76, 504.85) rotate(0, 60, 12)"><g transform="translate(1.2000000000000022, 1.2000000000000022)"><text xml:space="preserve" x="18.677929687499997" y="14.300000000000018" width="80.244140625" textLength="80.244140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >BondedObject</text></g></g><g width="86.78px" height="64.15px"  transform="translate(359.98, 528.85) scale(1) rotate(0, 43.39, 32.075)"><path stroke-linecap="butt" 
+</g><g width="120px" height="24px"  transform="translate(386.73, 504.64) rotate(0, 60, 12)"><g transform="translate(1.2000000000000022, 1.2000000000000022)"><text xml:space="preserve" x="18.677929687499997" y="14.300000000000018" width="80.244140625" textLength="80.244140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >BondedObject</text></g></g><g width="86.78px" height="64.15px"  transform="translate(359.95, 528.64) scale(1) rotate(0, 43.39, 32.075)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 64.1540016590834 C 0 23.818132549722122 86.78367426334262 53.135869109361465 86.78367426334262 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(86.78367426334444, 0)  rotate(-90) "  /> </g><g width="158.18px" height="20px"  transform="translate(365.95, 487.04) scale(0.8901955677032085) rotate(0, 79.09, 10)"><svg
+			 transform="translate(86.78367426334444, 0)  rotate(-90) "  /> </g><g width="158.18px" height="20px"  transform="translate(365.92, 486.84) scale(0.8901955677032085) rotate(0, 79.09, 10)"><svg
 	width="158.18"
 	height="20"
 	shape-border-width="shape-background"
@@ -1987,7 +1901,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1545679270004">
+	<clipPath id="592864550318">
 		<rect
 			x="0"
 			y="0"
@@ -2012,12 +1926,12 @@
 			height="20"
 			rx="0"
 			ry="0"
-			clip-path="url(#1545679270004)"
+			clip-path="url(#592864550318)"
 		></rect>
 	</g>
 </svg>
-</g><g width="140.81113489929353px" height="17.80391135406417px"  transform="translate(365.95, 487.04) rotate(0, 70.40556744964677, 8.901955677032085)"><g transform="translate(0, 0)"><text xml:space="preserve" x="8.715454405224216" y="12.46273794784492" width="132.09406866888168" textLength="132.09406866888168" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12.46273794784492" 
-				fill="#1a1a1a" direction="ltr" >quantum mechanically</text></g></g><g width="120px" height="24px"  transform="translate(495.47, 303) scale(1) rotate(0, 60, 12)"><svg
+</g><g width="140.81113489929353px" height="17.80391135406417px"  transform="translate(365.92, 486.84) rotate(0, 70.40556744964677, 8.901955677032085)"><g transform="translate(0, 0)"><text xml:space="preserve" x="8.715454405224216" y="12.46273794784492" width="132.09406866888168" textLength="132.09406866888168" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12.46273794784492" 
+				fill="#1a1a1a" direction="ltr" >quantum mechanically</text></g></g><g width="120px" height="24px"  transform="translate(523.43, 302.8) scale(1) rotate(0, 60, 12)"><svg
 	width="120"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -2027,7 +1941,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1285326063529">
+	<clipPath id="1165267322875">
 		<rect
 			x="0"
 			y="0"
@@ -2052,15 +1966,15 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#1285326063529)"
+			clip-path="url(#1165267322875)"
 		></rect>
 	</g>
 </svg>
-</g><g width="120px" height="24px"  transform="translate(495.47, 303) rotate(0, 60, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="36.633984375" y="14.300000000000013" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="8.63px" height="72px"  transform="translate(555.47, 327) scale(1) rotate(0, 4.315, 36)"><path stroke-linecap="butt" 
+</g><g width="120px" height="24px"  transform="translate(523.43, 302.8) rotate(0, 60, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="36.633984375" y="14.300000000000013" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="19.37px" height="72px"  transform="translate(564.06, 326.8) scale(1) rotate(0, 9.685, 36)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 8.633932333070334 72 C 8.633932333070334 48.069484627256315 0 36.73051537274387 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="168px" height="24px"  transform="translate(251.95, 187.82) scale(1) rotate(0, 84, 12)"><svg
+			d="M 0 72 C 0 47.085154379350115 19.366067666929666 37.71484562065007 19.366067666929666 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(19.366067666929666, 0)  rotate(-90) "  /> </g><g width="168px" height="24px"  transform="translate(294.97, 185.62) scale(1) rotate(0, 84, 12)"><svg
 	width="168.00000000000009"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -2070,7 +1984,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1109913718056">
+	<clipPath id="1140555771706">
 		<rect
 			x="0"
 			y="0"
@@ -2095,21 +2009,21 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#1109913718056)"
+			clip-path="url(#1140555771706)"
 		></rect>
 	</g>
 </svg>
-</g><g width="168px" height="24px"  transform="translate(251.95, 187.82) rotate(0, 84, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="60.63398437500004" y="14.300000000000013" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="25.58px" height="48px"  transform="translate(265.16, 211.82) scale(1) rotate(0, 12.79, 24)"><path stroke-linecap="butt" 
+</g><g width="168px" height="24px"  transform="translate(294.97, 185.62) rotate(0, 84, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="60.63398437500004" y="14.300000000000013" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="9.03px" height="48px"  transform="translate(324.73, 209.62) scale(1) rotate(0, 4.515, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 48.000000000000455 C 0 30.595386806094666 25.577597672265256 30.20461319390597 25.577597672265256 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(25.577597672265256, 0)  rotate(-90) "  /> </g><g width="0px" height="96px"  transform="translate(335.95, 211.82) scale(1) rotate(0, 0, 48)"><path stroke-linecap="butt" 
+			d="M 0 47.999999999999545 C 0 33.463741474022754 9.03341433721107 27.336258525976973 9.03341433721107 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(9.033414337209251, 0)  rotate(-90) "  /> </g><g width="0px" height="86px"  transform="translate(378.97, 209.62) scale(1) rotate(0, 0, 43)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 96 C 0 62.720000000000255 0 46.07999999999993 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="18.65px" height="48px"  transform="translate(375.54, 211.82) scale(1) rotate(0, 9.325, 24)"><path stroke-linecap="butt" 
+			d="M 0 86 C 0 56.720000000000255 0 42.07999999999993 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="8.87px" height="48px"  transform="translate(418.56, 209.62) scale(1) rotate(0, 4.435, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 18.653140803764472 47.999999999999545 C 18.653140803764472 32.065234677121225 0 28.734765322878502 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="144px" height="24px"  transform="translate(533.48, 163.82) scale(1) rotate(0, 72, 12)"><svg
+			d="M 8.8671434284297 47.999999999999545 C 8.8671434284297 33.48013095056103 0 27.319869049438694 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="144px" height="24px"  transform="translate(561.45, 163.62) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="23.999999999999854"
 	shape-border-width="shape-background"
@@ -2119,7 +2033,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1175214189116">
+	<clipPath id="955799084675">
 		<rect
 			x="0"
 			y="0"
@@ -2144,15 +2058,15 @@
 			height="23.999999999999854"
 			rx="0"
 			ry="0"
-			clip-path="url(#1175214189116)"
+			clip-path="url(#955799084675)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(533.48, 163.82) rotate(0, 72, 12)"><g transform="translate(1.1999999999999929, 1.1999999999999929)"><text xml:space="preserve" x="6.540234375000011" y="14.299999999999935" width="128.51953125" textLength="128.51953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >GenericPhysicalSystem</text></g></g><g width="124.37px" height="76.82px"  transform="translate(481.11, 87) scale(1) rotate(0, 62.185, 38.41)"><path stroke-linecap="butt" 
+</g><g width="144px" height="24px"  transform="translate(561.45, 163.62) rotate(0, 72, 12)"><g transform="translate(1.1999999999999929, 1.1999999999999929)"><text xml:space="preserve" x="6.540234375000011" y="14.299999999999935" width="128.51953125" textLength="128.51953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >GenericPhysicalSystem</text></g></g><g width="104.37px" height="78.82px"  transform="translate(529.07, 84.8) scale(1) rotate(0, 52.185, 39.41)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 124.37444934458836 76.82085916959659 C 124.37444934458836 20.867058142559472 0 68.7538010270373 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="144px" height="24px"  transform="translate(533.48, 187.82) scale(1) rotate(0, 72, 12)"><svg
+			d="M 104.37444934458836 78.82085916959659 C 104.37444934458836 29.420001652379142 0 62.20085751721763 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="144px" height="24px"  transform="translate(561.45, 187.62) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="23.999999999999964"
 	shape-border-width="shape-background"
@@ -2162,7 +2076,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1162463793012">
+	<clipPath id="1125405994689">
 		<rect
 			x="0"
 			y="0"
@@ -2187,23 +2101,23 @@
 			height="23.999999999999964"
 			rx="0"
 			ry="0"
-			clip-path="url(#1162463793012)"
+			clip-path="url(#1125405994689)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(533.48, 187.82) rotate(0, 72, 12)"><g transform="translate(1.1999999999999982, 1.1999999999999982)"><text xml:space="preserve" x="48.633984375" y="14.299999999999985" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="53.84px" height="67.18px"  transform="translate(626.74, 211.82) scale(1) rotate(0, 26.92, 33.59)"><path stroke-linecap="butt" 
+</g><g width="144px" height="24px"  transform="translate(561.45, 187.62) rotate(0, 72, 12)"><g transform="translate(1.1999999999999982, 1.1999999999999982)"><text xml:space="preserve" x="48.633984375" y="14.299999999999985" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="53.84px" height="67.18px"  transform="translate(654.7, 211.62) scale(1) rotate(0, 26.92, 33.59)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 53.83657799051798 67.17914083040341 C 53.83657799051798 36.570728686858274 0 43.40841214354532 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="45.35px" height="67.18px"  transform="translate(543.2, 211.82) scale(1) rotate(0, 22.675, 33.59)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="45.35px" height="67.18px"  transform="translate(571.17, 211.62) scale(1) rotate(0, 22.675, 33.59)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 67.17914083040341 C 0 38.85552706549606 45.352270030782165 41.12361376490753 45.352270030782165 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(45.352270030782165, 0)  rotate(-90) "  /> </g><g width="2.02px" height="60.91px"  transform="translate(490.75, 146.09) scale(1) rotate(0, 1.01, 30.455)"><path stroke-linecap="butt" 
+			 transform="translate(45.352270030782165, 0)  rotate(-90) "  /> </g><g width="2.02px" height="60.91px"  transform="translate(508.71, 145.89) scale(1) rotate(0, 1.01, 30.455)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 2.0190044702721934 0 L 0 60.90809686740886" clip-path="url(#LineHeadMask0Nrg8E)"/><clipPath id="LineHeadMask0Nrg8E">
+			d="M 2.0190044702721934 0 L 0 60.90809686740886" clip-path="url(#LineHeadMaskVIMYN8)"/><clipPath id="LineHeadMaskVIMYN8">
 				<path d="M -1 -1 M -1 51.4251233742542 L -1 7.449277396144129 L 10.261988364361862 8.083483672258826 L 8.804260505829582 52.059329650368895 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
 			</clipPath><g width="49" height="20" transform="translate(-8.328088069062455, 53.4251233742542) scale(0.8571428571428571) rotate(271.8985668304614)"><text xml:space="preserve" x="0.336029052734375" y="14" width="48.32794189453125" textLength="48.32794189453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
-				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="114.71px" height="20px"  transform="translate(699.48, 256.3) scale(0.8901955677031925) rotate(0, 57.355, 10)"><svg
+				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="114.71px" height="20px"  transform="translate(727.45, 256.1) scale(0.8901955677031925) rotate(0, 57.355, 10)"><svg
 	width="114.71"
 	height="20"
 	shape-border-width="shape-background"
@@ -2213,7 +2127,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="87161610075">
+	<clipPath id="747352352141">
 		<rect
 			x="0"
 			y="0"
@@ -2238,17 +2152,17 @@
 			height="20"
 			rx="0"
 			ry="0"
-			clip-path="url(#87161610075)"
+			clip-path="url(#747352352141)"
 		></rect>
 	</g>
 </svg>
-</g><g width="102.1143335712332px" height="17.80391135406385px"  transform="translate(699.48, 256.3) rotate(0, 51.0571667856166, 8.901955677031925)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="12.462737947844696" width="88.97956751630133" textLength="88.97956751630133" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12.462737947844696" 
-				fill="#1a1a1a" direction="ltr" >No interactions</text></g></g><g width="0px" height="62.99px"  transform="translate(636.91, 265.28) scale(1) rotate(0, 0, 31.495)"><path stroke-linecap="butt" 
+</g><g width="102.1143335712332px" height="17.80391135406385px"  transform="translate(727.45, 256.1) rotate(0, 51.0571667856166, 8.901955677031925)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="12.462737947844696" width="88.97956751630133" textLength="88.97956751630133" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12.462737947844696" 
+				fill="#1a1a1a" direction="ltr" >No interactions</text></g></g><g width="0px" height="62.99px"  transform="translate(664.88, 265.08) scale(1) rotate(0, 0, 31.495)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 0 L 0 62.994385003562" clip-path="url(#LineHeadMaskCidivL)"/><clipPath id="LineHeadMaskCidivL">
+			d="M 0 0 L 0 62.994385003562" clip-path="url(#LineHeadMasksO7vhl)"/><clipPath id="LineHeadMasksO7vhl">
 				<path d="M -1 -1 M -1 46.997192501781 L -1 9.997192501781 L 7.142857142857139 9.997192501780997 L 7.142857142857146 46.997192501780994 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
 			</clipPath><g width="49" height="20" transform="translate(-7.142857142857139, 48.997192501781) scale(0.7142857142857143) rotate(270)"><text xml:space="preserve" x="0.336029052734375" y="14" width="48.32794189453125" textLength="48.32794189453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
-				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="256.62px" height="40px"  transform="translate(838.83, 409.71) scale(1.4334533794325437) rotate(0, 128.31, 20)"><svg
+				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="256.62px" height="40px"  transform="translate(838.8, 409.51) scale(1.4334533794325437) rotate(0, 128.31, 20)"><svg
 	width="256.62"
 	height="40"
 	shape-border-width="shape-background"
@@ -2258,7 +2172,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1202792327795">
+	<clipPath id="1157393022837">
 		<rect
 			x="0"
 			y="0"
@@ -2283,13 +2197,13 @@
 			height="40"
 			rx="0"
 			ry="0"
-			clip-path="url(#1202792327795)"
+			clip-path="url(#1157393022837)"
 		></rect>
 	</g>
 </svg>
-</g><g width="367.85280622997936px" height="57.33813517730175px"  transform="translate(838.83, 409.71) rotate(0, 183.92640311498968, 28.669067588650876)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="20.06834731205561" width="323.4845124343652" textLength="323.4845124343652" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="20.06834731205561" 
+</g><g width="367.85280622997936px" height="57.33813517730175px"  transform="translate(838.8, 409.51) rotate(0, 183.92640311498968, 28.669067588650876)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="20.06834731205561" width="323.4845124343652" textLength="323.4845124343652" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="20.06834731205561" 
 				fill="#414bb2" direction="ltr" font-weight="bold">bonds with non-​relativistic q.m.,</text><text xml:space="preserve" x="0" y="48.73741490070648" width="327.2473275553756" textLength="327.2473275553756" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="20.06834731205561" 
-				fill="#414bb2" direction="ltr" font-weight="bold">aggregates due to classical fields</text></g></g><g width="219.02px" height="40px"  transform="translate(878.76, 162.43) scale(1.4285714285714286) rotate(0, 109.51, 20)"><svg
+				fill="#414bb2" direction="ltr" font-weight="bold">aggregates due to classical fields</text></g></g><g width="219.02px" height="40px"  transform="translate(878.73, 162.23) scale(1.4285714285714286) rotate(0, 109.51, 20)"><svg
 	width="219.02"
 	height="40"
 	shape-border-width="shape-background"
@@ -2299,7 +2213,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="891690963797">
+	<clipPath id="1436528032791">
 		<rect
 			x="0"
 			y="0"
@@ -2324,13 +2238,13 @@
 			height="40"
 			rx="0"
 			ry="0"
-			clip-path="url(#891690963797)"
+			clip-path="url(#1436528032791)"
 		></rect>
 	</g>
 </svg>
-</g><g width="312.8857142857143px" height="57.142857142857146px"  transform="translate(878.76, 162.43) rotate(0, 156.44285714285715, 28.571428571428573)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="20" width="286.51966639927457" textLength="286.51966639927457" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="20" 
+</g><g width="312.8857142857143px" height="57.142857142857146px"  transform="translate(878.73, 162.23) rotate(0, 156.44285714285715, 28.571428571428573)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="20" width="286.51966639927457" textLength="286.51966639927457" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="20" 
 				fill="#067429" direction="ltr" font-weight="bold">interactions with relativistic </text><text xml:space="preserve" x="0" y="48.57142857142857" width="203.0798121861049" textLength="203.0798121861049" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="20" 
-				fill="#067429" direction="ltr" font-weight="bold">quantum mechanics</text></g></g><g width="144px" height="24px"  transform="translate(492.1, 423) scale(1) rotate(0, 72, 12)"><svg
+				fill="#067429" direction="ltr" font-weight="bold">quantum mechanics</text></g></g><g width="144px" height="24px"  transform="translate(492.06, 422.8) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -2340,7 +2254,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1761447060862">
+	<clipPath id="1312830348160">
 		<rect
 			x="0"
 			y="0"
@@ -2365,23 +2279,23 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#1761447060862)"
+			clip-path="url(#1312830348160)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(492.1, 423) rotate(0, 72, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="54.17548828125" y="13.300000000000013" width="33.2490234375" textLength="33.2490234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="9" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="39.19px" height="55.97px"  transform="translate(599.37, 447) scale(1) rotate(0, 19.595, 27.985)"><path stroke-linecap="butt" 
+</g><g width="144px" height="24px"  transform="translate(492.06, 422.8) rotate(0, 72, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="54.17548828125" y="13.300000000000013" width="33.2490234375" textLength="33.2490234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="9" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="39.19px" height="55.97px"  transform="translate(599.34, 446.8) scale(1) rotate(0, 19.595, 27.985)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 39.18946852681438 55.97084287117195 C 39.18946852681438 32.64862644949699 0 36.12221642167515 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="87.39px" height="57.85px"  transform="translate(446.76, 447) scale(1) rotate(0, 43.695, 28.925)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="87.39px" height="57.85px"  transform="translate(446.73, 446.8) scale(1) rotate(0, 43.695, 28.925)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 57.845998340916594 C 0 18.518559198599633 87.39224632539845 52.127439142317144 87.39224632539845 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(87.39224632539845, 0)  rotate(-90) "  /> </g><g width="1.53px" height="54.72px"  transform="translate(457.75, 392.27) scale(1) rotate(0, 0.765, 27.36)"><path stroke-linecap="butt" 
+			 transform="translate(87.39224632539845, 0)  rotate(-90) "  /> </g><g width="1.53px" height="54.72px"  transform="translate(457.72, 392.07) scale(1) rotate(0, 0.765, 27.36)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 1.5304885575114895 0 L 0 54.72464756893805" clip-path="url(#LineHeadMaskpVAO1D)"/><clipPath id="LineHeadMaskpVAO1D">
+			d="M 1.5304885575114895 0 L 0 54.72464756893805" clip-path="url(#LineHeadMaskEmYpvK)"/><clipPath id="LineHeadMaskEmYpvK">
 				<path d="M -1 -1 M -1 46.114491816153276 L -1 2.1316891940412432 L 9.975532425105548 2.666849748515844 L 8.745461896910207 46.64965237062788 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
 			</clipPath><g width="49" height="20" transform="translate(-8.389913269852821, 48.114491816153276) scale(0.8571428571428571) rotate(271.60197802914035)"><text xml:space="preserve" x="0.336029052734375" y="14" width="48.32794189453125" textLength="48.32794189453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
-				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="217.39px" height="20px"  transform="translate(545.39, 485.83) scale(0.8571428571428571) rotate(0, 108.695, 10)"><svg
+				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="217.39px" height="20px"  transform="translate(545.36, 485.63) scale(0.8571428571428571) rotate(0, 108.695, 10)"><svg
 	width="217.39"
 	height="20"
 	shape-border-width="shape-background"
@@ -2391,7 +2305,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="961962326057">
+	<clipPath id="1711888814228">
 		<rect
 			x="0"
 			y="0"
@@ -2416,12 +2330,12 @@
 			height="20"
 			rx="0"
 			ry="0"
-			clip-path="url(#961962326057)"
+			clip-path="url(#1711888814228)"
 		></rect>
 	</g>
 </svg>
-</g><g width="186.3342857142857px" height="17.142857142857142px"  transform="translate(545.39, 485.83) rotate(0, 93.16714285714285, 8.571428571428571)"><g transform="translate(0, 0)"><text xml:space="preserve" x="12.678074311834871" y="12" width="173.654296875" textLength="173.654296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >held together by classical fields</text></g></g><g width="130.34px" height="40px"  transform="translate(822.9, 643.03) scale(0.8571428571428571) rotate(0, 65.17, 20)"><svg
+</g><g width="186.3342857142857px" height="17.142857142857142px"  transform="translate(545.36, 485.63) rotate(0, 93.16714285714285, 8.571428571428571)"><g transform="translate(0, 0)"><text xml:space="preserve" x="12.678074311834871" y="12" width="173.654296875" textLength="173.654296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >held together by classical fields</text></g></g><g width="130.34px" height="40px"  transform="translate(822.87, 642.83) scale(0.8571428571428571) rotate(0, 65.17, 20)"><svg
 	width="130.34"
 	height="40"
 	shape-border-width="shape-background"
@@ -2431,7 +2345,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="666475180567">
+	<clipPath id="1285738130713">
 		<rect
 			x="0"
 			y="0"
@@ -2456,13 +2370,13 @@
 			height="40"
 			rx="0"
 			ry="0"
-			clip-path="url(#666475180567)"
+			clip-path="url(#1285738130713)"
 		></rect>
 	</g>
 </svg>
-</g><g width="111.72px" height="34.285714285714285px"  transform="translate(822.9, 643.03) rotate(0, 55.86, 17.142857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="12" width="106.763671875" textLength="106.763671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+</g><g width="111.72px" height="34.285714285714285px"  transform="translate(822.87, 642.83) rotate(0, 55.86, 17.142857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="12" width="106.763671875" textLength="106.763671875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
 				fill="#1a1a1a" direction="ltr" >has homogeneous </text><text xml:space="preserve" x="0" y="29.142857142857142" width="58.212890625" textLength="58.212890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >properties</text></g></g><g width="144px" height="24px"  transform="translate(633.44, 799) scale(1) rotate(0, 72, 12)"><svg
+				fill="#1a1a1a" direction="ltr" >properties</text></g></g><g width="144px" height="24px"  transform="translate(633.4, 798.8) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="24"
 	shape-border-width="shape-background"
@@ -2472,7 +2386,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1653029398941">
+	<clipPath id="1466250796874">
 		<rect
 			x="0"
 			y="0"
@@ -2497,12 +2411,12 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#1653029398941)"
+			clip-path="url(#1466250796874)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(633.44, 799) rotate(0, 72, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="9.261914062499997" y="14.3" width="123.076171875" textLength="123.076171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >MesoscopicSubstance</text></g></g><g width="144px" height="24px"  transform="translate(799.83, 799) scale(1) rotate(0, 72, 12)"><svg
+</g><g width="144px" height="24px"  transform="translate(633.4, 798.8) rotate(0, 72, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="9.261914062499997" y="14.3" width="123.076171875" textLength="123.076171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >MesoscopicSubstance</text></g></g><g width="144px" height="24px"  transform="translate(799.79, 798.8) scale(1) rotate(0, 72, 12)"><svg
 	width="144"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -2512,7 +2426,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1547679660554">
+	<clipPath id="757139595522">
 		<rect
 			x="0"
 			y="0"
@@ -2537,18 +2451,18 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#1547679660554)"
+			clip-path="url(#757139595522)"
 		></rect>
 	</g>
 </svg>
-</g><g width="144px" height="24px"  transform="translate(799.83, 799) rotate(0, 72, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="10.568554687499997" y="14.300000000000013" width="120.462890625" textLength="120.462890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >ContinuumSubstance</text></g></g><g width="91.66px" height="131.97px"  transform="translate(780.17, 667.03) scale(1) rotate(0, 45.83, 65.985)"><path stroke-linecap="butt" 
+</g><g width="144px" height="24px"  transform="translate(799.79, 798.8) rotate(0, 72, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="10.568554687499997" y="14.300000000000013" width="120.462890625" textLength="120.462890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >ContinuumSubstance</text></g></g><g width="91.66px" height="131.97px"  transform="translate(780.13, 666.83) scale(1) rotate(0, 45.83, 65.985)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 91.66044333805621 131.9708428711715 C 91.66044333805621 71.83323179317222 0 72.93761107799946 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, -4.547473508864641e-13)  rotate(-90) "  /> </g><g width="56.83px" height="131.97px"  transform="translate(705.44, 667.03) scale(1) rotate(0, 28.415, 65.985)"><path stroke-linecap="butt" 
+			 transform="translate(0, -4.547473508864641e-13)  rotate(-90) "  /> </g><g width="56.83px" height="131.97px"  transform="translate(705.4, 666.83) scale(1) rotate(0, 28.415, 65.985)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 131.9708428711715 C 0 79.15978486121685 56.82965124116163 65.61105800995483 56.82965124116163 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(56.82965124116163, -4.547473508864641e-13)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(881.85, 895) scale(1) rotate(0, 48, 12)"><svg
+			 transform="translate(56.82965124116163, -4.547473508864641e-13)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(881.81, 894.8) scale(1) rotate(0, 48, 12)"><svg
 	width="96"
 	height="24"
 	shape-border-width="shape-background"
@@ -2558,7 +2472,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1199557490555">
+	<clipPath id="602692327419">
 		<rect
 			x="0"
 			y="0"
@@ -2583,12 +2497,12 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#1199557490555)"
+			clip-path="url(#602692327419)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(881.85, 895) rotate(0, 48, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="7.055859374999997" y="14.3" width="79.48828125" textLength="79.48828125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >StateOfMatter</text></g></g><g width="72px" height="24px"  transform="translate(972.63, 1039) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="96px" height="24px"  transform="translate(881.81, 894.8) rotate(0, 48, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="7.055859374999997" y="14.3" width="79.48828125" textLength="79.48828125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >StateOfMatter</text></g></g><g width="72px" height="24px"  transform="translate(972.6, 1038.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72"
 	height="24.00000000000003"
 	shape-border-width="shape-background"
@@ -2598,7 +2512,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="795587116901">
+	<clipPath id="1292214535234">
 		<rect
 			x="0"
 			y="0"
@@ -2623,12 +2537,12 @@
 			height="24.00000000000003"
 			rx="0"
 			ry="0"
-			clip-path="url(#795587116901)"
+			clip-path="url(#1292214535234)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(972.63, 1039) rotate(0, 36, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="24.232617187499997" y="14.300000000000013" width="21.134765625" textLength="21.134765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Gas</text></g></g><g width="72px" height="24px"  transform="translate(780.63, 1039) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(972.6, 1038.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000015, 1.2000000000000015)"><text xml:space="preserve" x="24.232617187499997" y="14.300000000000013" width="21.134765625" textLength="21.134765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Gas</text></g></g><g width="72px" height="24px"  transform="translate(780.6, 1038.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72"
 	height="24.00000000000001"
 	shape-border-width="shape-background"
@@ -2638,7 +2552,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="325968284043">
+	<clipPath id="1005981933470">
 		<rect
 			x="0"
 			y="0"
@@ -2663,12 +2577,12 @@
 			height="24.00000000000001"
 			rx="0"
 			ry="0"
-			clip-path="url(#325968284043)"
+			clip-path="url(#1005981933470)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(780.63, 1039) rotate(0, 36, 12)"><g transform="translate(1.2000000000000006, 1.2000000000000006)"><text xml:space="preserve" x="21.171093749999997" y="14.300000000000004" width="27.2578125" textLength="27.2578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Solid</text></g></g><g width="72px" height="24px"  transform="translate(876.63, 1039) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(780.6, 1038.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000006, 1.2000000000000006)"><text xml:space="preserve" x="21.171093749999997" y="14.300000000000004" width="27.2578125" textLength="27.2578125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Solid</text></g></g><g width="72px" height="24px"  transform="translate(876.6, 1038.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72"
 	height="24.000000000000004"
 	shape-border-width="shape-background"
@@ -2678,7 +2592,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1630663985923">
+	<clipPath id="413096630436">
 		<rect
 			x="0"
 			y="0"
@@ -2703,12 +2617,12 @@
 			height="24.000000000000004"
 			rx="0"
 			ry="0"
-			clip-path="url(#1630663985923)"
+			clip-path="url(#413096630436)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(876.63, 1039) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="17.614453124999997" y="14.3" width="34.37109375" textLength="34.37109375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Liquid</text></g></g><g width="72px" height="24px"  transform="translate(1068.63, 1039) scale(1) rotate(0, 36, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(876.6, 1038.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="17.614453124999997" y="14.3" width="34.37109375" textLength="34.37109375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Liquid</text></g></g><g width="72px" height="24px"  transform="translate(1068.6, 1038.8) scale(1) rotate(0, 36, 12)"><svg
 	width="71.99999999999996"
 	height="24.000000000000014"
 	shape-border-width="shape-background"
@@ -2718,7 +2632,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="50509207017">
+	<clipPath id="269141665463">
 		<rect
 			x="0"
 			y="0"
@@ -2743,12 +2657,12 @@
 			height="24.000000000000014"
 			rx="0"
 			ry="0"
-			clip-path="url(#50509207017)"
+			clip-path="url(#269141665463)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(1068.63, 1039) rotate(0, 36, 12)"><g transform="translate(1.2000000000000008, 1.2000000000000008)"><text xml:space="preserve" x="14.552929687499976" y="14.300000000000006" width="40.494140625" textLength="40.494140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Plasma</text></g></g><g width="128.75px" height="24px"  transform="translate(795.24, 967) scale(1) rotate(0, 64.375, 12)"><svg
+</g><g width="72px" height="24px"  transform="translate(1068.6, 1038.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000008, 1.2000000000000008)"><text xml:space="preserve" x="14.552929687499976" y="14.300000000000006" width="40.494140625" textLength="40.494140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Plasma</text></g></g><g width="128.75px" height="24px"  transform="translate(795.21, 966.8) scale(1) rotate(0, 64.375, 12)"><svg
 	width="128.74900202050648"
 	height="24.000000000000057"
 	shape-border-width="shape-background"
@@ -2758,7 +2672,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="356328580047">
+	<clipPath id="46515507436">
 		<rect
 			x="0"
 			y="0"
@@ -2783,21 +2697,21 @@
 			height="24.000000000000057"
 			rx="0"
 			ry="0"
-			clip-path="url(#356328580047)"
+			clip-path="url(#46515507436)"
 		></rect>
 	</g>
 </svg>
-</g><g width="128.75px" height="24px"  transform="translate(795.24, 967) rotate(0, 64.375, 12)"><g transform="translate(1.2000000000000028, 1.2000000000000028)"><text xml:space="preserve" x="12.646180697753238" y="14.300000000000026" width="101.056640625" textLength="101.056640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >CondensedMatter</text></g></g><g width="19.56px" height="48px"  transform="translate(881.08, 991) scale(1) rotate(0, 9.78, 24)"><path stroke-linecap="butt" 
+</g><g width="128.75px" height="24px"  transform="translate(795.21, 966.8) rotate(0, 64.375, 12)"><g transform="translate(1.2000000000000028, 1.2000000000000028)"><text xml:space="preserve" x="12.646180697753238" y="14.300000000000026" width="101.056640625" textLength="101.056640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >CondensedMatter</text></g></g><g width="19.56px" height="48px"  transform="translate(881.04, 990.8) scale(1) rotate(0, 9.78, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 19.560779005672885 48 C 19.560779005672885 31.892043827679572 0 28.90795617232061 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="21.53px" height="48px"  transform="translate(816.63, 991) scale(1) rotate(0, 10.765, 24)"><path stroke-linecap="butt" 
+			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="21.53px" height="48px"  transform="translate(816.6, 990.8) scale(1) rotate(0, 10.765, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 48 C 0 31.495410088322842 21.5283371618425 29.30458991167734 21.5283371618425 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(21.5283371618425, 0)  rotate(-90) "  /> </g><g width="50.39px" height="48px"  transform="translate(859.62, 919) scale(1) rotate(0, 25.195, 24)"><path stroke-linecap="butt" 
+			 transform="translate(21.5283371618425, 0)  rotate(-90) "  /> </g><g width="50.39px" height="48px"  transform="translate(859.58, 918.8) scale(1) rotate(0, 25.195, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 48 C 0 23.411987627122926 50.39369705434183 37.388012372877256 50.39369705434183 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(50.39369705434183, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(734.76, 703) scale(1) rotate(0, 36, 12)"><svg
+			 transform="translate(50.39369705434183, 0)  rotate(-90) "  /> </g><g width="72px" height="24px"  transform="translate(734.73, 702.8) scale(1) rotate(0, 36, 12)"><svg
 	width="72"
 	height="24.000000000000004"
 	shape-border-width="shape-background"
@@ -2807,7 +2721,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="570594891704">
+	<clipPath id="1586417329909">
 		<rect
 			x="0"
 			y="0"
@@ -2832,20 +2746,20 @@
 			height="24.000000000000004"
 			rx="0"
 			ry="0"
-			clip-path="url(#570594891704)"
+			clip-path="url(#1586417329909)"
 		></rect>
 	</g>
 </svg>
-</g><g width="72px" height="24px"  transform="translate(734.76, 703) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="12.633984374999997" y="14.3" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="0px" height="70.34px"  transform="translate(528.43, 477.83) scale(1) rotate(0, 0, 35.17)"><path stroke-linecap="butt" 
+</g><g width="72px" height="24px"  transform="translate(734.73, 702.8) rotate(0, 36, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="12.633984374999997" y="14.3" width="44.33203125" textLength="44.33203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#ffffff" direction="ltr" font-style="italic">covering</text></g></g><g width="0px" height="70.34px"  transform="translate(528.4, 477.63) scale(1) rotate(0, 0, 35.17)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 0 L 0 70.34475239338462" clip-path="url(#LineHeadMaskcFmSxb)"/><clipPath id="LineHeadMaskcFmSxb">
+			d="M 0 0 L 0 70.34475239338462" clip-path="url(#LineHeadMaskPgQGzy)"/><clipPath id="LineHeadMaskPgQGzy">
 				<path d="M -1 -1 M -1 54.17237619669231 L -1 10.17237619669232 L 8.57142857142857 10.172376196692312 L 8.57142857142857 54.17237619669231 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
 			</clipPath><g width="49" height="20" transform="translate(-8.571428571428568, 56.17237619669231) scale(0.8571428571428571) rotate(270)"><text xml:space="preserve" x="0.336029052734375" y="14" width="48.32794189453125" textLength="48.32794189453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
-				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="30.99px" height="72px"  transform="translate(898.85, 823) scale(1) rotate(0, 15.495, 36)"><path stroke-linecap="butt" 
+				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="30.99px" height="72px"  transform="translate(898.82, 822.8) scale(1) rotate(0, 15.495, 36)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 30.992183046402715 72 C 30.992183046402715 45.27127265287254 0 39.52872734712764 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(768.63, 895) scale(1) rotate(0, 48, 12)"><svg
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="96px" height="24px"  transform="translate(768.6, 894.8) scale(1) rotate(0, 48, 12)"><svg
 	width="96"
 	height="24"
 	shape-border-width="shape-background"
@@ -2855,7 +2769,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="1472395699885">
+	<clipPath id="508882931876">
 		<rect
 			x="0"
 			y="0"
@@ -2880,15 +2794,15 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#1472395699885)"
+			clip-path="url(#508882931876)"
 		></rect>
 	</g>
 </svg>
-</g><g width="96px" height="24px"  transform="translate(768.63, 895) rotate(0, 48, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="4.427929687499997" y="14.3" width="84.744140625" textLength="84.744140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >PhaseOfMatter</text></g></g><g width="37.63px" height="72px"  transform="translate(816.63, 823) scale(1) rotate(0, 18.815, 36)"><path stroke-linecap="butt" 
+</g><g width="96px" height="24px"  transform="translate(768.6, 894.8) rotate(0, 48, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="4.427929687499997" y="14.3" width="84.744140625" textLength="84.744140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >PhaseOfMatter</text></g></g><g width="37.63px" height="72px"  transform="translate(816.6, 822.8) scale(1) rotate(0, 18.815, 36)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 72 C 0 43.94182552468692 37.62635004945878 40.85817447531326 37.62635004945878 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(37.6263500494606, 0)  rotate(-90) "  /> </g><g width="74.75px" height="24px"  transform="translate(969.88, 967) scale(1) rotate(0, 37.375, 12)"><svg
+			 transform="translate(37.6263500494606, 0)  rotate(-90) "  /> </g><g width="74.75px" height="24px"  transform="translate(969.85, 966.8) scale(1) rotate(0, 37.375, 12)"><svg
 	width="74.7490020205065"
 	height="24"
 	shape-border-width="shape-background"
@@ -2898,7 +2812,7 @@
 	version="1.1"
 	xmlns="http://www.w3.org/2000/svg"
 >
-	<clipPath id="277985417157">
+	<clipPath id="735455243533">
 		<rect
 			x="0"
 			y="0"
@@ -2923,50 +2837,222 @@
 			height="24"
 			rx="0"
 			ry="0"
-			clip-path="url(#277985417157)"
+			clip-path="url(#735455243533)"
 		></rect>
 	</g>
 </svg>
-</g><g width="74.75px" height="24px"  transform="translate(969.88, 967) rotate(0, 37.375, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="22.683290072753245" y="14.3" width="26.982421875" textLength="26.982421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
-				fill="#1a1a1a" direction="ltr" >Fluid</text></g></g><g width="1.37px" height="48px"  transform="translate(1007.26, 991) scale(1) rotate(0, 0.685, 24)"><path stroke-linecap="butt" 
+</g><g width="74.75px" height="24px"  transform="translate(969.85, 966.8) rotate(0, 37.375, 12)"><g transform="translate(1.2000000000000002, 1.2000000000000002)"><text xml:space="preserve" x="22.683290072753245" y="14.3" width="26.982421875" textLength="26.982421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Fluid</text></g></g><g width="1.37px" height="48px"  transform="translate(1007.22, 990.8) scale(1) rotate(0, 0.685, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 1.374501010252061 48 C 1.374501010252061 33.90926969655766 0 26.890730303442524 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="52.9px" height="48px"  transform="translate(1028.65, 991) scale(1) rotate(0, 26.45, 24)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="52.9px" height="48px"  transform="translate(1028.62, 990.8) scale(1) rotate(0, 26.45, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 52.90287603392244 48 C 52.90287603392244 22.582669557451936 0 38.217330442548246 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="53.83px" height="48px"  transform="translate(929.75, 991) scale(1) rotate(0, 26.915, 24)"><path stroke-linecap="butt" 
+			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="53.83px" height="48px"  transform="translate(929.72, 990.8) scale(1) rotate(0, 26.915, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 48 C 0 22.271534650099966 53.83467337953516 38.528465349900216 53.83467337953516 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(53.83467337953516, 0)  rotate(-90) "  /> </g><g width="52.18px" height="48px"  transform="translate(955.07, 919) scale(1) rotate(0, 26.09, 24)"><path stroke-linecap="butt" 
+			 transform="translate(53.83467337953516, 0)  rotate(-90) "  /> </g><g width="52.18px" height="48px"  transform="translate(955.04, 918.8) scale(1) rotate(0, 26.09, 24)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 52.182767961579884 48 C 52.182767961579884 22.82197379576519 0 37.97802620423499 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="174.31px" height="80.32px"  transform="translate(362.76, 327) scale(1) rotate(0, 87.155, 40.16)"><path stroke-linecap="butt" 
+			 transform="translate(1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="202.31px" height="80.32px"  transform="translate(362.73, 326.8) scale(1) rotate(0, 101.155, 40.16)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 80.32085916959659 C 0 5.550259451184047 174.30562158481553 87.57059971841272 174.30562158481553 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(174.30562158481553, 0)  rotate(-90) "  /> </g><g width="182.66px" height="148px"  transform="translate(636.1, 411) scale(1) rotate(0, 91.33, 74)"><path stroke-linecap="butt" 
+			d="M 0 80.32085916959659 C 0 -4.989520923631517 202.30562158481553 98.11038009322829 202.30562158481553 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(202.30562158481553, 0)  rotate(-90) "  /> </g><g width="182.66px" height="148px"  transform="translate(636.06, 410.8) scale(1) rotate(0, 91.33, 74)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 182.6630983238083 148 C 182.6630983238083 57.88232388955976 102.91767611043906 0 12.799999999999272 0" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(180) "  /> </g><g width="47.08px" height="60.03px"  transform="translate(771.68, 583) scale(1) rotate(0, 23.54, 30.015)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(180) "  /> </g><g width="47.08px" height="60.03px"  transform="translate(771.65, 582.8) scale(1) rotate(0, 23.54, 30.015)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 60.0291571288285 C 0 33.355040876608655 47.0779640955443 39.47411625222003 47.0779640955443 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(47.0779640955443, 0)  rotate(-90) "  /> </g><g width="360px" height="132.54px"  transform="translate(422.76, 570.46) scale(1) rotate(0, 180, 66.27)"><path stroke-linecap="butt" 
+			 transform="translate(47.0779640955443, 0)  rotate(-90) "  /> </g><g width="360px" height="132.54px"  transform="translate(422.73, 570.26) scale(1) rotate(0, 180, 66.27)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 132.5355113625783 C 0 -16.042731997612464 198.62175663980997 0.5355113625782906 347.2000000000007 0.5355113625782906" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(360, 0.5355113625782906)  rotate(0) "  /> </g><g width="239.63px" height="131.97px"  transform="translate(806.77, 667.03) scale(1) rotate(0, 119.815, 65.985)"><path stroke-linecap="butt" 
+			 transform="translate(360, 0.5355113625782906)  rotate(0) "  /> </g><g width="239.63px" height="131.97px"  transform="translate(806.74, 666.83) scale(1) rotate(0, 119.815, 65.985)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 239.63346031047695 131.9708428711715 C 239.63346031047695 24.91879191202497 0 119.85205095914671 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, -4.547473508864641e-13)  rotate(-90) "  /> </g><g width="150.98px" height="172.68px"  transform="translate(124.95, 710.32) scale(1) rotate(0, 75.49, 86.34)"><path stroke-linecap="butt" 
+			 transform="translate(0, -4.547473508864641e-13)  rotate(-90) "  /> </g><g width="150.98px" height="172.68px"  transform="translate(124.92, 710.12) scale(1) rotate(0, 75.49, 86.34)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 150.98232959034794 172.6791408304034 C 63.02142598316823 172.6791408304034 0 100.76090360717899 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="0px" height="48.31px"  transform="translate(194.76, 676.13) scale(1) rotate(0, 0, 24.155)"><path stroke-linecap="butt" 
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="0px" height="48.31px"  transform="translate(194.73, 675.93) scale(1) rotate(0, 0, 24.155)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
-			d="M 0 0 L 0 48.307268565491995" clip-path="url(#LineHeadMaskflGqw5)"/><clipPath id="LineHeadMaskflGqw5">
+			d="M 0 0 L 0 48.307268565491995" clip-path="url(#LineHeadMask7EJqFe)"/><clipPath id="LineHeadMask7EJqFe">
 				<path d="M -1 -1 M -1 43.153634282746 L -1 -0.8463657172540024 L 8.571428571428562 -0.8463657172540096 L 8.57142857142857 43.15363428274599 M -1 -1 L 1211.54 -1 L 1211.54 1094.15 L -1 1094.15" fill-rule="evenodd" clip-rule="evenodd" />
 			</clipPath><g width="49" height="20" transform="translate(-8.571428571428568, 45.153634282746) scale(0.8571428571428571) rotate(270)"><text xml:space="preserve" x="0.336029052734375" y="14" width="48.32794189453125" textLength="48.32794189453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
-				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="182.74px" height="69.32px"  transform="translate(124.95, 617) scale(1) rotate(0, 91.37, 34.66)"><path stroke-linecap="butt" 
+				fill="#000000" direction="ltr" >disjoint</text></g></g><g width="182.74px" height="69.32px"  transform="translate(124.92, 616.8) scale(1) rotate(0, 91.37, 34.66)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 69.32085916959659 C 0 -7.189851837287733 182.73532251893448 89.3107110068845 182.73532251893448 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(182.7353225189363, 0)  rotate(-90) "  /> </g><g width="58.15px" height="69.32px"  transform="translate(264.78, 617) scale(1) rotate(0, 29.075, 34.66)"><path stroke-linecap="butt" 
+			 transform="translate(182.7353225189363, 0)  rotate(-90) "  /> </g><g width="58.15px" height="69.32px"  transform="translate(264.75, 616.8) scale(1) rotate(0, 29.075, 34.66)"><path stroke-linecap="butt" 
 			stroke="#000000" stroke-width="1" fill="transparent"
 			d="M 0 69.32085916959659 C 0 50.54465785499451 24.67737657390353 51.533315012336516 39.710519754215056 44.29116740879999 C 52.8611627543778 37.955905611166145 58.15028205596718 27.397087153342454 58.15028205596718 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
-			 transform="translate(58.150282055969, 0)  rotate(-90) "  /> </g></svg>
+			 transform="translate(58.150282055969, 0)  rotate(-90) "  /> </g><g width="120px" height="23.69px"  transform="translate(19.23, 241.62) scale(1) rotate(0, 60, 11.845)"><svg
+	width="120.00000000000107"
+	height="23.690502239038235"
+	shape-border-width="shape-background"
+	style="width:120.00000000000107px; height: 23.690502239038235px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1423000625523">
+		<rect
+			x="0"
+			y="0"
+			width="120.00000000000107"
+			height="23.690502239038235"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fef445"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="120.00000000000107"
+			height="23.690502239038235"
+			rx="0"
+			ry="0"
+			clip-path="url(#1423000625523)"
+		></rect>
+	</g>
+</svg>
+</g><g width="120px" height="23.69px"  transform="translate(19.23, 241.62) rotate(0, 60, 11.845)"><g transform="translate(1.1845251119519118, 1.1845251119519118)"><text xml:space="preserve" x="9.35649051304862" y="14.160726007567206" width="98.91796875" textLength="98.91796875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >ElementaryBoson</text></g></g><g width="120px" height="24px"  transform="translate(144.18, 241.31) scale(1) rotate(0, 60, 12)"><svg
+	width="120.00000000000013"
+	height="23.99999999999991"
+	shape-border-width="shape-background"
+	style="width:120.00000000000013px; height: 23.99999999999991px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="181234706512">
+		<rect
+			x="0"
+			y="0"
+			width="120.00000000000013"
+			height="23.99999999999991"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fef445"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="120.00000000000013"
+			height="23.99999999999991"
+			rx="0"
+			ry="0"
+			clip-path="url(#181234706512)"
+		></rect>
+	</g>
+</svg>
+</g><g width="120px" height="24px"  transform="translate(144.18, 241.31) rotate(0, 60, 12)"><g transform="translate(1.1999999999999955, 1.1999999999999955)"><text xml:space="preserve" x="3.704296875000068" y="14.29999999999996" width="110.19140625" textLength="110.19140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >ElementaryFermion</text></g></g><g width="81.52px" height="24px"  transform="translate(38.47, 296.62) scale(1) rotate(0, 40.76, 12)"><svg
+	width="81.5171626255067"
+	height="23.99999999999991"
+	shape-border-width="shape-background"
+	style="width:81.5171626255067px; height: 23.99999999999991px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="73808866223">
+		<rect
+			x="0"
+			y="0"
+			width="81.5171626255067"
+			height="23.99999999999991"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fef445"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="81.5171626255067"
+			height="23.99999999999991"
+			rx="0"
+			ry="0"
+			clip-path="url(#73808866223)"
+		></rect>
+	</g>
+</svg>
+</g><g width="81.52px" height="24px"  transform="translate(38.47, 296.62) rotate(0, 40.76, 12)"><g transform="translate(1.1999999999999955, 1.1999999999999955)"><text xml:space="preserve" x="19.214831312753354" y="14.29999999999996" width="40.6875" textLength="40.6875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Photon</text></g></g><g width="89.46px" height="24px"  transform="translate(159.46, 296.62) scale(1) rotate(0, 44.73, 12)"><svg
+	width="89.45581666494556"
+	height="23.99999999999991"
+	shape-border-width="shape-background"
+	style="width:89.45581666494556px; height: 23.99999999999991px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="943761969448">
+		<rect
+			x="0"
+			y="0"
+			width="89.45581666494556"
+			height="23.99999999999991"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fef445"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="89.45581666494556"
+			height="23.99999999999991"
+			rx="0"
+			ry="0"
+			clip-path="url(#943761969448)"
+		></rect>
+	</g>
+</svg>
+</g><g width="89.46px" height="24px"  transform="translate(159.46, 296.62) rotate(0, 44.73, 12)"><g transform="translate(1.1999999999999955, 1.1999999999999955)"><text xml:space="preserve" x="20.576736457472784" y="14.29999999999996" width="45.90234375" textLength="45.90234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"OpenSans", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="12" 
+				fill="#1a1a1a" direction="ltr" >Electron</text></g></g><g width="0px" height="31.31px"  transform="translate(204.18, 265.31) scale(1) rotate(0, 0, 15.655)"><path stroke-linecap="butt" 
+			stroke="#000000" stroke-width="1" fill="transparent"
+			d="M 0 31.309497760961676 C 0 23.905698656576988 0 20.20379910438487 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="0px" height="31.31px"  transform="translate(79.23, 265.31) scale(1) rotate(0, 0, 15.655)"><path stroke-linecap="butt" 
+			stroke="#000000" stroke-width="1" fill="transparent"
+			d="M 0 31.309497760961676 C 0 23.905698656576988 0 20.20379910438487 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(0, 0)  rotate(-90) "  /> </g><g width="55.08px" height="37.69px"  transform="translate(149.1, 203.62) scale(1) rotate(0, 27.54, 18.845)"><path stroke-linecap="butt" 
+			stroke="#000000" stroke-width="1" fill="transparent"
+			d="M 55.08115791285127 37.690502239038324 C 55.08115791285127 13.512922347802032 0 36.97757989123647 0 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(-1.8189894035458565e-12, 0)  rotate(-90) "  /> </g><g width="69.87px" height="38px"  transform="translate(79.23, 203.62) scale(1) rotate(0, 34.935, 19)"><path stroke-linecap="butt" 
+			stroke="#000000" stroke-width="1" fill="transparent"
+			d="M 0 38 C 0 8.289082703419808 69.87185621748176 42.510917296580374 69.87185621748176 12.800000000000182" /> <use xlink:href="#LineHeadArrow1" fill="#000000"
+			 transform="translate(69.87185621748176, 0)  rotate(-90) "  /> </g></svg>
