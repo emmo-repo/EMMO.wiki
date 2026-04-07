@@ -110,7 +110,8 @@ The *Structural* perspective class categorises causal structures according to th
 
 The *Semiotics* perspective is inspired by Pierce's semiotic theory. It introduces the concept of the *semiosis* process and its associated *semiotic entities* (*Referent*, *Sign*, *Interpreter* and *Interpretant*). It forms the basis in EMMO to represent triangular relationships between "objects" (*Referent*), what "we perceive and say about them" (*Interpretant* and *Sign*), according to whom or what (*Interpreter*). In Figure 4, some example classes are included for an Observation Semiosis which, according to some Observer leads to an Observed, e.g. the human obervation of the colour of an object.
 
-![EMMO Semiotics](https://github.com/emmo-repo/EMMO/assets/157598750/db6f9d1e-6543-4b82-9e52-8a47ec4b9db0)
+<img src="images/Introduction/semiotics_simplified.png" alt="emmo-semiotics" width="600" />
+
 #### Figure 4 - EMMO Semiotics
 
 
