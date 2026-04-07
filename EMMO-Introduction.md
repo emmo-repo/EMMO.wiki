@@ -108,7 +108,7 @@ The *Contrast* perspective class introduces the concept of real-world objects th
 
 The *Structural* perspective class categorises causal structures according to the mereological relations between the whole and the parts, taking into account their types.
 
-The *Semiotics* perspective introduces the concepts of the *semiosis* process that have the *semiotic entities* (*Sign*, *Object*, *Interpretant* and *Interpreter*) as spatial parts. It is inspired by Pierce semiotics and forms the basis in EMMO to represent e.g. models, formal languages, theories, information, and properties.
+The *Semiotics* perspective is inspired by Pierce's semiotic theory. It introduces the concept of the *semiosis* process and its associated *semiotic entities* (*Referent*, *Sign*, *Interpreter* and *Interpretant*). It forms the basis in EMMO to represent triangular relationships between "objects" (*Referent*), what "we perceive and say about them" (*Interpretant* and *Sign*), according to whom or what (*Interpreter*). In Figure 4, some example classes are included for an Observation Semiosis which, according to some Observer leads to an Observed, e.g. the human obervation of the colour of an object.
 
 ![EMMO Semiotics](https://github.com/emmo-repo/EMMO/assets/157598750/db6f9d1e-6543-4b82-9e52-8a47ec4b9db0)
 #### Figure 4 - EMMO Semiotics
