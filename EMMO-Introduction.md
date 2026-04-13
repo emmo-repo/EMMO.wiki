@@ -133,15 +133,20 @@ ontologies are intended to be used by domain ontologies and imported separately 
 
 | Reference Domain | IRI                                               |
 |------------------|---------------------------------------------------|
-| Materials        | http://emmo.info/emmo/multiperspective/materials  |
-| Math             | http://emmo.info/emmo/multiperspective/math       |
-| Models           | http://emmo.info/emmo/multiperspective/models     |
-| Properties       | http://emmo.info/emmo/multiperspective/properties |
-| Metrology        | http://emmo.info/emmo/multiperspective/metrology  |
-| Isq              | http://emmo.info/emmo/multiperspective/isq        |
-| Siunits          | http://emmo.info/emmo/domain/siunits              |
-| Chemistry        | http://emmo.info/emmo/multiperspective/chemistry  |
-|                  |                                                   |
+| Materials        | http://w3id.org/emmo/disciplines/materials        |
+| Manufacturing    | http://w3id.org/emmo/disciplines/manufacturing    |
+| Math             | http://w3id.org/emmo/disciplines/math             |
+| Models           | http://w3id.org/emmo/disciplines/models           |
+| Properties       | http://w3id.org/emmo/disciplines/properties       |
+| Metrology        | http://w3id.org/emmo/disciplines/metrology        |
+| Isq              | http://w3id.org/emmo/disciplines/isq              |
+| Si System        | http://w3id.org/emmo/disciplines/sisystem         |
+| Periodic table   | http://w3id.org/emmo/disciplines/periodictable    |
+| Chemistry        | http://w3id.org/emmo/disciplines/chemistry        |
+| Computer Science | http://w3id.org/emmo/disciplines/computerscience  |
+| Data Set         | http://w3id.org/emmo/disciplines/dataset          |
+| Geometry         | http://w3id.org/emmo/disciplines/geometrical      |
+| Perceptual       | http://w3id.org/emmo/disciplines/perceptual       |
 
 ### 1.2.3 Physicalistic Middle Level
 A physics, chemistry and materials science based representation of the world is a key remit of EMMO. Hence, in order to support well-founded domain ontology developments for all natural science domains, the EMMO Middle Level provides foundational physics, chemistry, matter and materials entities as roots (such as Elementary Particle, Molecular Entity, Matter). Key concepts from the Standard Model of physics provide the connection between the mereocausality foundation of EMMO and the more applied concepts of physics and chemistry, which in turn provide the root for materials classes, as shown in Figure 5.  
