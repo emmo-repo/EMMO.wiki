@@ -174,7 +174,7 @@ Currently there are several domain ontologies in development that use EMMO as th
 ontology. Typically, they import one of the versions of EMMO listed on https://emmo-repo.github.io/. The
 following table lists the public EMMO-based domain ontologies that we are aware of. Please create an issue if you have a public domain ontology that you think should be listed here.
 
-#### Table 2 - EMMO Domain Modules
+#### Table 3 - EMMO Domain Modules
 
 | Reference Domain                                          | IRI                                                              |
 |-----------------------------------------------------------|------------------------------------------------------------------|
