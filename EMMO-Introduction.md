@@ -124,14 +124,27 @@ For the representation of the materials world, classes based on the Standard Mod
 
 Complementing the Physicalistic representation (see Section 1.2.3) are modules based on the Perspectives. In this way, high level concepts of wide importance are defined, including PhysicalObject, Substance, Elementary Particle, Information, Dataset, IntentionalProcess, Procedure and Workflow.
 
+#### Table 1 – EMMO Reference Level Modules
+
+| Reference Domain | IRI                                               |
+|------------------|---------------------------------------------------|
+| Data             | http://w3id.org/emmo/reference/data               |
+| Information      | http://w3id.org/emmo/reference/information        |
+| Persholistic     | http://w3id.org/emmo/reference/persholistic       |
+| Physicalistic    | http://w3id.org/emmo/reference/physicalistic      | 
+| Standard Model  | http://w3id.org/emmo/reference/standardmodel       |
+| Symbolic         | http://w3id.org/emmo/reference/symbolic           |
+| Workflow         | http://w3id.org/emmo/reference/workflow           |
+
+
 ### 1.2.2 Discipline Level
 EMMO comes with a set of generic discipline ontologies that combine perspectives with ontologisation of
 common concepts like materials, math, units, etc. intended to be shared by domain ontologies. The Discipline Level
 ontologies are intended to be used by domain ontologies and imported separately using the IRIs listed in the table below with the current set of reference ontologies.
 
-#### Table 1 – EMMO Discpline Level Modules
+#### Table 2 – EMMO Discpline Level Modules
 
-| Reference Domain | IRI                                               |
+| Discipline       | IRI                                               |
 |------------------|---------------------------------------------------|
 | Materials        | http://w3id.org/emmo/disciplines/materials        |
 | Manufacturing    | http://w3id.org/emmo/disciplines/manufacturing    |
