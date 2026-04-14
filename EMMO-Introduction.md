@@ -325,14 +325,16 @@ In most domains and applications, we are interested in a particular subclass of 
 To provide a comprehensive representational framework, that can be shared between different domains, the
 EMMO includes:
 
-- the quantities formalised by the **International System of Quantities ISO 80000**[1], as shown in Figure 14
+- a taxonomy of quantities that includes: objective and subjective properties, ordinal quantities (such as hardness) and physical quantities (Figure 14)
+- the physical quantities formalised by the **International System of Quantities (ISQ)** [1] and its ISO 80000 categories, see Figure 14
 - a general metrological framework based on the **International Vocabulary of Metrology**[2], as shown in Figure 15
 - a framework for the system of units based in the **International System of Units (SI)**[3], as shown in Figure 16
 
 These EMMO modules, based on semiotics, enable the domain and application ontology to represent in a comprehensive way all the methodologies that can be used to generate information about a particular entity. The network of entities and information collected within the project (i.e., the mereocausally represented states of things and the semiotic processes used to observe them) is the **knowledge base**.
 
-![EMMO International System of Quantity](https://github.com/emmo-repo/EMMO/assets/157598750/0f5f3d7e-64cd-41db-8efa-872d1cbdad26)
-#### Figure 14 - EMMO International System of Quantity
+<img src="images/Introduction/quantities_ISO8000.png" alt="EMMO Quantities Taxonomy" width="400" />
+
+#### Figure 14 - EMMO Quantities Taxonomy including classification according to ISO 8000
 
 ![EMMO Metrology](https://github.com/emmo-repo/EMMO/assets/157598750/839669be-3bef-4d61-89db-95f74ab622d7)
 #### Figure 15 - EMMO Metrology
