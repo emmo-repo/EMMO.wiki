@@ -310,6 +310,7 @@ The semiotic triangle is shown in Figure 12, where the semiotic process (in the 
 For example, a cold spray process (Referent) can be observed (Semiosis) by an experimentalist (Interpreter) to keep track of the running time (Sign). A SEM (Interpreter) can scan (Semiosis) a coated substrate (Referent) and provide an image (Sign). A microstructure (Referent) can be modelled (Semiosis) by a simulation software (Interpreter) to provide a prediction for its mechanical properties (Sign).
 
 <img src="images/Introduction/semiosis_triangle.svg" alt="EMMO Semiotics Triangle" width="400" />
+
 #### Figure 12 - EMMO Semiotic Triangle
 
 More than one Sign can be used to refer to the same entity, as shown in Figure 13. These could be multiple properties and/or different characterisation or modelling investigations. In fact, things like physical properties, names, attributes, location, time, or any data in general, are Signs generated through a **subjective semiotic process**, that holds only for a particular class of interpreters. 
