@@ -332,7 +332,7 @@ EMMO includes:
 
 These EMMO modules, based on semiotics, enable the domain and application ontology to represent in a comprehensive way all the methodologies that can be used to generate information about a particular entity. The network of entities and information collected within the project (i.e., the mereocausally represented states of things and the semiotic processes used to observe them) is the **knowledge base**.
 
-<img src="images/Introduction/quantities_ISO8000.png" alt="EMMO Quantities Taxonomy" width="600" />
+<img src="images/Introduction/quantities_ISO8000.png" alt="EMMO Quantities Taxonomy" width="900" />
 
 #### Figure 14 - EMMO Quantities Taxonomy including classification according to ISO 8000
 
