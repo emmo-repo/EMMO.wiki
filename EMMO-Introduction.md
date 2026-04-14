@@ -110,7 +110,7 @@ The *Structural* perspective class categorises causal structures according to th
 
 The *Semiotics* perspective is inspired by Pierce's semiotic theory. It introduces the concept of the *semiosis* process and its associated *semiotic entities* (*Referent*, *Sign*, *Interpreter* and *Interpretant*). It forms the basis in EMMO to represent triangular relationships between "objects" (*Referent*), what "we perceive and say about them" (*Interpretant* and *Sign*), according to whom or what (*Interpreter*). In Figure 4, some example classes are included for an Observation Semiosis which, according to some Observer leads to an Observed, e.g. the human obervation of the colour of an object.
 
-<img src="images/Introduction/semiotics_simplified.png" alt="emmo-semiotics" width="600" />
+<img src="images/Introduction/semiotics_simplified.png" alt="emmo-semiotics" width="400" />
 
 #### Figure 4 - EMMO Semiotics
 
@@ -305,15 +305,14 @@ semiotic based approach.
 
 ## Semiosis
 
-The semiotic triangle is shown in Figure 12, where the semiotic process (in the centre) hosts the semiotic object (the observed entity), the sign (the entity that stands for it) and the interpreter (the agent responsible for the generation of the sign). This general schema can represent modelling and characterisation activities, keeping track of the details of the generation process.
+The semiotic triangle is shown in Figure 12, where the semiotic process (in the centre) hosts the Referent, which is the 'target' object or process (the observed entity), the Sign (the entity that stands for the Referent) and the Interpreter (the agent responsible for the generation of the sign). This general schema can represent modelling and characterisation activities, keeping track of the details of the generation process.
 
-For example, a cold spray process (semiotic object) can be observed (semiosis) by an experimentalist
-(interpreter) to keep track of the running time (sign). A SEM (interpreter) can scan (semiosis) a coated substrate (semiotic object) and provide an image (sign). A microstructure (semiotic object) can be modelled (semiosis) by a simulation software (interpreter) to provide a prediction for its mechanical properties (sign).
+For example, a cold spray process (Referent) can be observed (Semiosis) by an experimentalist (Interpreter) to keep track of the running time (Sign). A SEM (Interpreter) can scan (Semiosis) a coated substrate (Referent) and provide an image (Sign). A microstructure (Referent) can be modelled (Semiosis) by a simulation software (Interpreter) to provide a prediction for its mechanical properties (Sign).
 
-![EMMO Semiotic Triangle](https://github.com/emmo-repo/EMMO/assets/157598750/99976238-1643-45b1-9566-76df45fa8e81)
+<img src="images/Introduction/semiosis_triangle.svg" alt="EMMO Semiotics Triangle" width="400" />
 #### Figure 12 - EMMO Semiotic Triangle
 
-More than one sign can be used to refer to the same entity, reflecting the fact that an entity can be the subject of several measurement or modelling investigations, that can also be in contradiction. In fact, things like physical properties, names, attributes, location, time, or any data in general, are signs generated through a **subjective semiotic process**, that holds only for a particular class of interpreters. In the EMMO a sign is always related to the agent beyond the semiotic statement, and the process of generation of the sign is always documented, as shown in Figure 13.
+More than one Sign can be used to refer to the same entity, as shown in Figure 13. These could be multiple properties and/or different characterisation or modelling investigations. In fact, things like physical properties, names, attributes, location, time, or any data in general, are Signs generated through a **subjective semiotic process**, that holds only for a particular class of interpreters. 
 
 ![Multiple Semiosis](https://github.com/emmo-repo/EMMO/assets/157598750/75f82490-1559-4c27-8c19-9c2e4611054c)
 #### Figure 13 - Multiple Semiosis
