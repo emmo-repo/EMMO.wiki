@@ -334,13 +334,14 @@ These EMMO modules, based on semiotics, enable the domain and application ontolo
 
 <img src="images/Introduction/quantities_ISO8000.png" alt="EMMO Quantities Taxonomy" width="900" />
 
-#### Figure 14 - EMMO Quantities Taxonomy including classification according to ISO 8000
+#### Figure 14 - EMMO Quantities taxonomy including classification according to ISO 8000 [1]
 
-![EMMO Metrology](https://github.com/emmo-repo/EMMO/assets/157598750/839669be-3bef-4d61-89db-95f74ab622d7)
-#### Figure 15 - EMMO Metrology
+<img src="images/Introduction/emm_metrology.png" alt="EMMO Metrology" width="500" />
+
+#### Figure 15 - EMMO Metrology according to the International Vocabulary of Metrology [2]
 [
 ![EMMO International System of Units](https://github.com/emmo-repo/EMMO/assets/157598750/e91f163a-7420-445c-a3c4-4f0dd01498f3)
-#### Figure 16 - EMMO International System of Units
+#### Figure 16 - EMMO implementation of the International System of Units [3]
 
 [1] https://www.iso.org/standard/76921.html
 
