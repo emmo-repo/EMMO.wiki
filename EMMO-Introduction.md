@@ -336,7 +336,7 @@ These EMMO modules, based on semiotics, enable the domain and application ontolo
 
 #### Figure 14 - EMMO Quantities taxonomy including classification according to ISO 8000 [1]
 
-<img src="images/Introduction/emm_metrology.png" alt="EMMO Metrology" width="500" />
+<img src="images/Introduction/emmo_metrology.png" alt="EMMO Metrology" width="500" />
 
 #### Figure 15 - EMMO Metrology according to the International Vocabulary of Metrology [2]
 [
